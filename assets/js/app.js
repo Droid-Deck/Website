@@ -235,7 +235,7 @@
     try {
       const release = await json(`${API}/repos/${REPO}/releases/latest`);
       if (release.tag_name === state.live.release.tag) return;
-      const apk = release.assets.find((asset) => asset.name.endsWith(".apk"));
+      const apk = release.assets.find((asset) => asset.name === `DroidDeck-${release.tag_name}.apk`) || release.assets.find((asset) => asset.name.endsWith(".apk"));
       state.live.release = { tag: release.tag_name, url: release.html_url, published: release.published_at, size: apk ? apk.size : state.live.release.size };
       translate();
       paintLive();
