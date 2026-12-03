@@ -59,6 +59,14 @@
      "status": "playable",
      "note": "45-50 fps",
      "month": "2026-10"
+    },
+    {
+     "device": "Google Pixel 9a",
+     "soc": "Google Tensor G4",
+     "gpu": "Mali-G715",
+     "status": "playable",
+     "note": "20-40 fps, drops to 4 fps",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -142,6 +150,14 @@
      "status": "playable",
      "note": "30 fps",
      "month": "2026-11"
+    },
+    {
+     "device": "AYN Odin 3 Max",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "playable",
+     "note": "28-40 fps on Vulkan",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -182,6 +198,14 @@
      "status": "runs",
      "note": "install and run",
      "month": "2026-11"
+    },
+    {
+     "device": "POCO F5",
+     "soc": "Snapdragon 7+ Gen 2",
+     "gpu": "Adreno 725",
+     "status": "playable",
+     "note": "29-38 fps at 720p",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -215,6 +239,14 @@
      "status": "runs",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "Samsung Galaxy S26 Ultra",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "runs",
+     "note": "stutter, low fps",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -305,6 +337,22 @@
      "status": "playable",
      "note": "60 fps with heavy frame pacing",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Odin 3 Ultra",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "flawless",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -454,6 +502,14 @@
      "status": "playable",
      "note": "Steam Deck preset, 40 fps",
      "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy Z Fold 8",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "playable",
+     "note": "20-30 fps, FEX 2610",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -570,6 +626,22 @@
      "status": "playable",
      "note": "30-40 fps",
      "month": "2026-11"
+    },
+    {
+     "device": "ASUS ROG Phone 9 Pro",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "playable",
+     "note": "45-58 fps with mods",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Thor Max",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "Pip-Boy app on bottom screen",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -645,6 +717,14 @@
      "status": "runs",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "Retroid Pocket 5",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "runs well",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -786,6 +866,22 @@
      "status": "great",
      "note": "60 fps",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Thor",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Thor Pro",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "works offline",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -1059,6 +1155,46 @@
      "gpu": "",
      "status": "great",
      "note": "over 100 fps",
+     "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy Z Fold 8",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "great",
+     "note": "90-100 fps in Barrens, large drops",
+     "month": "2026-11"
+    },
+    {
+     "device": "Retroid Pocket 6",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "great",
+     "note": "vsync and triple buffering off",
+     "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy S25+",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "playable",
+     "note": "40-50 fps",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Thor",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "playable",
+     "note": "720p, 30 fps cap, 2x scaling",
+     "month": "2026-11"
+    },
+    {
+     "device": "Lenovo Legion Y700 Gen 5",
+     "soc": "",
+     "gpu": "",
+     "status": "playable",
+     "note": "locked 45 fps",
      "month": "2026-11"
     }
    ],
@@ -1444,6 +1580,14 @@
      "status": "great",
      "note": "60 fps gameplay",
      "month": "2026-10"
+    },
+    {
+     "device": "Samsung Galaxy Z Fold 5",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -1910,6 +2054,14 @@
      "status": "runs",
      "note": "30+ fps, no setup",
      "month": "2026-11"
+    },
+    {
+     "device": "RedMagic 10 Pro",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "phone heats up a lot",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -1934,6 +2086,22 @@
      "status": "great",
      "note": "locked 40 fps",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Thor",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "controller issues",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Odin 3 Pro",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "internal storage via Battle.net",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -1969,6 +2137,14 @@
      "gpu": "Adreno 830",
      "status": "great",
      "note": "needs CachyOS Proton",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Thor Pro",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "great",
+     "note": "Proton 11-12",
      "month": "2026-11"
     }
    ],
@@ -2251,6 +2427,14 @@
      "status": "great",
      "note": "100 fps, 45 fps in eco mode",
      "month": "2026-11"
+    },
+    {
+     "device": "RedMagic Astra",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "100 fps, 45 fps eco",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -2299,6 +2483,14 @@
      "device": "AYN Odin 3",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    },
+    {
+     "device": "Retroid Pocket 6",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
      "status": "runs",
      "note": "",
      "month": "2026-11"
@@ -2405,6 +2597,30 @@
      "status": "playable",
      "note": "about 30 fps, crashes now and then",
      "month": "2026-10"
+    },
+    {
+     "device": "Retroid Pocket 5",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "15 fps at best",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "playable",
+     "note": "35-40 fps 1080p, 50-60 at 720p",
+     "month": "2026-11"
+    },
+    {
+     "device": "Retroid Pocket Nova",
+     "soc": "",
+     "gpu": "",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -2793,6 +3009,14 @@
      "status": "great",
      "note": "30 fps locked, low settings, 1590x720",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -2980,6 +3204,14 @@
      "status": "runs",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "Retroid Pocket Nova",
+     "soc": "",
+     "gpu": "",
+     "status": "playable",
+     "note": "native res, 40 fps cap",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -3390,6 +3622,20 @@
      "status": "runs",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Thor Max",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "playable",
+     "note": "smooth stable 30 fps",
+     "month": "2026-11"
+    },
+    {
+     "device": "Honor Win 2",
+     "status": "runs",
+     "note": "Proton 11-14.1",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -3407,6 +3653,14 @@
      "status": "runs",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "POCO F7",
+     "soc": "Snapdragon 8s Gen 4",
+     "gpu": "Adreno 825",
+     "status": "playable",
+     "note": "60 fps, stutters on load",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -3458,6 +3712,14 @@
      "status": "runs",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Odin 3 Ultra",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "flawless",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -3500,6 +3762,14 @@
      "gpu": "Adreno 830",
      "status": "runs",
      "note": "GOG version",
+     "month": "2026-11"
+    },
+    {
+     "device": "Lenovo Legion Y700 Gen 5",
+     "soc": "",
+     "gpu": "",
+     "status": "playable",
+     "note": "40 fps lock, 1520x952",
      "month": "2026-11"
     }
    ],
@@ -3757,6 +4027,14 @@
      "status": "playable",
      "note": "online ranked works, throttles after 1-2 matches",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "60 fps",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -3799,6 +4077,14 @@
      "status": "playable",
      "note": "720p, 60 fps with frame time issues",
      "month": "2026-10"
+    },
+    {
+     "device": "Meta Quest 2",
+     "soc": "Snapdragon XR2 Gen 1",
+     "gpu": "Adreno 650",
+     "status": "great",
+     "note": "60 fps+, about 50% CPU/GPU load",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -3977,6 +4263,14 @@
      "status": "playable",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "Samsung Galaxy S25+",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "full 60 fps at 6-7 W",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -4028,6 +4322,14 @@
      "status": "great",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "Samsung Galaxy M55 5G",
+     "soc": "Snapdragon 7 Gen 1",
+     "gpu": "Adreno 644",
+     "status": "great",
+     "note": "stable 60 fps",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -4935,6 +5237,20 @@
      "status": "playable",
      "note": "",
      "month": "2026-10"
+    },
+    {
+     "device": "Xiaomi Pad 7 Ultra",
+     "soc": "Xiaomi XRING O1",
+     "gpu": "Mali-G925-Immortalis MP16",
+     "status": "runs",
+     "note": "DirectX 11, Mali bridge",
+     "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy S26",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -5080,6 +5396,14 @@
      "status": "playable",
      "note": "about 40 fps",
      "month": "2026-10"
+    },
+    {
+     "device": "CMF Phone 2 Pro",
+     "soc": "Dimensity 7300 Pro",
+     "gpu": "Mali-G615 MC2",
+     "status": "great",
+     "note": "",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -5156,6 +5480,14 @@
      "status": "runs",
      "note": "runs where other apps fail",
      "month": "2026-10"
+    },
+    {
+     "device": "Samsung Galaxy S24",
+     "soc": "Snapdragon 8 Gen 3",
+     "gpu": "Adreno 750",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -5197,6 +5529,30 @@
      "status": "runs",
      "note": "rough frame rate",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Thor Pro",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "Proton Experimental ARM64, internal storage",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Thor Max",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "playable",
+     "note": "FEX compat, slight microstutters",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -5391,6 +5747,14 @@
      "status": "playable",
      "note": "30 fps, 60 with frame gen",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Odin 3 Max",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "playable",
+     "note": "32 fps, 2x frame gen to 60",
+     "month": "2026-11"
     }
    ],
    "stores": [
@@ -5460,6 +5824,14 @@
      "status": "great",
      "note": "near flawless",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Thor",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "great",
+     "note": "needs patched exe, slight slowdowns",
+     "month": "2026-10"
     }
    ],
    "stores": [
@@ -5476,6 +5848,14 @@
      "gpu": "Adreno 740",
      "status": "runs",
      "note": "works with custom settings",
+     "month": "2026-11"
+    },
+    {
+     "device": "Lenovo Legion Y700 Gen 5",
+     "soc": "",
+     "gpu": "",
+     "status": "runs",
+     "note": "",
      "month": "2026-11"
     }
    ],
@@ -5750,6 +6130,14 @@
      "status": "playable",
      "note": "stable 30 fps at 1080p",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
     }
    ],
    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3404260/ae0f4b71735adf4f2494ecb7914fcbafee215277/header.jpg"
@@ -5819,6 +6207,14 @@
      "status": "playable",
      "note": "60 fps, occasional freezes",
      "month": "2026-10"
+    },
+    {
+     "device": "Samsung Galaxy S26 Ultra",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "runs",
+     "note": "loses about 50% fps in controller layout",
+     "month": "2026-11"
     }
    ]
   },
@@ -6099,6 +6495,14 @@
      "status": "playable",
      "note": "720p 60 fps with frame time issues",
      "month": "2026-10"
+    },
+    {
+     "device": "Samsung Galaxy S24 Ultra",
+     "soc": "Snapdragon 8 Gen 3",
+     "gpu": "Adreno 750",
+     "status": "great",
+     "note": "runs very well",
+     "month": "2026-11"
     }
    ]
   },
@@ -6429,6 +6833,22 @@
      "status": "playable",
      "note": "locked 30 fps",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Thor",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "finished the game",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Odin 2 Portal",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "works again on preview",
+     "month": "2026-11"
     }
    ],
    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/710da43babb2043f9f6ad0e50023e31167d94708/header.jpg"
@@ -6566,6 +6986,30 @@
      "status": "runs",
      "note": "Linux x86 with FEX",
      "month": "2026-10"
+    },
+    {
+     "device": "Google Pixel 10 Pro",
+     "soc": "Google Tensor G5",
+     "gpu": "PowerVR",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy S26+",
+     "soc": "",
+     "gpu": "",
+     "status": "great",
+     "note": "60 fps on preview",
+     "month": "2026-11"
+    },
+    {
+     "device": "Motorola Edge (2025)",
+     "soc": "Dimensity 7400",
+     "gpu": "Mali-G615 MC2",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
     }
    ]
   },
@@ -6951,6 +7395,22 @@
      "status": "runs",
      "note": "Zombies, ARM64 Proton",
      "month": "2026-11"
+    },
+    {
+     "device": "RedMagic 11 Pro",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "great",
+     "note": "60 fps cap",
+     "month": "2026-11"
+    },
+    {
+     "device": "Honor Magic 8 Pro",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "playable",
+     "note": "50-60 fps on low",
+     "month": "2026-11"
     }
    ]
   },
@@ -7022,6 +7482,14 @@
      "soc": "Snapdragon 8s Gen 4",
      "gpu": "Adreno 825",
      "status": "playable",
+     "note": "fully completable",
+     "month": "2026-11"
+    },
+    {
+     "device": "iQOO Neo 10 5G",
+     "soc": "Snapdragon 8s Gen 4",
+     "gpu": "Adreno 825",
+     "status": "runs",
      "note": "fully completable",
      "month": "2026-11"
     }
@@ -7540,6 +8008,937 @@
    "stores": [
     "Steam"
    ]
+  },
+  {
+   "name": "Borderlands 2",
+   "appid": 49520,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Thor",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "",
+     "month": "2026-10"
+    }
+   ]
+  },
+  {
+   "name": "Blasphemous",
+   "appid": 774361,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "FEX stability preset",
+     "month": "2026-10"
+    }
+   ]
+  },
+  {
+   "name": "FINAL FANTASY VII",
+   "appid": 3837340,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Thor",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "great",
+     "note": "1920x1080 widescreen, 7th Heaven",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "7thDroid beta, flawless",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Ravenswatch",
+   "appid": 2071280,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Samsung Galaxy S26 Ultra",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "great",
+     "note": "solid 60 fps",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Fable Anniversary",
+   "appid": 288470,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 2",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "flickering graphical issues",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Five Nights at Freddy's: Secret of the Mimic",
+   "appid": 2215390,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Samsung Galaxy Tab S9",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "DXVK 2.7.1 gplasync, x86 client",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Hogwarts Legacy",
+   "appid": 990080,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "works after installing Epic launcher",
+     "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy S24 Ultra",
+     "soc": "Snapdragon 8 Gen 3",
+     "gpu": "Adreno 750",
+     "status": "runs",
+     "note": "launched via Epic launcher",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "Epic Games"
+   ]
+  },
+  {
+   "name": "MARVEL Cosmic Invasion",
+   "appid": 2753970,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 2",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "works after disabling Steam Input",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Queen's Domain",
+   "appid": 1799840,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Retroid Pocket 6",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "playable",
+     "note": "Performance + TSO FEX preset, TurnipZ 0.3.0",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+   "appid": 20920,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYANEO KONKR Pocket FIT Elite",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "needs VC++ 2010, internal storage",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Graveyard Keeper",
+   "appid": 599140,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Anbernic RG557",
+     "soc": "Dimensity 8300",
+     "gpu": "Mali-G615 MC6",
+     "status": "playable",
+     "note": "30-40 fps on Mali test build",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Deep Rock Galactic",
+   "appid": 548430,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "OnePlus 15",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "great",
+     "note": "100+ fps, 1440p medium, ~6 W",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Horizon Chase Turbo",
+   "appid": 389140,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "OnePlus 15",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "great",
+     "note": "300+ fps at 2772x1272",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "War Thunder",
+   "appid": 236390,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "OnePlus Pad 4",
+     "status": "great",
+     "note": "3392x2400, locked 60 fps",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Slay the Spire",
+   "appid": 646570,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "OnePlus 15",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "playable",
+     "note": "some stuttering, first launch crashed",
+     "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy Tab S10 Ultra",
+     "soc": "Dimensity 9300+",
+     "gpu": "Immortalis-G720",
+     "status": "runs",
+     "note": "takes 30s+ to load from SD card",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Castle Crashers",
+   "appid": 204360,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Google Pixel 8a",
+     "soc": "Google Tensor G3",
+     "gpu": "Mali-G715",
+     "status": "runs",
+     "note": "works good",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Star Wars Battlefront II (2017)",
+   "appid": 1237950,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "RedMagic 11 Pro",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "playable",
+     "note": "played an online match",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Warhammer 40,000: Boltgun",
+   "appid": 2005010,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Thor Max",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "runs",
+     "note": "works after forcing DirectX 12",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Sonic Adventure 2",
+   "appid": 213610,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Samsung Galaxy Tab S8",
+     "soc": "Snapdragon 8 Gen 1",
+     "gpu": "Adreno 730",
+     "status": "playable",
+     "note": "with mods, a little choppy",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Rabbit and Steel",
+   "appid": 2132850,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "POCO F6",
+     "soc": "Snapdragon 8s Gen 3",
+     "gpu": "Adreno 735",
+     "status": "great",
+     "note": "runs great, minor stuttering",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Mortal Kombat 11",
+   "appid": 976310,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "works after update",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Metal Gear Solid V: Ground Zeroes",
+   "appid": 311340,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "RedMagic 10 Pro",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "works after updating to latest preview",
+     "month": "2026-11"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "works perfectly on latest preview",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Godzilla: Destroy All Monsters Melee Remastered",
+   "appid": 4251460,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Retroid Pocket 5",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "great",
+     "note": "works great, online matches",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Transistor",
+   "appid": 237930,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Nothing Phone (2)",
+     "soc": "Snapdragon 8+ Gen 1",
+     "gpu": "Adreno 730",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Baba Is You",
+   "appid": 736260,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Google Pixel 10 Pro",
+     "soc": "Google Tensor G5",
+     "gpu": "PowerVR",
+     "status": "great",
+     "note": "works great",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Star Wars Battlefront II (Classic, 2005)",
+   "appid": 6060,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "Samsung Galaxy S20 Ultra",
+     "soc": "Snapdragon 865",
+     "gpu": "Adreno 650",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Assassin's Creed Mirage",
+   "appid": 3035570,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "Stutters, not playable, doesn't crash",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "Ubisoft Connect"
+   ]
+  },
+  {
+   "name": "South Park: The Stick of Truth",
+   "appid": 213670,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Dragon's Dogma: Dark Arisen",
+   "appid": 367500,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Lies of P",
+   "appid": 1627720,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "GreedFall",
+   "appid": 606880,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Hellpoint",
+   "appid": 628670,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Hard Reset Redux",
+   "appid": 407810,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Hitman: Blood Money",
+   "appid": 6860,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Hitman 2: Silent Assassin",
+   "appid": 6850,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Hitman: Codename 47",
+   "appid": 6900,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Kenshi",
+   "appid": 233860,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Chasm: The Rift",
+   "appid": 2061230,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "The Banner Saga",
+   "appid": 237990,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Dino Crisis 2",
+   "appid": 4249140,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Galactic Civilizations I: Ultimate Edition",
+   "appid": 214150,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Galactic Civilizations II: Ultimate Edition",
+   "appid": 202200,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Galactic Civilizations III",
+   "appid": 226860,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Elite Dangerous",
+   "appid": 359320,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "FREEDOM WARS Remastered",
+   "appid": 3004100,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Medieval Dynasty",
+   "appid": 1129580,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "007 First Light",
+   "appid": 3768760,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "ReCore: Definitive Edition",
+   "appid": 537450,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Sunset Overdrive",
+   "appid": 847370,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Quantum Break",
+   "appid": 474960,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Soul Hackers 2",
+   "appid": 1777620,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "The Elder Scrolls IV: Oblivion Remastered",
+   "appid": 2623190,
+   "stores": [
+    "Steam"
+   ],
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "Not playable outdoors, very low fps",
+     "month": "2026-11"
+    }
+   ]
+  },
+  {
+   "name": "Immortals Fenyx Rising",
+   "appid": 2221920,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Ubisoft Connect"
+   ]
   }
  ],
  "devices": [
@@ -7547,7 +8946,7 @@
    "name": "AYN Odin 3",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 163
+   "reports": 201
   },
   {
    "name": "RedMagic Astra 2",
@@ -7565,25 +8964,25 @@
    "name": "Samsung Galaxy S26 Ultra",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "Adreno 840",
-   "reports": 22
+   "reports": 25
   },
   {
    "name": "AYN Odin 2 Portal",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 18
+   "reports": 19
   },
   {
    "name": "AYN Odin 3 Max",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 13
+   "reports": 15
   },
   {
    "name": "RedMagic Astra",
    "soc": "Snapdragon 8 Elite",
    "gpu": "",
-   "reports": 12
+   "reports": 13
   },
   {
    "name": "Samsung Galaxy S23 Ultra",
@@ -7595,7 +8994,7 @@
    "name": "Honor Magic 8 Pro",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "Adreno 840",
-   "reports": 10
+   "reports": 11
   },
   {
    "name": "Nothing Phone (1)",
@@ -7613,7 +9012,7 @@
    "name": "Retroid Pocket Nova",
    "soc": "",
    "gpu": "",
-   "reports": 9
+   "reports": 11
   },
   {
    "name": "Snapdragon 8 Elite Gen 5 device",
@@ -7625,7 +9024,7 @@
    "name": "Retroid Pocket 5",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 7
+   "reports": 10
   },
   {
    "name": "Samsung Galaxy S24 FE",
@@ -7637,7 +9036,7 @@
    "name": "AYN Thor",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 7
+   "reports": 14
   },
   {
    "name": "Motorola Moto G Stylus (2025)",
@@ -7671,7 +9070,7 @@
    "name": "POCO F6",
    "soc": "Snapdragon 8s Gen 3",
    "gpu": "Adreno 735",
-   "reports": 5
+   "reports": 6
   },
   {
    "name": "Lenovo Legion Y700 Gen 4",
@@ -7689,7 +9088,7 @@
    "name": "Samsung Galaxy S24 Ultra",
    "soc": "Snapdragon 8 Gen 3",
    "gpu": "Adreno 750",
-   "reports": 4
+   "reports": 6
   },
   {
    "name": "Lenovo Pad Pro 13",
@@ -7701,13 +9100,13 @@
    "name": "AYN Thor Max",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 4
+   "reports": 8
   },
   {
    "name": "AYN Thor Pro",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 5
+   "reports": 8
   },
   {
    "name": "OnePlus 13",
@@ -7719,7 +9118,7 @@
    "name": "RedMagic 11 Pro",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "Adreno 840",
-   "reports": 5
+   "reports": 7
   },
   {
    "name": "Snapdragon 8 Gen 2 device",
@@ -7737,7 +9136,7 @@
    "name": "Samsung Galaxy Z Fold 8",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "Adreno 840",
-   "reports": 3
+   "reports": 5
   },
   {
    "name": "POCO Pad X1",
@@ -7755,25 +9154,25 @@
    "name": "Lenovo Legion Y700 Gen 5",
    "soc": "",
    "gpu": "",
-   "reports": 2
+   "reports": 5
   },
   {
    "name": "RedMagic 10 Pro",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 7
+   "reports": 9
   },
   {
    "name": "ASUS ROG Phone 9 Pro",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 3
+   "reports": 4
   },
   {
    "name": "POCO F5",
    "soc": "Snapdragon 7+ Gen 2",
    "gpu": "Adreno 725",
-   "reports": 2
+   "reports": 3
   },
   {
    "name": "OnePlus 12",
@@ -7791,7 +9190,7 @@
    "name": "Samsung Galaxy Tab S9",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 2
+   "reports": 3
   },
   {
    "name": "Samsung Galaxy Z Fold 3",
@@ -7839,7 +9238,7 @@
    "name": "AYN Odin 3 Pro",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "Retroid Pocket Duo",
@@ -7863,19 +9262,19 @@
    "name": "Samsung Galaxy Z Fold 5",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "Samsung Galaxy S26+",
    "soc": "",
    "gpu": "",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "POCO F7",
    "soc": "Snapdragon 8s Gen 4",
    "gpu": "Adreno 825",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "iQOO Z9 5G",
@@ -7899,7 +9298,7 @@
    "name": "Samsung Galaxy M55 5G",
    "soc": "Snapdragon 7 Gen 1",
    "gpu": "Adreno 644",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "Samsung Galaxy S10",
@@ -7923,13 +9322,13 @@
    "name": "Google Pixel 10 Pro",
    "soc": "Google Tensor G5",
    "gpu": "PowerVR",
-   "reports": 1
+   "reports": 3
   },
   {
    "name": "Retroid Pocket 6",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 1
+   "reports": 4
   },
   {
    "name": "vivo I2405",
@@ -7941,6 +9340,126 @@
    "name": "Samsung Galaxy Z Fold 6",
    "soc": "Snapdragon 8 Gen 3",
    "gpu": "Adreno 750",
+   "reports": 1
+  },
+  {
+   "name": "AYN Odin 2",
+   "soc": "Snapdragon 8 Gen 2",
+   "gpu": "Adreno 740",
+   "reports": 2
+  },
+  {
+   "name": "AYANEO KONKR Pocket FIT Elite",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
+   "reports": 1
+  },
+  {
+   "name": "Anbernic RG557",
+   "soc": "Dimensity 8300",
+   "gpu": "Mali-G615 MC6",
+   "reports": 1
+  },
+  {
+   "name": "OnePlus 15",
+   "soc": "Snapdragon 8 Elite Gen 5",
+   "gpu": "Adreno 840",
+   "reports": 3
+  },
+  {
+   "name": "OnePlus Pad 4",
+   "reports": 1
+  },
+  {
+   "name": "Samsung Galaxy Tab S10 Ultra",
+   "soc": "Dimensity 9300+",
+   "gpu": "Immortalis-G720",
+   "reports": 1
+  },
+  {
+   "name": "Google Pixel 8a",
+   "soc": "Google Tensor G3",
+   "gpu": "Mali-G715",
+   "reports": 1
+  },
+  {
+   "name": "Samsung Galaxy Tab S8",
+   "soc": "Snapdragon 8 Gen 1",
+   "gpu": "Adreno 730",
+   "reports": 1
+  },
+  {
+   "name": "Nothing Phone (2)",
+   "soc": "Snapdragon 8+ Gen 1",
+   "gpu": "Adreno 730",
+   "reports": 1
+  },
+  {
+   "name": "Samsung Galaxy S20 Ultra",
+   "soc": "Snapdragon 865",
+   "gpu": "Adreno 650",
+   "reports": 1
+  },
+  {
+   "name": "Google Pixel 9a",
+   "soc": "Google Tensor G4",
+   "gpu": "Mali-G715",
+   "reports": 1
+  },
+  {
+   "name": "Samsung Galaxy S25+",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
+   "reports": 2
+  },
+  {
+   "name": "Meta Quest 2",
+   "soc": "Snapdragon XR2 Gen 1",
+   "gpu": "Adreno 650",
+   "reports": 1
+  },
+  {
+   "name": "AYN Odin 3 Ultra",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
+   "reports": 2
+  },
+  {
+   "name": "Motorola Edge (2025)",
+   "soc": "Dimensity 7400",
+   "gpu": "Mali-G615 MC2",
+   "reports": 1
+  },
+  {
+   "name": "CMF Phone 2 Pro",
+   "soc": "Dimensity 7300 Pro",
+   "gpu": "Mali-G615 MC2",
+   "reports": 1
+  },
+  {
+   "name": "Xiaomi Pad 7 Ultra",
+   "soc": "Xiaomi XRING O1",
+   "gpu": "Mali-G925-Immortalis MP16",
+   "reports": 1
+  },
+  {
+   "name": "Samsung Galaxy S26",
+   "reports": 1
+  },
+  {
+   "name": "Samsung Galaxy S24",
+   "soc": "Snapdragon 8 Gen 3",
+   "gpu": "Adreno 750",
+   "reports": 1
+  },
+  {
+   "name": "Honor Win 2",
+   "reports": 1
+  },
+  {
+   "name": "iQOO Neo 10 5G",
+   "soc": "Snapdragon 8s Gen 4",
+   "gpu": "Adreno 825",
    "reports": 1
   }
  ]
