@@ -1,8 +1,8 @@
 {
- "stars": 23094,
- "rank": 1985,
- "forks": 1181,
- "downloads": 2114896,
+ "stars": 23235,
+ "rank": 1968,
+ "forks": 1185,
+ "downloads": 2127966,
  "release": {
   "tag": "0.7.11",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.7.11",
@@ -10,15 +10,15 @@
   "size": 104915835
  },
  "discord": {
-  "members": 19432,
-  "online": 3534
+  "members": 19456,
+  "online": 2625
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1179,
+   "count": 1186,
    "areas": [
     "App",
     "Drivers",
@@ -31,7 +31,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 656,
+   "count": 660,
    "areas": [
     "App",
     "Drivers",
@@ -55,7 +55,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 110,
+   "count": 114,
    "areas": [
     "App"
    ]
@@ -202,7 +202,7 @@
    "login": "FryMcNugget",
    "avatar": "https://avatars.githubusercontent.com/u/358046012?v=4&s=160",
    "url": "https://github.com/FryMcNugget",
-   "count": 8,
+   "count": 9,
    "areas": [
     "App",
     "Proton"
@@ -469,6 +469,15 @@
    "avatar": "https://avatars.githubusercontent.com/u/14082251?v=4&s=160",
    "url": "https://github.com/Unixcision",
    "count": 3,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "haylibi",
+   "avatar": "https://avatars.githubusercontent.com/u/49456938?v=4&s=160",
+   "url": "https://github.com/haylibi",
+   "count": 2,
    "areas": [
     "App"
    ]
@@ -799,6 +808,15 @@
    ]
   },
   {
+   "login": "JRAlmonte",
+   "avatar": "https://avatars.githubusercontent.com/u/89419177?v=4&s=160",
+   "url": "https://github.com/JRAlmonte",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "KingHacker9000",
    "avatar": "https://avatars.githubusercontent.com/u/68105674?v=4&s=160",
    "url": "https://github.com/KingHacker9000",
@@ -856,6 +874,15 @@
    "login": "Luanre",
    "avatar": "https://avatars.githubusercontent.com/u/4030590?v=4&s=160",
    "url": "https://github.com/Luanre",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "Maksynum",
+   "avatar": "https://avatars.githubusercontent.com/u/82881842?v=4&s=160",
+   "url": "https://github.com/Maksynum",
    "count": 1,
    "areas": [
     "App"
@@ -1150,5 +1177,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T17:20:18.224Z"
+ "updated": "2026-12-03T07:04:56.260Z"
 }
