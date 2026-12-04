@@ -1,8 +1,8 @@
 {
- "stars": 23392,
- "rank": 1944,
- "forks": 1193,
- "downloads": 2151023,
+ "stars": 23448,
+ "rank": 1941,
+ "forks": 1196,
+ "downloads": 2164089,
  "release": {
   "tag": "0.7.11",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.7.11",
@@ -10,15 +10,15 @@
   "size": 104915835
  },
  "discord": {
-  "members": 19497,
-  "online": 2594
+  "members": 19513,
+  "online": 3607
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1208,
+   "count": 1232,
    "areas": [
     "App",
     "Drivers",
@@ -55,7 +55,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 115,
+   "count": 116,
    "areas": [
     "App"
    ]
@@ -268,6 +268,15 @@
    "avatar": "https://avatars.githubusercontent.com/u/144649942?v=4&s=160",
    "url": "https://github.com/OmarAlTaki1",
    "count": 6,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "BenPfeiffer-TX",
+   "avatar": "https://avatars.githubusercontent.com/u/59850023?v=4&s=160",
+   "url": "https://github.com/BenPfeiffer-TX",
+   "count": 5,
    "areas": [
     "App"
    ]
@@ -486,6 +495,15 @@
    "login": "JMLambo",
    "avatar": "https://avatars.githubusercontent.com/u/183008808?v=4&s=160",
    "url": "https://github.com/JMLambo",
+   "count": 2,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "JRAlmonte",
+   "avatar": "https://avatars.githubusercontent.com/u/89419177?v=4&s=160",
+   "url": "https://github.com/JRAlmonte",
    "count": 2,
    "areas": [
     "App"
@@ -811,15 +829,6 @@
    "login": "jazzyjamesgames",
    "avatar": "https://avatars.githubusercontent.com/u/182448902?v=4&s=160",
    "url": "https://github.com/jazzyjamesgames",
-   "count": 1,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "JRAlmonte",
-   "avatar": "https://avatars.githubusercontent.com/u/89419177?v=4&s=160",
-   "url": "https://github.com/JRAlmonte",
    "count": 1,
    "areas": [
     "App"
@@ -1195,5 +1204,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T07:51:26.421Z"
+ "updated": "2026-12-04T20:44:34.965Z"
 }
