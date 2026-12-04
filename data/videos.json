@@ -1,5 +1,83 @@
 [
  {
+  "id": "8h2nKhrzEQU",
+  "title": "Can't Connect to Rockstar Library Services DroidDeck",
+  "channel": "Fixyypedia",
+  "channelId": "UCBunEabZghFrLK2W6OBff4A",
+  "published": "2026-12-04T07:37:21Z",
+  "length": "1:12"
+ },
+ {
+  "id": "CxUUfLOPc48",
+  "title": "A Plague Tale Requiem Android Snapdragon 8 Elite S25Ultra - Droid Deck  0.7.11",
+  "channel": "AizenEMU",
+  "channelId": "UCM-T1kRXcXJ-OINjGbpdoNg",
+  "published": "2026-12-03T18:32:57Z",
+  "length": "15:01",
+  "games": [
+   "A Plague Tale Requiem"
+  ]
+ },
+ {
+  "id": "5MttgJpdxOE",
+  "title": "Samsung Galaxy S25 Ultra | Black Ops 1 Zombies – Der Riese | DroidDeck Gameplay & FPS Test",
+  "channel": "PocketPerformance",
+  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
+  "published": "2026-12-03T17:00:15Z",
+  "length": "11:05"
+ },
+ {
+  "id": "hmT2xWt58AQ",
+  "title": "Steam direkt auf dem Android-Handy – kein PC nötig",
+  "channel": "HYOS Tech",
+  "channelId": "UCANyMXO5Iuu_y-yYYX1IazA",
+  "published": "2026-12-03T16:04:25Z",
+  "length": "0:38"
+ },
+ {
+  "id": "i4-Lj9Utni4",
+  "title": "全网首发，安卓⧸DroidDeck⧸SteamOS原生编译运行Switch游戏",
+  "channel": "Haliben Tech",
+  "channelId": "UCABP5XLD8JZvnb-vgap4lhA",
+  "published": "2026-12-03T15:26:04Z",
+  "length": "5:40"
+ },
+ {
+  "id": "Pye8IAh_bzA",
+  "title": "Samsung Galaxy S25 Ultra | Black Ops 1 Zombies – Kino der Toten | DroidDeck Gameplay & FPS Test",
+  "channel": "PocketPerformance",
+  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
+  "published": "2026-12-03T15:10:59Z",
+  "length": "11:23"
+ },
+ {
+  "id": "wXRa2ywtrkU",
+  "title": "Borderlands 3 on Android 🔥 DroidDeck Long-Run Performance Test | OnePlus Pad 4",
+  "channel": "trueAKspeaks",
+  "channelId": "UCy_4hCrgvWYs-9D54pp3eBA",
+  "published": "2026-12-03T13:45:08Z",
+  "length": "45:31",
+  "games": [
+   "Borderlands 3"
+  ]
+ },
+ {
+  "id": "XfzpfYqIurY",
+  "title": "Can Android Ports Replace GameHub & Droid Deck in Odin 3 and Retroid Pocket 6?",
+  "channel": "Preem Gaming Gears",
+  "channelId": "UC64I5ZMJizSg8IaH3wi5AWw",
+  "published": "2026-12-03T11:30:25Z",
+  "length": "3:22"
+ },
+ {
+  "id": "kfZLNtjbxYs",
+  "title": "Snapdragon 8 Gen 2 vs 8 Elite vs 8 Elite Gen 5 | 5 PC Games Tested in DroidDeck 0.7.1 - 0.7.11",
+  "channel": "GWB Handhelds",
+  "channelId": "UCu1Cqw5A5T5tErKjFmqlozQ",
+  "published": "2026-12-03T08:58:30Z",
+  "length": "4:59"
+ },
+ {
   "id": "j5T9k5ypSqU",
   "title": "Crazy Kart Legacy 2026 [DroidDeck 0.7.11]",
   "channel": "G-mulator",
@@ -17,7 +95,7 @@
  },
  {
   "id": "ms6UR2_qgRw",
-  "title": "ODIN 3 Monsrer Hunter Wilds DroidDeck 8 Elite 16GB RAM Steam Version.",
+  "title": "ODIN 3 Monster Hunter Wilds DroidDeck 8 Elite 16GB RAM Steam Version.",
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-02T23:00:23Z",
@@ -30,6 +108,47 @@
   "channelId": "UCsCex8aMDs2b39TS_49Mpcg",
   "published": "2026-12-02T18:11:38Z",
   "length": "1:14"
+ },
+ {
+  "id": "VB7nx8X08ZI",
+  "title": "Lies of P on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.7 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-12-02T17:06:33Z",
+  "length": "6:48",
+  "games": [
+   "Lies of P"
+  ]
+ },
+ {
+  "id": "mUKfpkeGiMo",
+  "title": "The Witcher 3 on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.7 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-12-02T17:06:03Z",
+  "length": "5:24",
+  "games": [
+   "The Witcher 3: Wild Hunt"
+  ]
+ },
+ {
+  "id": "UC-PQ5cu5PA",
+  "title": "Elden Ring on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.7 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-12-02T17:05:36Z",
+  "length": "3:15",
+  "games": [
+   "Elden Ring"
+  ]
+ },
+ {
+  "id": "XMgH4qHb-xc",
+  "title": "Resident Evil Village on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.7 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-12-02T17:05:03Z",
+  "length": "3:22"
  },
  {
   "id": "Wg5WI-vkmQw",
@@ -113,11 +232,14 @@
  },
  {
   "id": "xSAN3LD1M4s",
-  "title": "ODIN 3 Immortals Fenyx RisingDroidDeck 8 Elite 16GB RAM Ubisoft Connect Version.",
+  "title": "ODIN 3 Immortals Fenyx Rising DroidDeck 8 Elite 16GB RAM Ubisoft Connect Version.",
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-01T11:44:07Z",
-  "length": "9:42"
+  "length": "9:42",
+  "games": [
+   "Immortals Fenyx Rising"
+  ]
  },
  {
   "id": "6tdI083GzX0",
@@ -271,6 +393,14 @@
   "length": "11:14"
  },
  {
+  "id": "5Bd0V-zsWHM",
+  "title": "PowerWash Simulator | DroidDeck 0.7.11 | Snapdragon 8 Elite",
+  "channel": "grechka",
+  "channelId": "UCV3ZpddwbXyew_oMFDqEmcA",
+  "published": "2026-11-30T05:00:21Z",
+  "length": "23:32"
+ },
+ {
   "id": "EFi9ZFiQtcg",
   "title": "ODIN 3 Quantum Break DroidDeck 8 Elite 16GB RAM Steam Version.",
   "channel": "Not Only Retro",
@@ -410,6 +540,14 @@
   ]
  },
  {
+  "id": "lGRJ8uGfEXI",
+  "title": "Toy Story 3: Complete Edition | DroidDeck 0.7.11 | Snapdragon 8 Elite",
+  "channel": "grechka",
+  "channelId": "UCV3ZpddwbXyew_oMFDqEmcA",
+  "published": "2026-11-29T05:00:12Z",
+  "length": "33:44"
+ },
+ {
   "id": "XMKzdqOD0uQ",
   "title": "ODIN 3 Medieval Dynasty DroidDeck 8 Elite 16GB RAM GOG Version.",
   "channel": "Not Only Retro",
@@ -497,6 +635,17 @@
   "length": "0:25"
  },
  {
+  "id": "wKES_s8x084",
+  "title": "Samsung Galaxy S25 Ultra | Batman: Arkham Asylum | DroidDeck Gameplay & FPS Test",
+  "channel": "PocketPerformance",
+  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
+  "published": "2026-11-28T00:52:35Z",
+  "length": "14:21",
+  "games": [
+   "Batman Arkham Asylum"
+  ]
+ },
+ {
   "id": "9lb1c0BSylQ",
   "title": "PC Tekken 8 on an Android Tablet? REDMAGIC Astra 2 + DroidDeck #Shorts",
   "channel": "디지탈학 (Digital Hak)",
@@ -546,6 +695,22 @@
   "length": "0:36"
  },
  {
+  "id": "41G7hdMlx3I",
+  "title": "Samsung Galaxy S25 Ultra | Black Ops 2 Zombies – Nuketown & Buried | 60–120 FPS | DroidDeck",
+  "channel": "PocketPerformance",
+  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
+  "published": "2026-11-27T09:07:42Z",
+  "length": "11:44"
+ },
+ {
+  "id": "LLlv0aDCNb0",
+  "title": "Samsung Galaxy S25 Ultra | Black Ops 2 Campaign | 60–120 FPS | DroidDeck Gameplay",
+  "channel": "PocketPerformance",
+  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
+  "published": "2026-11-27T08:44:28Z",
+  "length": "8:48"
+ },
+ {
   "id": "J9QIz7a4Y4Y",
   "title": "[안드로이드] 스팀에 EA·유비소프트·락스타까지! 드로이드덱 0.7.11 업데이트｜설치부터 게임 실행까지 🌐 EN·JP·ES 자막",
   "channel": "아무티비 Amutv",
@@ -592,6 +757,14 @@
   "length": "0:26"
  },
  {
+  "id": "ZgoP2KqIbOk",
+  "title": "Samsung Galaxy S25 Ultra | Black Ops 2 Zombies – Mob of the Dead | DroidDeck Gameplay",
+  "channel": "PocketPerformance",
+  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
+  "published": "2026-11-26T20:52:50Z",
+  "length": "12:55"
+ },
+ {
   "id": "nMAjyOcPGac",
   "title": "DroidDeck v0.7.11 - Settings & Game FPS Test - Steam Deck Experience on Android - Snapdragon 8 ELITE",
   "channel": "VirtualP:G:E",
@@ -622,6 +795,14 @@
   "channelId": "UC3ohLRI0jCYdNBSvfBHkXtg",
   "published": "2026-11-26T11:00:18Z",
   "length": "0:49"
+ },
+ {
+  "id": "_Ej47WVoc70",
+  "title": "🚀 DROIDDECK : ON Y EST ENFIN ! Le MEILLEUR ÉMULATEUR pour jouer à ses jeux PC STEAM sur Android ?! 🔥",
+  "channel": "Joystick JO-TI",
+  "channelId": "UCIBKyB5g_yUFNIyfHhLT3eg",
+  "published": "2026-11-26T10:13:32Z",
+  "length": "29:00"
  },
  {
   "id": "QKsDELf3hpA",
@@ -1977,6 +2158,17 @@
   "length": "0:32"
  },
  {
+  "id": "GQSE0q7NGxU",
+  "title": "Xperia 1 VIIIでDeep Rock Galacticを動かしてみた【DroidDeck】",
+  "channel": "オルカン",
+  "channelId": "UC_UZdd1g8HpZL0ZNxJabcEQ",
+  "published": "2026-11-17T10:40:58Z",
+  "length": "4:21",
+  "games": [
+   "Deep Rock Galactic"
+  ]
+ },
+ {
   "id": "JrcrW7svzk8",
   "title": "Black Mesa : Blue Shift Android — Droid Deck 0.7.1",
   "channel": "nap.",
@@ -2158,6 +2350,25 @@
   "length": "9:05",
   "games": [
    "Batman: Arkham City - Game of the Year Edition"
+  ]
+ },
+ {
+  "id": "APIOEZ0y21s",
+  "title": "Droid Deck 0.7.1 | SimCity 4 from Steam runs well on OnePlus 15",
+  "channel": "Din",
+  "channelId": "UCzmSXUnC_AsYsSs3FV2BORg",
+  "published": "2026-11-16T04:04:01Z",
+  "length": "6:06"
+ },
+ {
+  "id": "f1w-6ByjXFc",
+  "title": "Droid Deck 0.7.1 | Grand Theft Auto GTA IV runs well on OnePlus 15",
+  "channel": "Din",
+  "channelId": "UCzmSXUnC_AsYsSs3FV2BORg",
+  "published": "2026-11-16T03:51:59Z",
+  "length": "3:22",
+  "games": [
+   "Grand Theft Auto IV: The Complete Edition"
   ]
  },
  {
@@ -2372,6 +2583,94 @@
   "length": "0:29"
  },
  {
+  "id": "cNGlaC0hMLc",
+  "title": "Stray on a Mali GPU tablet (Galaxy Tab S11 Ultra) #shorts #MaliBridge #DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-14T17:24:39Z",
+  "length": "0:41",
+  "games": [
+   "Stray"
+  ]
+ },
+ {
+  "id": "ByL7c7jNg3M",
+  "title": "Stray on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.6 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-14T17:23:42Z",
+  "length": "7:23",
+  "games": [
+   "Stray"
+  ]
+ },
+ {
+  "id": "q0mHMdX3Irs",
+  "title": "Devil May Cry 5 on a Mali GPU tablet (Galaxy Tab S11 Ultra) #shorts #MaliBridge #DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-14T17:08:25Z",
+  "length": "0:41",
+  "games": [
+   "Devil May Cry 5"
+  ]
+ },
+ {
+  "id": "MMZUMeOw_rc",
+  "title": "Resident Evil 3 on a Mali GPU tablet (Galaxy Tab S11 Ultra) #shorts #MaliBridge #DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-14T17:07:34Z",
+  "length": "0:41",
+  "games": [
+   "Resident Evil 3"
+  ]
+ },
+ {
+  "id": "z9cwyXkpGbQ",
+  "title": "Resident Evil 2 on a Mali GPU tablet (Galaxy Tab S11 Ultra) #shorts #MaliBridge #DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-14T17:06:42Z",
+  "length": "0:41",
+  "games": [
+   "Resident Evil 2"
+  ]
+ },
+ {
+  "id": "G6H-xtBnkLE",
+  "title": "Devil May Cry 5 on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.6 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-14T17:05:40Z",
+  "length": "2:49",
+  "games": [
+   "Devil May Cry 5"
+  ]
+ },
+ {
+  "id": "5uNwzfRtVfM",
+  "title": "Resident Evil 2 on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.6 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-14T17:04:07Z",
+  "length": "5:48",
+  "games": [
+   "Resident Evil 2"
+  ]
+ },
+ {
+  "id": "RAQajpT91L8",
+  "title": "Resident Evil 3 on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.6 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-14T17:02:20Z",
+  "length": "3:25",
+  "games": [
+   "Resident Evil 3"
+  ]
+ },
+ {
   "id": "mEPhSl7OTJE",
   "title": "Knightica | Performance Test on AYN Odin 3 Max/DroidDeck /ClusterTune",
   "channel": "Chocolinguss",
@@ -2416,6 +2715,14 @@
   "games": [
    "The Witcher 3: Wild Hunt"
   ]
+ },
+ {
+  "id": "EGcqP7tlJxw",
+  "title": "AI2U test | DroidDeck 0.7.1 | RedMagic 11 pro | snapdragon 8 elite gen 5",
+  "channel": "REDMAGIC 11 PRO",
+  "channelId": "UCfIvbxK_opEnV2RIWB4NzYg",
+  "published": "2026-11-14T13:52:26Z",
+  "length": "14:10"
  },
  {
   "id": "SuCJOXViw7o",
@@ -4076,6 +4383,17 @@
   "length": "8:02"
  },
  {
+  "id": "yzMTZBbxFXI",
+  "title": "REDMAGIC 12 Pro - Hogwarts Legacy PC Emulation Test | DroidDeck 0.6.7",
+  "channel": "Fps Vn",
+  "channelId": "UCaRICupRZgLCXzrUUZ_WQTA",
+  "published": "2026-11-02T11:30:06Z",
+  "length": "8:50",
+  "games": [
+   "Hogwarts Legacy"
+  ]
+ },
+ {
   "id": "A1l5bE_sm6I",
   "title": "Tomb Raider: Definitive Survivor Trilogy | DroidDeck 0.6.9 | SD 8 ELITE | Steam | Legion Y700 Gen 4",
   "channel": "Techzone KID",
@@ -4084,6 +4402,58 @@
   "length": "14:35",
   "games": [
    "Tomb Raider"
+  ]
+ },
+ {
+  "id": "h1CqAXA8kO0",
+  "title": "Resident Evil 2 on a Mali GPU tablet (Galaxy Tab S11 Ultra) #shorts #MaliBridge #DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-01T22:31:55Z",
+  "length": "0:56",
+  "games": [
+   "Resident Evil 2"
+  ]
+ },
+ {
+  "id": "mNxQz4Ze56k",
+  "title": "The Witcher 3 on a Mali GPU tablet (Galaxy Tab S11 Ultra) #shorts #MaliBridge #DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-01T22:31:48Z",
+  "length": "0:33",
+  "games": [
+   "The Witcher 3: Wild Hunt"
+  ]
+ },
+ {
+  "id": "9m3Qc2FHpg4",
+  "title": "Resident Evil 7 on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.5 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-01T22:13:29Z",
+  "length": "3:59"
+ },
+ {
+  "id": "QnPt4qmZQtY",
+  "title": "Resident Evil 2 on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.5 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-01T22:12:07Z",
+  "length": "3:10",
+  "games": [
+   "Resident Evil 2"
+  ]
+ },
+ {
+  "id": "L20gTmoYBoY",
+  "title": "The Witcher 3 on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.5 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-01T22:11:54Z",
+  "length": "1:18",
+  "games": [
+   "The Witcher 3: Wild Hunt"
   ]
  },
  {
@@ -4106,6 +4476,28 @@
   "length": "9:49",
   "games": [
    "The Forest"
+  ]
+ },
+ {
+  "id": "iEbOgO-w8XU",
+  "title": "Tekken 7 on a Mali GPU tablet (Galaxy Tab S11 Ultra) #shorts #MaliBridge #DroidDeck #Mali",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-01T18:01:50Z",
+  "length": "0:52",
+  "games": [
+   "TEKKEN 7"
+  ]
+ },
+ {
+  "id": "xTerCRrXkIU",
+  "title": "Tekken 7 on Galaxy Tab S11 Ultra (Mali-G925) | MaliBridge v0.5.5 | DroidDeck",
+  "channel": "ASEbrahim",
+  "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
+  "published": "2026-11-01T17:59:53Z",
+  "length": "1:26",
+  "games": [
+   "TEKKEN 7"
   ]
  },
  {
@@ -4201,6 +4593,17 @@
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-11-01T11:49:15Z",
   "length": "3:06"
+ },
+ {
+  "id": "v71Dto0daZI",
+  "title": "REDMAGIC 12 Pro vs God Of War | Snapdragon 8 Elite Extreme Gen 6 | DroidDeck 0.6.7 Emulation Test!",
+  "channel": "Fps Vn",
+  "channelId": "UCaRICupRZgLCXzrUUZ_WQTA",
+  "published": "2026-11-01T09:58:17Z",
+  "length": "18:45",
+  "games": [
+   "God of War"
+  ]
  },
  {
   "id": "d5f98cNQ3Zw",
@@ -4329,30 +4732,6 @@
   "length": "1:03"
  },
  {
-  "id": "2M-OTfPpDjQ",
-  "title": "Droiddeck 0.6.7 fear the dark",
-  "channel": "Leng Vang",
-  "channelId": "UCmVh4RIlP_4y6NuyHX0IBzw",
-  "published": "2026-10-30T11:24:24Z",
-  "length": "5:33"
- },
- {
-  "id": "5Xk7K7zhF7w",
-  "title": "DroidDeck vs Gamenative vs Gamehub vs Winlator Ludashi Performance Comparison on Snapdragon 870 ",
-  "channel": "JunkyHall",
-  "channelId": "UCaFS82yAcAXv_qRr1F_jSew",
-  "published": "2026-10-30T07:39:52Z",
-  "length": "14:47"
- },
- {
-  "id": "eeiOaLWt9_I",
-  "title": "드로이드덱 대형 업데이트! 0.6.7에서 달라진 기능 총정리 🌐 EN·JP·ES 자막",
-  "channel": "아무티비 Amutv",
-  "channelId": "UC_AGtX_spP_3ClpRCIG4aXA",
-  "published": "2026-10-30T05:00:12Z",
-  "length": "4:16"
- },
- {
   "id": "cKB7BA9kdRE",
   "title": "ODIN 3 Age Of Wonders: Planetfall DroidDeck 8 Elite 16GB RAM GOG Version.",
   "channel": "Not Only Retro",
@@ -4386,14 +4765,6 @@
   ]
  },
  {
-  "id": "l9aJy2VpzYY",
-  "title": "DroidDeck vs GameHub – Same Phone, Same Games, DIFFERENT Results!",
-  "channel": "TrueEasyTech",
-  "channelId": "UCqHXCNKSuqF8lBnpA1GYggg",
-  "published": "2026-10-29T22:28:36Z",
-  "length": "8:56"
- },
- {
   "id": "NSEW_SU4H2Q",
   "title": "Dark Souls III | DroidDeck Preview | SD 8 ELITE | PC Games on Android | Legion Y700 Gen 4 |",
   "channel": "Techzone KID",
@@ -4403,30 +4774,6 @@
   "games": [
    "Dark Souls III"
   ]
- },
- {
-  "id": "YbKNkAvJJ3k",
-  "title": "BIG Performance Increases in the NEW DroidDeck 0.6.7 Update",
-  "channel": "CD's Retro Corner",
-  "channelId": "UCfXSc3JsCiSdYr2kEobiiKw",
-  "published": "2026-10-29T21:46:00Z",
-  "length": "8:24"
- },
- {
-  "id": "SzWm3Oz2pUU",
-  "title": "DroidDeck 0.6.7: Every PC Game You Own in One Library! #shorts",
-  "channel": "MEmulation",
-  "channelId": "UC2-DY0dKSqu-nESy-dZbBRw",
-  "published": "2026-10-29T21:30:21Z",
-  "length": "0:46"
- },
- {
-  "id": "Vy0MkIBtH8s",
-  "title": "Subnautica on DroidDeck 0.6.7",
-  "channel": "Rosamelia Gaming",
-  "channelId": "UC5ggGGg5i7Jl7hHxu9z0-1Q",
-  "published": "2026-10-29T21:21:17Z",
-  "length": "12:17"
  },
  {
   "id": "w-RxuE1UE4I",
@@ -4449,54 +4796,6 @@
   "games": [
    "Ninja Gaiden Sigma 2"
   ]
- },
- {
-  "id": "OkO14kGGaLg",
-  "title": "Elden Ring on AYN Odin 3 – Android vs Linux! 30% LESS FPS?!",
-  "channel": "Handheld Showdown",
-  "channelId": "UCNjMIQQHDhY6lKAPbRxDU4A",
-  "published": "2026-10-29T18:51:42Z",
-  "length": "10:26"
- },
- {
-  "id": "gfMimdmUUzQ",
-  "title": "Resident Evil REQUIEM Legion Y700 Gen4 #sd8elite #y700gen4 #re9requiem #droiddeck #steam #legion",
-  "channel": "Techzone KID",
-  "channelId": "UCSsfqUxr0J5nl9-eXsK--CQ",
-  "published": "2026-10-29T18:13:10Z",
-  "length": "0:21"
- },
- {
-  "id": "xNLd_rW_HUE",
-  "title": "Testing PC Games on AYN Thor with DroidDeck — Final Fantasy & One Piece",
-  "channel": "Charlez Ketchum",
-  "channelId": "UCjFWPRSxOdclkDd7srImhuA",
-  "published": "2026-10-29T17:11:14Z",
-  "length": "7:39"
- },
- {
-  "id": "0zexnsV1zTk",
-  "title": "Disney Infinity - DroidDeck - Galaxy Fold - Gameplay",
-  "channel": "Kamil Horváth",
-  "channelId": "UCVkuMv2VA8Dvbn91C2BuLEQ",
-  "published": "2026-10-29T12:02:48Z",
-  "length": "9:30"
- },
- {
-  "id": "L4hBUR261qs",
-  "title": "Droid Deck vs GameHub on Odin 3 and Retroid Pocket 6 – Which Is Better?",
-  "channel": "Preem Gaming Gears",
-  "channelId": "UC64I5ZMJizSg8IaH3wi5AWw",
-  "published": "2026-10-29T11:30:04Z",
-  "length": "3:17"
- },
- {
-  "id": "0Usal_N8Q-g",
-  "title": "Dota 2 Fixed VAC on DroidDeck ver.0.6.0",
-  "channel": "G-mulator",
-  "channelId": "UCwPM40alMpZJ1FE99FTjQDA",
-  "published": "2026-10-29T10:44:30Z",
-  "length": "12:05"
  },
  {
   "id": "rlRg0kGi8bM",
@@ -4608,30 +4907,6 @@
   "games": [
    "Castlevania: Belmont's Curse"
   ]
- },
- {
-  "id": "7Elz2Q7UfmM",
-  "title": "Belmont’s Curse Is a Sequel to a 1989 Castlevania (Play These First)",
-  "channel": "Retro Handhelds",
-  "channelId": "UC3IYhdamzjvEJ9CwkQa4RAw",
-  "published": "2026-10-28T16:00:20Z",
-  "length": "11:56"
- },
- {
-  "id": "tjKbiQ4roWE",
-  "title": "I Wasn't Expecting DroidDeck to Be THIS GOOD! | AYN Thor",
-  "channel": "RetroPup",
-  "channelId": "UCM3p2DkdjaEorcWRVxZar2A",
-  "published": "2026-10-28T15:00:29Z",
-  "length": "10:44"
- },
- {
-  "id": "n0BP_njmaIQ",
-  "title": "RedMagic 12 Pro vs RedMagic 11 Pro | Call Of Duty Warfare 4 DroidDeck Emulation",
-  "channel": "Gaming Phone",
-  "channelId": "UC19t-_-NK4dVkZxOoRzgaHw",
-  "published": "2026-10-28T14:00:10Z",
-  "length": "9:30"
  },
  {
   "id": "6C0AGC7S8_o",
@@ -4920,6 +5195,17 @@
   ]
  },
  {
+  "id": "ta-9G3IRikg",
+  "title": "Diablo 4 - DroidDeck via Odin 3 Ultra",
+  "channel": "Hispanicguy",
+  "channelId": "UCzKplMmp-HuZ7WfES0DQfdQ",
+  "published": "2026-10-25T18:07:56Z",
+  "length": "23:05",
+  "games": [
+   "Diablo IV"
+  ]
+ },
+ {
   "id": "69YUOAa9rL8",
   "title": "ODIN 3 Elden Ring FrameGen DroidDeck 8 Elite 16GB RAM Steam Version.",
   "channel": "Not Only Retro",
@@ -5170,6 +5456,18 @@
   "length": "0:20",
   "games": [
    "Devil May Cry 5"
+  ]
+ },
+ {
+  "id": "jaUussc0N18",
+  "title": "Valheim and Phasmophobia co-op test | DroidDeck 0.4.0 | RedMagic 11 pro | snapdragon 8 elite gen 5",
+  "channel": "REDMAGIC 11 PRO",
+  "channelId": "UCfIvbxK_opEnV2RIWB4NzYg",
+  "published": "2026-10-19T12:59:59Z",
+  "length": "26:32",
+  "games": [
+   "Phasmophobia",
+   "Valheim"
   ]
  },
  {
