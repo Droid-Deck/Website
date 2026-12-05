@@ -1,5 +1,13 @@
 [
  {
+  "id": "q1YbR_VhPQ4",
+  "title": "GameHub & Droid Deck Vs Android Ports in Odin 3 and Retroid Pocket 6?",
+  "channel": "Preem Gaming Gears",
+  "channelId": "UC64I5ZMJizSg8IaH3wi5AWw",
+  "published": "2026-12-05T11:30:23Z",
+  "length": "0:57"
+ },
+ {
   "id": "tsmQ6O3Xic8",
   "title": "10 AAA PC Games Running Shockingly Well on AYN Odin 3 (DroidDeck)",
   "channel": "Jonny Gamez",
@@ -1114,14 +1122,6 @@
   "channelId": "UCqjCmTTToBtLtHtN8lbDmiA",
   "published": "2026-11-24T19:16:13Z",
   "length": "2:26"
- },
- {
-  "id": "Loe05VAMr40",
-  "title": "드로이드 덱, 안드로이드 폰에서 스팀 게임이 진짜 돌아갑니다 #shorts",
-  "channel": "베리벤",
-  "channelId": "UCQBzwfyM3BICDdRrl-e1JIw",
-  "published": "2026-11-24T19:00:16Z",
-  "length": "0:37"
  },
  {
   "id": "autW0iA6tjA",
@@ -5603,6 +5603,39 @@
   ]
  },
  {
+  "id": "Vl7u5cPD6WA",
+  "title": "Metro 2033, DroidDeck, OP4",
+  "channel": "Haldi4803",
+  "channelId": "UCZQRN5T8R07didZ0qbHLC9w",
+  "published": "2026-10-15T18:26:59Z",
+  "length": "1:17",
+  "games": [
+   "Metro 2033 Redux"
+  ]
+ },
+ {
+  "id": "0r12oH2rRJQ",
+  "title": "Fallout 4, DroidDeck, OP4, no Mouse Support.",
+  "channel": "Haldi4803",
+  "channelId": "UCZQRN5T8R07didZ0qbHLC9w",
+  "published": "2026-10-15T18:26:36Z",
+  "length": "1:30",
+  "games": [
+   "Fallout 4"
+  ]
+ },
+ {
+  "id": "VazoM_0X30g",
+  "title": "Grim Dawn, Droid Deck, OP4",
+  "channel": "Haldi4803",
+  "channelId": "UCZQRN5T8R07didZ0qbHLC9w",
+  "published": "2026-10-15T18:23:21Z",
+  "length": "1:58",
+  "games": [
+   "Grim Dawn"
+  ]
+ },
+ {
   "id": "IG8R4YSS1M8",
   "title": "Doom Eternal, DroidDeck OP4",
   "channel": "Haldi4803",
@@ -5680,6 +5713,17 @@
   ]
  },
  {
+  "id": "tIOb0Xe3-r8",
+  "title": "The Witcher 3 Remastered on DroidDeck",
+  "channel": "Haldi4803",
+  "channelId": "UCZQRN5T8R07didZ0qbHLC9w",
+  "published": "2026-10-12T20:33:20Z",
+  "length": "1:48",
+  "games": [
+   "The Witcher 3: Wild Hunt"
+  ]
+ },
+ {
   "id": "VxX5_Bycjm0",
   "title": "Let's go! No man's sky (Steam version) on Android. DroidDeck 0.4.0. Snapdragon 8 Gen5 ",
   "channel": "AkaGloomy",
@@ -5721,6 +5765,17 @@
   "length": "13:29",
   "games": [
    "Stray"
+  ]
+ },
+ {
+  "id": "9hy1HvtnLG4",
+  "title": "Bioshock Remastered, DroidDeck, Redmagic 11 Pro",
+  "channel": "Haldi4803",
+  "channelId": "UCZQRN5T8R07didZ0qbHLC9w",
+  "published": "2026-10-11T14:44:37Z",
+  "length": "2:24",
+  "games": [
+   "Bioshock Remastered"
   ]
  },
  {

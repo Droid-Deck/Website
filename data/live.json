@@ -1,8 +1,8 @@
 {
- "stars": 23502,
- "rank": 1932,
- "forks": 1200,
- "downloads": 2172949,
+ "stars": 23573,
+ "rank": 1922,
+ "forks": 1209,
+ "downloads": 2186275,
  "release": {
   "tag": "0.7.11",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.7.11",
@@ -10,15 +10,15 @@
   "size": 104915835
  },
  "discord": {
-  "members": 19533,
-  "online": 2789
+  "members": 19552,
+  "online": 3828
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1232,
+   "count": 1233,
    "areas": [
     "App",
     "Drivers",
@@ -31,7 +31,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 665,
+   "count": 672,
    "areas": [
     "App",
     "Drivers",
@@ -44,7 +44,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 473,
+   "count": 479,
    "areas": [
     "App",
     "Components",
@@ -82,7 +82,7 @@
    "login": "K11MCH1",
    "avatar": "https://avatars.githubusercontent.com/u/81425424?v=4&s=160",
    "url": "https://github.com/K11MCH1",
-   "count": 29,
+   "count": 32,
    "areas": [
     "App",
     "Drivers",
@@ -136,19 +136,19 @@
    ]
   },
   {
-   "login": "magarto",
-   "avatar": "https://avatars.githubusercontent.com/u/7046240?v=4&s=160",
-   "url": "https://github.com/magarto",
+   "login": "2-Shar",
+   "avatar": "https://avatars.githubusercontent.com/u/19225304?v=4&s=160",
+   "url": "https://github.com/2-Shar",
    "count": 13,
    "areas": [
     "App"
    ]
   },
   {
-   "login": "2-Shar",
-   "avatar": "https://avatars.githubusercontent.com/u/19225304?v=4&s=160",
-   "url": "https://github.com/2-Shar",
-   "count": 12,
+   "login": "magarto",
+   "avatar": "https://avatars.githubusercontent.com/u/7046240?v=4&s=160",
+   "url": "https://github.com/magarto",
+   "count": 13,
    "areas": [
     "App"
    ]
@@ -583,6 +583,15 @@
    ]
   },
   {
+   "login": "SlicelessBread",
+   "avatar": "https://avatars.githubusercontent.com/u/48603220?v=4&s=160",
+   "url": "https://github.com/SlicelessBread",
+   "count": 2,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "starwishHi",
    "avatar": "https://avatars.githubusercontent.com/u/121095733?v=4&s=160",
    "url": "https://github.com/starwishHi",
@@ -685,6 +694,15 @@
    "login": "cphillam",
    "avatar": "https://avatars.githubusercontent.com/u/181157044?v=4&s=160",
    "url": "https://github.com/cphillam",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "daniel-h-0",
+   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
+   "url": "https://github.com/daniel-h-0",
    "count": 1,
    "areas": [
     "App"
@@ -802,6 +820,15 @@
    "login": "HCOOKIEie",
    "avatar": "https://avatars.githubusercontent.com/u/268343455?v=4&s=160",
    "url": "https://github.com/HCOOKIEie",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "hy300leosquizz-ctrl",
+   "avatar": "https://avatars.githubusercontent.com/u/262609907?v=4&s=160",
+   "url": "https://github.com/hy300leosquizz-ctrl",
    "count": 1,
    "areas": [
     "App"
@@ -1042,15 +1069,6 @@
    ]
   },
   {
-   "login": "SlicelessBread",
-   "avatar": "https://avatars.githubusercontent.com/u/48603220?v=4&s=160",
-   "url": "https://github.com/SlicelessBread",
-   "count": 1,
-   "areas": [
-    "App"
-   ]
-  },
-  {
    "login": "Systina12",
    "avatar": "https://avatars.githubusercontent.com/u/79199102?v=4&s=160",
    "url": "https://github.com/Systina12",
@@ -1204,5 +1222,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T07:37:41.995Z"
+ "updated": "2026-12-05T20:24:25.950Z"
 }
