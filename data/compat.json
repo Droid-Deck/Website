@@ -193,7 +193,7 @@
      "month": "2026-10"
     },
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "install and run",
@@ -225,7 +225,7 @@
      "month": "2026-10"
     },
     {
-     "device": "RedMagic 11 Pro",
+     "device": "REDMAGIC 11 Pro",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "runs",
@@ -480,6 +480,14 @@
    "appid": 1091500,
    "reports": [
     {
+     "device": "Honor Win 2",
+     "soc": "",
+     "gpu": "",
+     "status": "runs",
+     "note": "built-in benchmark",
+     "month": "2026-12"
+    },
+    {
      "device": "AYN Odin 3",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
@@ -513,7 +521,8 @@
     }
    ],
    "stores": [
-    "GOG"
+    "GOG",
+    "Steam"
    ]
   },
   {
@@ -562,7 +571,7 @@
      "month": "2026-10"
     },
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "gpu": "",
      "status": "runs",
@@ -1150,7 +1159,7 @@
      "month": "2026-11"
     },
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -1207,6 +1216,14 @@
    "name": "A Plague Tale Requiem",
    "appid": 1182900,
    "reports": [
+    {
+     "device": "Samsung Galaxy S25 Ultra",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-12"
+    },
     {
      "device": "AYN Odin 3",
      "soc": "Snapdragon 8 Elite",
@@ -1574,7 +1591,7 @@
      "month": "2026-10"
     },
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -2056,7 +2073,7 @@
      "month": "2026-11"
     },
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "runs",
@@ -2421,7 +2438,7 @@
    "appid": 1692250,
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "gpu": "",
      "status": "great",
@@ -2429,7 +2446,7 @@
      "month": "2026-11"
     },
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "great",
@@ -2640,7 +2657,7 @@
      "month": "2026-11"
     },
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "runs",
@@ -2656,7 +2673,7 @@
    "name": "Forza Motorsport 6: Apex",
    "reports": [
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "playable",
@@ -2919,7 +2936,7 @@
      "month": "2026-10"
     },
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "runs",
@@ -3181,7 +3198,7 @@
    "appid": 1817070,
    "reports": [
     {
-     "device": "RedMagic 11 Pro",
+     "device": "REDMAGIC 11 Pro",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "runs",
@@ -3198,7 +3215,7 @@
    "appid": 1328670,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "runs",
@@ -3919,6 +3936,14 @@
    "appid": 814380,
    "reports": [
     {
+     "device": "REDMAGIC 12 Pro",
+     "soc": "Snapdragon 8 Elite Extreme Gen 6",
+     "gpu": "Adreno 850",
+     "status": "playable",
+     "note": "30-66 fps, 33 fps cap with LSFG 2x",
+     "month": "2026-12"
+    },
+    {
      "device": "AYN Odin 3",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
@@ -3970,7 +3995,7 @@
    "appid": 1332010,
    "reports": [
     {
-     "device": "RedMagic 11 Pro",
+     "device": "REDMAGIC 11 Pro",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "playable",
@@ -4020,6 +4045,14 @@
    "name": "Tekken 8",
    "appid": 1778820,
    "reports": [
+    {
+     "device": "REDMAGIC 12 Pro",
+     "soc": "Snapdragon 8 Elite Extreme Gen 6",
+     "gpu": "Adreno 850",
+     "status": "runs",
+     "note": "offline",
+     "month": "2026-12"
+    },
     {
      "device": "Snapdragon 8 Elite Gen 5 device",
      "soc": "Snapdragon 8 Elite Gen 5",
@@ -4357,6 +4390,14 @@
    "name": "Watch Dogs",
    "appid": 243470,
    "reports": [
+    {
+     "device": "AYANEO KONKR Pocket FIT",
+     "soc": "Snapdragon G3 Gen 3",
+     "gpu": "",
+     "status": "runs",
+     "note": "",
+     "month": "2026-12"
+    },
     {
      "device": "AYN Odin 3",
      "soc": "Snapdragon 8 Elite",
@@ -4916,7 +4957,7 @@
    "appid": 578330,
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "install and run",
@@ -4931,7 +4972,7 @@
    "name": "S.W.I.N.E. Remaster",
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "install and run",
@@ -4948,7 +4989,7 @@
    "appid": 1177980,
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "install and run",
@@ -4973,7 +5014,7 @@
    "appid": 4560,
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "install and run",
@@ -4989,7 +5030,7 @@
    "appid": 1261520,
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "install and run",
@@ -5005,7 +5046,7 @@
    "appid": 1242980,
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "install and run",
@@ -5021,7 +5062,7 @@
    "appid": 274190,
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "install and run",
@@ -5037,7 +5078,7 @@
    "appid": 4850,
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "playable",
      "note": "force 4:3 resolution",
@@ -5052,7 +5093,7 @@
    "name": "Warcraft: Remastered",
    "reports": [
     {
-     "device": "RedMagic Astra",
+     "device": "REDMAGIC Astra",
      "soc": "Snapdragon 8 Elite",
      "status": "runs",
      "note": "works via Battle.net store",
@@ -5365,6 +5406,14 @@
    "appid": 275850,
    "reports": [
     {
+     "device": "Xiaomi 17 Ultra",
+     "soc": "",
+     "gpu": "",
+     "status": "playable",
+     "note": "30 fps on low settings",
+     "month": "2026-12"
+    },
+    {
      "device": "Honor Magic 8 Pro",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
@@ -5648,7 +5697,7 @@
    "appid": 1604030,
    "reports": [
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "playable",
@@ -5919,7 +5968,7 @@
    "appid": 1238080,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -5936,7 +5985,7 @@
    "appid": 3382290,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -5953,7 +6002,7 @@
    "appid": 598700,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -5970,7 +6019,7 @@
    "appid": 1545560,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -5987,7 +6036,7 @@
    "appid": 886960,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -6004,7 +6053,7 @@
    "appid": 2671230,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -6021,7 +6070,7 @@
    "appid": 2922410,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "playable",
@@ -6038,7 +6087,7 @@
    "appid": 3214610,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -6055,7 +6104,7 @@
    "appid": 979690,
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "playable",
@@ -6167,7 +6216,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6184,7 +6233,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "playable",
@@ -6201,7 +6250,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "playable",
@@ -6226,7 +6275,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6243,7 +6292,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6260,7 +6309,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6277,7 +6326,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6294,7 +6343,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6311,7 +6360,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6329,7 +6378,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6346,7 +6395,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6363,7 +6412,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6380,7 +6429,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6397,7 +6446,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6414,7 +6463,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6431,7 +6480,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "great",
@@ -6819,7 +6868,7 @@
      "month": "2026-10"
     },
     {
-     "device": "RedMagic Astra 2",
+     "device": "REDMAGIC Astra 2",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "",
      "status": "playable",
@@ -7397,7 +7446,7 @@
      "month": "2026-11"
     },
     {
-     "device": "RedMagic 11 Pro",
+     "device": "REDMAGIC 11 Pro",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "great",
@@ -7422,7 +7471,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic 11 Pro",
+     "device": "REDMAGIC 11 Pro",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "runs",
@@ -7447,7 +7496,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic 11 Pro",
+     "device": "REDMAGIC 11 Pro",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "runs",
@@ -7744,7 +7793,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "runs",
@@ -7761,7 +7810,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "runs",
@@ -7778,7 +7827,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "runs",
@@ -8314,7 +8363,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic 11 Pro",
+     "device": "REDMAGIC 11 Pro",
      "soc": "Snapdragon 8 Elite Gen 5",
      "gpu": "Adreno 840",
      "status": "playable",
@@ -8399,7 +8448,7 @@
    ],
    "reports": [
     {
-     "device": "RedMagic 10 Pro",
+     "device": "REDMAGIC 10 Pro",
      "soc": "Snapdragon 8 Elite",
      "gpu": "Adreno 830",
      "status": "runs",
@@ -8946,6 +8995,141 @@
    "stores": [
     "Ubisoft Connect"
    ]
+  },
+  {
+   "name": "NieR: Automata",
+   "appid": 524220,
+   "reports": [
+    {
+     "device": "Lenovo Legion Y700 Infinite",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "playable",
+     "note": "1280x800, about 45 fps, mid 30s on the first boss",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Granblue Fantasy Versus",
+   "appid": 881020,
+   "reports": [
+    {
+     "device": "OnePlus 15",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "great",
+     "note": "120 fps, online matches work",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Mega Man Zero/ZX Legacy Collection",
+   "appid": 999020,
+   "reports": [
+    {
+     "device": "Samsung Galaxy S26 Ultra",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "runs",
+     "note": "",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Enderal: Forgotten Stories (Special Edition)",
+   "appid": 976390,
+   "reports": [
+    {
+     "device": "REDMAGIC 10S Pro",
+     "soc": "",
+     "gpu": "",
+     "status": "great",
+     "note": "locked 60 fps",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Pillars of Eternity",
+   "appid": 291650,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "Inscryption",
+   "appid": 1092790,
+   "reports": [
+    {
+     "device": "AYN Thor",
+     "soc": "",
+     "gpu": "",
+     "status": "runs",
+     "note": "Linux version",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "GOG"
+   ]
+  },
+  {
+   "name": "World of Warcraft",
+   "reports": [
+    {
+     "device": "Samsung Galaxy S26",
+     "soc": "",
+     "gpu": "",
+     "status": "runs",
+     "note": "retail",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Battle.net"
+   ]
+  },
+  {
+   "name": "Goose Goose Duck",
+   "appid": 1568590,
+   "reports": [
+    {
+     "device": "Retroid Pocket Duo",
+     "soc": "",
+     "gpu": "",
+     "status": "runs",
+     "note": "Easy Anti-Cheat loads, reaches sign-in",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
   }
  ],
  "devices": [
@@ -8953,10 +9137,10 @@
    "name": "AYN Odin 3",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 201
+   "reports": 202
   },
   {
-   "name": "RedMagic Astra 2",
+   "name": "REDMAGIC Astra 2",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "",
    "reports": 29
@@ -8965,13 +9149,13 @@
    "name": "AYANEO KONKR Pocket FIT",
    "soc": "Snapdragon G3 Gen 3",
    "gpu": "",
-   "reports": 21
+   "reports": 22
   },
   {
    "name": "Samsung Galaxy S26 Ultra",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "Adreno 840",
-   "reports": 25
+   "reports": 26
   },
   {
    "name": "AYN Odin 2 Portal",
@@ -8986,7 +9170,7 @@
    "reports": 15
   },
   {
-   "name": "RedMagic Astra",
+   "name": "REDMAGIC Astra",
    "soc": "Snapdragon 8 Elite",
    "gpu": "",
    "reports": 13
@@ -9013,7 +9197,7 @@
    "name": "Samsung Galaxy S25 Ultra",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 10
+   "reports": 11
   },
   {
    "name": "Retroid Pocket Nova",
@@ -9043,7 +9227,7 @@
    "name": "AYN Thor",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 14
+   "reports": 15
   },
   {
    "name": "Motorola Moto G Stylus (2025)",
@@ -9122,7 +9306,7 @@
    "reports": 4
   },
   {
-   "name": "RedMagic 11 Pro",
+   "name": "REDMAGIC 11 Pro",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "Adreno 840",
    "reports": 7
@@ -9164,7 +9348,7 @@
    "reports": 5
   },
   {
-   "name": "RedMagic 10 Pro",
+   "name": "REDMAGIC 10 Pro",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
    "reports": 9
@@ -9251,7 +9435,7 @@
    "name": "Retroid Pocket Duo",
    "soc": "",
    "gpu": "",
-   "reports": 2
+   "reports": 3
   },
   {
    "name": "ASUS ROG Phone 9",
@@ -9371,7 +9555,7 @@
    "name": "OnePlus 15",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "Adreno 840",
-   "reports": 3
+   "reports": 4
   },
   {
    "name": "OnePlus Pad 4",
@@ -9451,7 +9635,7 @@
   },
   {
    "name": "Samsung Galaxy S26",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "Samsung Galaxy S24",
@@ -9461,12 +9645,36 @@
   },
   {
    "name": "Honor Win 2",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "iQOO Neo 10 5G",
    "soc": "Snapdragon 8s Gen 4",
    "gpu": "Adreno 825",
+   "reports": 1
+  },
+  {
+   "name": "REDMAGIC 12 Pro",
+   "soc": "Snapdragon 8 Elite Extreme Gen 6",
+   "gpu": "Adreno 850",
+   "reports": 2
+  },
+  {
+   "name": "Xiaomi 17 Ultra",
+   "soc": "",
+   "gpu": "",
+   "reports": 1
+  },
+  {
+   "name": "Lenovo Legion Y700 Infinite",
+   "soc": "Snapdragon 8 Elite Gen 5",
+   "gpu": "Adreno 840",
+   "reports": 1
+  },
+  {
+   "name": "REDMAGIC 10S Pro",
+   "soc": "",
+   "gpu": "",
    "reports": 1
   }
  ]
