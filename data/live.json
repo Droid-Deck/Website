@@ -1,8 +1,8 @@
 {
- "stars": 23631,
- "rank": 1910,
- "forks": 1212,
- "downloads": 2195241,
+ "stars": 23694,
+ "rank": 1905,
+ "forks": 1213,
+ "downloads": 2207826,
  "release": {
   "tag": "0.7.11",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.7.11",
@@ -10,15 +10,15 @@
   "size": 104915835
  },
  "discord": {
-  "members": 19579,
-  "online": 2904
+  "members": 19600,
+  "online": 3825
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1242,
+   "count": 1247,
    "areas": [
     "App",
     "Drivers",
@@ -44,7 +44,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 481,
+   "count": 484,
    "areas": [
     "App",
     "Components",
@@ -55,7 +55,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 119,
+   "count": 120,
    "areas": [
     "App"
    ]
@@ -853,6 +853,15 @@
    ]
   },
   {
+   "login": "JayPokale",
+   "avatar": "https://avatars.githubusercontent.com/u/99467494?v=4&s=160",
+   "url": "https://github.com/JayPokale",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "jazzyjamesgames",
    "avatar": "https://avatars.githubusercontent.com/u/182448902?v=4&s=160",
    "url": "https://github.com/jazzyjamesgames",
@@ -1231,5 +1240,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T07:25:07.429Z"
+ "updated": "2026-12-06T20:26:21.632Z"
 }
