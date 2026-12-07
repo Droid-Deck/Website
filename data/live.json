@@ -1,8 +1,8 @@
 {
- "stars": 23694,
- "rank": 1905,
- "forks": 1213,
- "downloads": 2207826,
+ "stars": 23741,
+ "rank": 1896,
+ "forks": 1219,
+ "downloads": 2215536,
  "release": {
   "tag": "0.7.11",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.7.11",
@@ -10,8 +10,8 @@
   "size": 104915835
  },
  "discord": {
-  "members": 19600,
-  "online": 3825
+  "members": 19621,
+  "online": 2594
  },
  "contributors": [
   {
@@ -31,7 +31,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 677,
+   "count": 679,
    "areas": [
     "App",
     "Drivers",
@@ -1240,5 +1240,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T20:26:21.632Z"
+ "updated": "2026-12-07T07:58:52.235Z"
 }
