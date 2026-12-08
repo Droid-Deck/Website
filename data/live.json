@@ -1,8 +1,8 @@
 {
- "stars": 23839,
- "rank": 1888,
- "forks": 1221,
- "downloads": 2240567,
+ "stars": 23955,
+ "rank": 1878,
+ "forks": 1230,
+ "downloads": 2269235,
  "release": {
   "tag": "0.8.0",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0",
@@ -10,15 +10,15 @@
   "size": 109101069
  },
  "discord": {
-  "members": 19628,
-  "online": 3215
+  "members": 19679,
+  "online": 3740
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1256,
+   "count": 1260,
    "areas": [
     "App",
     "Drivers",
@@ -44,7 +44,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 485,
+   "count": 488,
    "areas": [
     "App",
     "Drivers",
@@ -118,19 +118,19 @@
    ]
   },
   {
-   "login": "ASEbrahim",
-   "avatar": "https://avatars.githubusercontent.com/u/264076441?v=4&s=160",
-   "url": "https://github.com/ASEbrahim",
+   "login": "2-Shar",
+   "avatar": "https://avatars.githubusercontent.com/u/19225304?v=4&s=160",
+   "url": "https://github.com/2-Shar",
    "count": 15,
    "areas": [
     "App"
    ]
   },
   {
-   "login": "2-Shar",
-   "avatar": "https://avatars.githubusercontent.com/u/19225304?v=4&s=160",
-   "url": "https://github.com/2-Shar",
-   "count": 14,
+   "login": "ASEbrahim",
+   "avatar": "https://avatars.githubusercontent.com/u/264076441?v=4&s=160",
+   "url": "https://github.com/ASEbrahim",
+   "count": 15,
    "areas": [
     "App"
    ]
@@ -394,6 +394,15 @@
    ]
   },
   {
+   "login": "superboo07",
+   "avatar": "https://avatars.githubusercontent.com/u/39241538?v=4&s=160",
+   "url": "https://github.com/superboo07",
+   "count": 4,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "visail",
    "avatar": "https://avatars.githubusercontent.com/u/16912179?v=4&s=160",
    "url": "https://github.com/visail",
@@ -460,15 +469,6 @@
    "login": "SG3xHERO",
    "avatar": "https://avatars.githubusercontent.com/u/24896541?v=4&s=160",
    "url": "https://github.com/SG3xHERO",
-   "count": 3,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "superboo07",
-   "avatar": "https://avatars.githubusercontent.com/u/39241538?v=4&s=160",
-   "url": "https://github.com/superboo07",
    "count": 3,
    "areas": [
     "App"
@@ -1241,5 +1241,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T01:55:16.259Z"
+ "updated": "2026-12-08T18:12:45.113Z"
 }
