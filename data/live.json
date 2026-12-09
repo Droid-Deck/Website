@@ -1,8 +1,8 @@
 {
- "stars": 24004,
- "rank": 1869,
- "forks": 1232,
- "downloads": 2280849,
+ "stars": 24108,
+ "rank": 1861,
+ "forks": 1235,
+ "downloads": 2305482,
  "release": {
   "tag": "0.8.0",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0",
@@ -10,15 +10,15 @@
   "size": 109101069
  },
  "discord": {
-  "members": 19695,
-  "online": 3110
+  "members": 19730,
+  "online": 3621
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1270,
+   "count": 1288,
    "areas": [
     "App",
     "Drivers",
@@ -31,7 +31,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 690,
+   "count": 698,
    "areas": [
     "App",
     "Drivers",
@@ -56,7 +56,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 121,
+   "count": 122,
    "areas": [
     "App"
    ]
@@ -83,7 +83,7 @@
    "login": "K11MCH1",
    "avatar": "https://avatars.githubusercontent.com/u/81425424?v=4&s=160",
    "url": "https://github.com/K11MCH1",
-   "count": 33,
+   "count": 34,
    "areas": [
     "App",
     "Drivers",
@@ -376,6 +376,15 @@
    ]
   },
   {
+   "login": "kaosjammo",
+   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
+   "url": "https://github.com/kaosjammo",
+   "count": 4,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "LarzVader",
    "avatar": "https://avatars.githubusercontent.com/u/118484383?v=4&s=160",
    "url": "https://github.com/LarzVader",
@@ -448,15 +457,6 @@
    ]
   },
   {
-   "login": "kaosjammo",
-   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
-   "url": "https://github.com/kaosjammo",
-   "count": 3,
-   "areas": [
-    "App"
-   ]
-  },
-  {
    "login": "phobos665",
    "avatar": "https://avatars.githubusercontent.com/u/5970062?v=4&s=160",
    "url": "https://github.com/phobos665",
@@ -479,6 +479,15 @@
    "avatar": "https://avatars.githubusercontent.com/u/14082251?v=4&s=160",
    "url": "https://github.com/Unixcision",
    "count": 3,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "daniel-h-0",
+   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
+   "url": "https://github.com/daniel-h-0",
+   "count": 2,
    "areas": [
     "App"
    ]
@@ -701,15 +710,6 @@
    ]
   },
   {
-   "login": "daniel-h-0",
-   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
-   "url": "https://github.com/daniel-h-0",
-   "count": 1,
-   "areas": [
-    "App"
-   ]
-  },
-  {
    "login": "DeadmanDog",
    "avatar": "https://avatars.githubusercontent.com/u/285988807?v=4&s=160",
    "url": "https://github.com/DeadmanDog",
@@ -902,6 +902,15 @@
    "login": "Lightfallingonionroom",
    "avatar": "https://avatars.githubusercontent.com/u/273841267?v=4&s=160",
    "url": "https://github.com/Lightfallingonionroom",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "LinesHogan",
+   "avatar": "https://avatars.githubusercontent.com/u/100276242?v=4&s=160",
+   "url": "https://github.com/LinesHogan",
    "count": 1,
    "areas": [
     "App"
@@ -1241,5 +1250,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T03:43:25.341Z"
+ "updated": "2026-12-09T20:47:08.491Z"
 }
