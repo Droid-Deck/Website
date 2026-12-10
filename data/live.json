@@ -1,8 +1,8 @@
 {
- "stars": 24108,
- "rank": 1861,
- "forks": 1235,
- "downloads": 2305482,
+ "stars": 24215,
+ "rank": 1851,
+ "forks": 1247,
+ "downloads": 2326929,
  "release": {
   "tag": "0.8.0",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0",
@@ -10,15 +10,15 @@
   "size": 109101069
  },
  "discord": {
-  "members": 19730,
-  "online": 3621
+  "members": 19758,
+  "online": 3439
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1288,
+   "count": 1295,
    "areas": [
     "App",
     "Drivers",
@@ -31,7 +31,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 698,
+   "count": 699,
    "areas": [
     "App",
     "Drivers",
@@ -56,7 +56,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 122,
+   "count": 124,
    "areas": [
     "App"
    ]
@@ -836,6 +836,15 @@
    ]
   },
   {
+   "login": "Igloo302",
+   "avatar": "https://avatars.githubusercontent.com/u/10103701?v=4&s=160",
+   "url": "https://github.com/Igloo302",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "JackyChenXY",
    "avatar": "https://avatars.githubusercontent.com/u/191228325?v=4&s=160",
    "url": "https://github.com/JackyChenXY",
@@ -1250,5 +1259,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T20:47:08.491Z"
+ "updated": "2026-12-10T14:23:30.970Z"
 }
