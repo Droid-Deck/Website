@@ -1,8 +1,8 @@
 {
- "stars": 24215,
- "rank": 1851,
- "forks": 1247,
- "downloads": 2326929,
+ "stars": 24322,
+ "rank": 1836,
+ "forks": 1255,
+ "downloads": 2351477,
  "release": {
   "tag": "0.8.0",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0",
@@ -10,15 +10,15 @@
   "size": 109101069
  },
  "discord": {
-  "members": 19758,
-  "online": 3439
+  "members": 19824,
+  "online": 2643
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1295,
+   "count": 1297,
    "areas": [
     "App",
     "Drivers",
@@ -31,7 +31,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 699,
+   "count": 704,
    "areas": [
     "App",
     "Drivers",
@@ -44,7 +44,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 491,
+   "count": 493,
    "areas": [
     "App",
     "Drivers",
@@ -56,7 +56,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 124,
+   "count": 125,
    "areas": [
     "App"
    ]
@@ -265,6 +265,15 @@
    ]
   },
   {
+   "login": "ddd-ms",
+   "avatar": "https://avatars.githubusercontent.com/u/88711221?v=4&s=160",
+   "url": "https://github.com/ddd-ms",
+   "count": 6,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "OmarAlTaki1",
    "avatar": "https://avatars.githubusercontent.com/u/144649942?v=4&s=160",
    "url": "https://github.com/OmarAlTaki1",
@@ -352,15 +361,6 @@
    "login": "danielnoam",
    "avatar": "https://avatars.githubusercontent.com/u/110013928?v=4&s=160",
    "url": "https://github.com/danielnoam",
-   "count": 4,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "ddd-ms",
-   "avatar": "https://avatars.githubusercontent.com/u/88711221?v=4&s=160",
-   "url": "https://github.com/ddd-ms",
    "count": 4,
    "areas": [
     "App"
@@ -1259,5 +1259,5 @@
    ]
   }
  ],
- "updated": "2026-12-10T14:23:30.970Z"
+ "updated": "2026-12-11T09:11:17.804Z"
 }
