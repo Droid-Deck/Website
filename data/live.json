@@ -1,8 +1,8 @@
 {
- "stars": 24431,
- "rank": 1827,
- "forks": 1257,
- "downloads": 2388216,
+ "stars": 24538,
+ "rank": 1813,
+ "forks": 1260,
+ "downloads": 2425005,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 19880,
-  "online": 3180
+  "members": 19940,
+  "online": 3780
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1308,
+   "count": 1333,
    "areas": [
     "App",
     "Drivers",
@@ -31,7 +31,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 710,
+   "count": 712,
    "areas": [
     "App",
     "Drivers",
@@ -44,7 +44,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 502,
+   "count": 507,
    "areas": [
     "App",
     "Drivers",
@@ -56,7 +56,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 127,
+   "count": 129,
    "areas": [
     "App"
    ]
@@ -283,6 +283,15 @@
    ]
   },
   {
+   "login": "sergeymetallic",
+   "avatar": "https://avatars.githubusercontent.com/u/6938136?v=4&s=160",
+   "url": "https://github.com/sergeymetallic",
+   "count": 6,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "BenPfeiffer-TX",
    "avatar": "https://avatars.githubusercontent.com/u/59850023?v=4&s=160",
    "url": "https://github.com/BenPfeiffer-TX",
@@ -361,15 +370,6 @@
    "login": "Mi-Yomi",
    "avatar": "https://avatars.githubusercontent.com/u/156117923?v=4&s=160",
    "url": "https://github.com/Mi-Yomi",
-   "count": 5,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "sergeymetallic",
-   "avatar": "https://avatars.githubusercontent.com/u/6938136?v=4&s=160",
-   "url": "https://github.com/sergeymetallic",
    "count": 5,
    "areas": [
     "App"
@@ -1277,5 +1277,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T05:49:10.271Z"
+ "updated": "2026-12-12T22:00:28.287Z"
 }
