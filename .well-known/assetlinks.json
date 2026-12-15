@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.droiddeck.launcher",
+      "sha256_cert_fingerprints": [
+        "B2:41:EA:7D:77:82:2D:39:B8:9D:32:27:E0:6F:3E:CF:62:AD:EC:6C:BF:D3:8A:D0:61:96:78:79:91:B5:D3:F0"
+      ]
+    }
+  }
+]

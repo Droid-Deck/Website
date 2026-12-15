@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install a DroidDeck build</title>
+<meta name="description" content="Open this build in DroidDeck's Updates tab, or download its APK.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="Install a DroidDeck build">
+<meta property="og:description" content="Open this build in DroidDeck's Updates tab, or download its APK.">
+<meta property="og:image" content="https://droid-deck.dev/assets/img/og.png">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<style>
+  .install h1 { margin: 0; max-width: 680px; }
+  .install p { margin: 0; max-width: 600px; color: var(--soft); }
+  .install .meta { font-size: 14px; color: var(--dim); }
+  .install .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .install [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main class="missing install">
+  <a class="brand" href="/" aria-label="DroidDeck"><img class="brand-mark" src="/assets/img/favicon.svg" alt="" width="28" height="28"><span>DroidDeck</span></a>
+  <h1 id="title">Looking up the build…</h1>
+  <p id="detail"></p>
+  <p class="meta" id="meta"></p>
+  <div class="actions">
+    <a class="btn btn-primary" id="open" hidden>Open in DroidDeck</a>
+    <a class="btn btn-ghost" id="apk" hidden>Download the APK</a>
+    <a class="btn btn-ghost" id="notes" hidden>Release notes</a>
+  </div>
+  <p class="meta" id="hint" hidden>Opening this link on an Android device with DroidDeck installed goes straight to its Updates tab and installs this build.</p>
+</main>
+<script>
+(() => {
+  const CATALOG = "https://raw.githubusercontent.com/Droid-Deck/DroidDeck-CI/main/catalog.json";
+  const query = new URLSearchParams(location.search);
+  const build = (query.get("build") || "").trim().toLowerCase();
+  const missingApp = query.has("missing");
+  const android = /android/i.test(navigator.userAgent);
+  const $ = (id) => document.getElementById(id);
+  const show = (id, href) => { const el = $(id); el.hidden = false; if (href) el.href = href; };
+
+  const test = /^pr-([1-9][0-9]{0,8})$/.exec(build);
+  const preview = /^main-([0-9a-f]{7,40})$/.exec(build);
+  if (!test && !preview && build !== "preview" && build !== "stable") {
+    $("title").textContent = "This link doesn't name a build.";
+    show("notes", "https://github.com/Droid-Deck/DroidDeck/releases/latest");
+    $("notes").textContent = "Latest release";
+    return;
+  }
+
+  const fallback = `${location.origin}${location.pathname}?build=${encodeURIComponent(build)}&missing=1`;
+  const appLink = android
+    ? `intent://update/${build}#Intent;scheme=droiddeck;package=com.droiddeck.launcher;S.browser_fallback_url=${encodeURIComponent(fallback)};end`
+    : `droiddeck://update/${build}`;
+
+  const find = (catalog) => {
+    if (test) return catalog.tests.find((r) => r.pr === Number(test[1]));
+    if (preview) return (catalog.previews || []).find((r) => r.commit.toLowerCase().startsWith(preview[1]));
+    return build === "stable" ? catalog.stable : catalog.preview;
+  };
+  const describe = (r) => {
+    if (test) return `Test build for PR #${r.pr}`;
+    if (build === "stable") return `DroidDeck ${r.version || r.tag}`;
+    return `Preview build ${r.commit.slice(0, 7)}`;
+  };
+
+  fetch(`${CATALOG}?t=${Date.now()}`, { cache: "no-store" })
+    .then((res) => { if (!res.ok) throw new Error(res.status); return res.json(); })
+    .then((catalog) => {
+      const r = find(catalog);
+      if (!r) {
+        $("title").textContent = test ? `PR #${test[1]} has no test build right now.` : `Build ${build} is no longer published.`;
+        $("detail").textContent = test
+          ? "It was merged, closed, or its build is too old for current DroidDeck. The newest fixes are in the Preview builds."
+          : "Newer builds are in DroidDeck's Updates tab.";
+        show("notes", test ? `https://github.com/Droid-Deck/DroidDeck/pull/${test[1]}` : "https://github.com/Droid-Deck/DroidDeck/releases/latest");
+        if (test) $("notes").textContent = "Pull request";
+        return;
+      }
+      $("title").textContent = describe(r);
+      $("detail").textContent = r.title && r.title !== r.tag ? r.title : (r.summary || "");
+      const apk = (r.apks || {})["com.droiddeck.launcher"];
+      const when = r.builtAt || r.publishedAt;
+      $("meta").textContent = [r.commit.slice(0, 7), r.version, when && new Date(when).toLocaleDateString()].filter(Boolean).join(" · ");
+      show("open", appLink);
+      if (apk) show("apk", apk.url);
+      show("notes", r.url);
+      if (missingApp) {
+        $("detail").textContent = "DroidDeck isn't installed on this device. Download the APK to install this build.";
+        $("open").hidden = true;
+        $("apk").classList.replace("btn-ghost", "btn-primary");
+      } else if (!android) show("hint");
+    })
+    .catch(() => {
+      $("title").textContent = "Couldn't read the build list.";
+      $("detail").textContent = "Open the link in DroidDeck, or try again in a moment.";
+      show("open", appLink);
+    });
+})();
+</script>
+</body>
+</html>
