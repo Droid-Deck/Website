@@ -3,6 +3,7 @@
  {"name": "Retroid Pocket Duo Lite Plus", "from": "Retroid"},
  {"name": "AYANEO KONKR Pocket FIT", "chip": "Snapdragon 8 Elite", "from": "AYANEO"},
  {"name": "REDMAGIC 12 Pro", "chip": "Snapdragon 8 Elite Extreme Gen 6", "from": "REDMAGIC"},
+ {"name": "AYN Odin 3 Portal", "chip": "Snapdragon 8 Elite", "from": "AYN"},
  {"name": "OnePlus 15", "chip": "Snapdragon 8 Elite Gen 5"},
  {"name": "REDMAGIC Astra 2", "chip": "Snapdragon 8 Elite Gen 5"},
  {"name": "Samsung Galaxy Z Fold 8 Ultra", "chip": "Snapdragon 8 Elite Gen 5"},

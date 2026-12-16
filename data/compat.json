@@ -891,6 +891,14 @@
      "status": "runs",
      "note": "works offline",
      "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy Z Fold 7",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "60 fps at lowered settings, ZeroFG",
+     "month": "2026-12"
     }
    ],
    "stores": [
@@ -1125,6 +1133,14 @@
      "status": "playable",
      "note": "long load times",
      "month": "2026-11"
+    },
+    {
+     "device": "REDMAGIC 12 Pro",
+     "soc": "Snapdragon 8 Elite Extreme Gen 6",
+     "gpu": "Adreno 850",
+     "status": "great",
+     "note": "900p ultrawide, 60 fps with frame gen 2x",
+     "month": "2026-12"
     }
    ],
    "stores": [
@@ -2163,6 +2179,14 @@
      "status": "great",
      "note": "Proton 11-12",
      "month": "2026-11"
+    },
+    {
+     "device": "Samsung Galaxy S26 Ultra",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "great",
+     "note": "60 fps, needs cooling",
+     "month": "2026-12"
     }
    ],
    "stores": [
@@ -2756,6 +2780,14 @@
      "status": "runs",
      "note": "poor fps, laggy",
      "month": "2026-11"
+    },
+    {
+     "device": "REDMAGIC 12 Pro",
+     "soc": "Snapdragon 8 Elite Extreme Gen 6",
+     "gpu": "Adreno 850",
+     "status": "playable",
+     "note": "39 fps average, 44 on foot",
+     "month": "2026-12"
     }
    ],
    "stores": [
@@ -5670,6 +5702,14 @@
      "status": "playable",
      "note": "30-50 fps at low settings",
      "month": "2026-10"
+    },
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "playable",
+     "note": "40-45 fps, menu colour glitch",
+     "month": "2026-12"
     }
    ],
    "stores": [
@@ -9130,6 +9170,150 @@
    "stores": [
     "Steam"
    ]
+  },
+  {
+   "name": "Resident Evil 4",
+   "appid": 2050650,
+   "reports": [
+    {
+     "device": "Xiaomi 17",
+     "soc": "Snapdragon 8 Elite Gen 5",
+     "gpu": "Adreno 840",
+     "status": "runs",
+     "note": "",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "DJMAX RESPECT V",
+   "appid": 960170,
+   "reports": [
+    {
+     "device": "AYN Odin 3 Ultra",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "60 fps, Auto TDP, balanced",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Jusant",
+   "appid": 1977170,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "playable",
+     "note": "30-45 fps with 60 fps cap, no frame gen; needs Nanite off",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Devil May Cry HD Collection",
+   "appid": 631510,
+   "reports": [
+    {
+     "device": "Samsung Galaxy S25",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "stock settings",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Shin Megami Tensei III Nocturne HD Remaster",
+   "appid": 1413480,
+   "reports": [
+    {
+     "device": "AYN Odin 3",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "x86-64 Proton, long first boot",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Path of Exile 2",
+   "appid": 2694490,
+   "reports": [
+    {
+     "device": "ASUS ROG Phone 9",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "runs",
+     "note": "17-18 fps",
+     "month": "2026-12"
+    },
+    {
+     "device": "AYN Odin 3 Portal",
+     "soc": "Snapdragon 8 Elite",
+     "gpu": "Adreno 830",
+     "status": "great",
+     "note": "100-120 fps, no frame gen",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Spyro Reignited Trilogy",
+   "appid": 996580,
+   "reports": [
+    {
+     "device": "AYN Odin 2 Portal",
+     "soc": "Snapdragon 8 Gen 2",
+     "gpu": "Adreno 740",
+     "status": "great",
+     "note": "60+ fps, stable channel, defaults",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "FATAL FURY: City of the Wolves",
+   "appid": 2492040,
+   "reports": [
+    {
+     "device": "AYANEO Pocket S",
+     "soc": "",
+     "gpu": "",
+     "status": "runs",
+     "note": "",
+     "month": "2026-12"
+    }
+   ],
+   "stores": [
+    "Steam"
+   ]
   }
  ],
  "devices": [
@@ -9137,7 +9321,7 @@
    "name": "AYN Odin 3",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 202
+   "reports": 205
   },
   {
    "name": "REDMAGIC Astra 2",
@@ -9155,13 +9339,13 @@
    "name": "Samsung Galaxy S26 Ultra",
    "soc": "Snapdragon 8 Elite Gen 5",
    "gpu": "Adreno 840",
-   "reports": 26
+   "reports": 27
   },
   {
    "name": "AYN Odin 2 Portal",
    "soc": "Snapdragon 8 Gen 2",
    "gpu": "Adreno 740",
-   "reports": 19
+   "reports": 20
   },
   {
    "name": "AYN Odin 3 Max",
@@ -9245,11 +9429,11 @@
    "name": "Samsung Galaxy Z Fold 7",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 5
+   "reports": 6
   },
   {
    "name": "AYANEO Pocket S",
-   "reports": 5
+   "reports": 6
   },
   {
    "name": "Snapdragon 865 device",
@@ -9441,7 +9625,7 @@
    "name": "ASUS ROG Phone 9",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "AYN Odin 2 Pro",
@@ -9501,7 +9685,7 @@
    "name": "Samsung Galaxy S25",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 1
+   "reports": 2
   },
   {
    "name": "Samsung Galaxy Tab S7+",
@@ -9613,7 +9797,7 @@
    "name": "AYN Odin 3 Ultra",
    "soc": "Snapdragon 8 Elite",
    "gpu": "Adreno 830",
-   "reports": 2
+   "reports": 3
   },
   {
    "name": "Motorola Edge (2025)",
@@ -9657,7 +9841,7 @@
    "name": "REDMAGIC 12 Pro",
    "soc": "Snapdragon 8 Elite Extreme Gen 6",
    "gpu": "Adreno 850",
-   "reports": 2
+   "reports": 4
   },
   {
    "name": "Xiaomi 17 Ultra",
@@ -9675,6 +9859,18 @@
    "name": "REDMAGIC 10S Pro",
    "soc": "",
    "gpu": "",
+   "reports": 1
+  },
+  {
+   "name": "Xiaomi 17",
+   "soc": "Snapdragon 8 Elite Gen 5",
+   "gpu": "Adreno 840",
+   "reports": 1
+  },
+  {
+   "name": "AYN Odin 3 Portal",
+   "soc": "Snapdragon 8 Elite",
+   "gpu": "Adreno 830",
    "reports": 1
   }
  ]
