@@ -1,5 +1,35 @@
 [
  {
+  "id": "yyraPQRfRzA",
+  "title": "ODIN 3 Resident Evil 3 Remake DroidDeck 8 Elite 16GB RAM Steam Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-16T12:19:20Z",
+  "length": "6:52",
+  "games": [
+   "Resident Evil 3"
+  ]
+ },
+ {
+  "id": "GbrdGA7qisc",
+  "title": "ODIN 3 Resident Evil 4 Remake DroidDeck 8 Elite 16GB RAM Steam Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-16T12:18:41Z",
+  "length": "8:26",
+  "games": [
+   "Resident Evil 4"
+  ]
+ },
+ {
+  "id": "ujeEze4juXQ",
+  "title": "[Droid Deck] BULLETSTORM Full Clip Edition Gameplay",
+  "channel": "AWESOME JOE PRODUCTIONS",
+  "channelId": "UC7fuySxYaK5DBPnidIQyxYw",
+  "published": "2026-12-16T01:49:26Z",
+  "length": "10:59"
+ },
+ {
   "id": "Ab2ipu_FvRI",
   "title": "DroidDeck, Odin 2 Portal \"Death in the water 2\" #gaming #emulator",
   "channel": "Joystick JO-TI",
@@ -529,7 +559,7 @@
  },
  {
   "id": "VLtzXreVZ5A",
-  "title": "折疊手機玩steam遊戲 | Droid Deck | Unturned實測 | Play Steam game on Honor Magic V3",
+  "title": "折疊手機能玩Steam遊戲 | DroidDeck | Unturned實測 | Play Steam game on Honor Magic V3 ",
   "channel": "Fold Phone Play",
   "channelId": "UCYUf9mRrCQRopR7Nx2IKXng",
   "published": "2026-12-13T01:52:13Z",
@@ -587,7 +617,10 @@
   "channel": "Hispanicguy",
   "channelId": "UCzKplMmp-HuZ7WfES0DQfdQ",
   "published": "2026-12-12T15:35:25Z",
-  "length": "15:10"
+  "length": "15:10",
+  "games": [
+   "DJMAX RESPECT V"
+  ]
  },
  {
   "id": "mWMVyCDISDo",
@@ -1739,7 +1772,7 @@
  {
   "id": "j5T9k5ypSqU",
   "title": "Crazy Kart Legacy 2026 [DroidDeck 0.7.11]",
-  "channel": "llvcxd",
+  "channel": "eunha",
   "channelId": "UCwPM40alMpZJ1FE99FTjQDA",
   "published": "2026-12-03T02:14:49Z",
   "length": "2:44"
@@ -1750,7 +1783,10 @@
   "channel": "Handheld Showdown",
   "channelId": "UCNjMIQQHDhY6lKAPbRxDU4A",
   "published": "2026-12-02T23:25:31Z",
-  "length": "3:17"
+  "length": "3:17",
+  "games": [
+   "Resident Evil 4"
+  ]
  },
  {
   "id": "ms6UR2_qgRw",
@@ -2049,7 +2085,10 @@
   "channel": "Gameplay no Android",
   "channelId": "UCGFMaNKjICOzgxa1DOFKJtg",
   "published": "2026-11-30T08:35:24Z",
-  "length": "6:44"
+  "length": "6:44",
+  "games": [
+   "Resident Evil 4"
+  ]
  },
  {
   "id": "TuvAsQkGhLk",
@@ -3371,7 +3410,10 @@
   "channel": "김수환 (스와)",
   "channelId": "UCyehJQknjM_wGGjzDWPkEEQ",
   "published": "2026-11-21T07:23:12Z",
-  "length": "3:56"
+  "length": "3:56",
+  "games": [
+   "DJMAX RESPECT V"
+  ]
  },
  {
   "id": "ey6iVMB2fVE",
@@ -3631,6 +3673,41 @@
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-11-19T09:43:12Z",
   "length": "13:06"
+ },
+ {
+  "id": "BLJMl8GzCgU",
+  "title": "Resident Evil 4 Demo| DroidDeck 0.7.1 | SD 8 ELITE | Legion Y700 Gen 4 | Steam on Android |",
+  "channel": "TechZoneKID",
+  "channelId": "UCSsfqUxr0J5nl9-eXsK--CQ",
+  "published": "2026-11-18T23:59:59Z",
+  "length": "25:10",
+  "games": [
+   "Resident Evil 4"
+  ]
+ },
+ {
+  "id": "QUhK1sEfADg",
+  "title": "Testing Random Free Steam Games on an S26 Ultra (Droid Deck)",
+  "channel": "NoSiGnAl",
+  "channelId": "UCI_PyJ8GdQlNUp1kSy50giw",
+  "published": "2026-11-18T20:32:24Z",
+  "length": "5:18"
+ },
+ {
+  "id": "uq3oamo7L8E",
+  "title": "Bible Putt Putt or a WTF moment with Droid Deck",
+  "channel": "NoSiGnAl",
+  "channelId": "UCI_PyJ8GdQlNUp1kSy50giw",
+  "published": "2026-11-18T20:02:10Z",
+  "length": "0:50"
+ },
+ {
+  "id": "-NiY-ru1cHs",
+  "title": "Pogo Gnome or a WTF moment with Droid Deck",
+  "channel": "NoSiGnAl",
+  "channelId": "UCI_PyJ8GdQlNUp1kSy50giw",
+  "published": "2026-11-18T19:59:17Z",
+  "length": "0:29"
  },
  {
   "id": "ve5cxjI5pjU",
@@ -5594,7 +5671,7 @@
  {
   "id": "5uEOjYSWC1Q",
   "title": "Overwatch Gameplay using DroidDeck 0.6.0 ver. on Rog 9 Pro[Snapdragon 8 Elite]",
-  "channel": "llvcxd",
+  "channel": "eunha",
   "channelId": "UCwPM40alMpZJ1FE99FTjQDA",
   "published": "2026-10-27T05:32:11Z",
   "length": "18:58",
@@ -5985,6 +6062,17 @@
   "length": "16:53",
   "games": [
    "The Witcher 3: Wild Hunt"
+  ]
+ },
+ {
+  "id": "TuB4hvHmp2s",
+  "title": "Resident Evil 4 (PC Ver.) on Ayn Thor - DroidDeck 0.4.0",
+  "channel": "Fyshtako",
+  "channelId": "UC9GQUnW6O86dSBQkWZ6nBvQ",
+  "published": "2026-10-20T16:00:25Z",
+  "length": "10:02",
+  "games": [
+   "Resident Evil 4"
   ]
  },
  {
