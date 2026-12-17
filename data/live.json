@@ -1,8 +1,8 @@
 {
- "stars": 24991,
- "rank": 1785,
- "forks": 1284,
- "downloads": 2544074,
+ "stars": 25012,
+ "rank": 1782,
+ "forks": 1288,
+ "downloads": 2550064,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20162,
-  "online": 3747
+  "members": 20173,
+  "online": 3290
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1404,
+   "count": 1414,
    "areas": [
     "App",
     "Drivers",
@@ -46,7 +46,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 537,
+   "count": 538,
    "areas": [
     "App",
     "Drivers",
@@ -85,7 +85,7 @@
    "login": "K11MCH1",
    "avatar": "https://avatars.githubusercontent.com/u/81425424?v=4&s=160",
    "url": "https://github.com/K11MCH1",
-   "count": 39,
+   "count": 41,
    "areas": [
     "App",
     "Drivers",
@@ -631,6 +631,15 @@
    ]
   },
   {
+   "login": "phobbi",
+   "avatar": "https://avatars.githubusercontent.com/u/48108970?v=4&s=160",
+   "url": "https://github.com/phobbi",
+   "count": 2,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "realRurichan",
    "avatar": "https://avatars.githubusercontent.com/u/84240213?v=4&s=160",
    "url": "https://github.com/realRurichan",
@@ -670,6 +679,15 @@
    "login": "starwishHi",
    "avatar": "https://avatars.githubusercontent.com/u/121095733?v=4&s=160",
    "url": "https://github.com/starwishHi",
+   "count": 2,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "stevefan1999-personal",
+   "avatar": "https://avatars.githubusercontent.com/u/29133953?v=4&s=160",
+   "url": "https://github.com/stevefan1999-personal",
    "count": 2,
    "areas": [
     "App"
@@ -1198,15 +1216,6 @@
    ]
   },
   {
-   "login": "stevefan1999-personal",
-   "avatar": "https://avatars.githubusercontent.com/u/29133953?v=4&s=160",
-   "url": "https://github.com/stevefan1999-personal",
-   "count": 1,
-   "areas": [
-    "App"
-   ]
-  },
-  {
    "login": "Systina12",
    "avatar": "https://avatars.githubusercontent.com/u/79199102?v=4&s=160",
    "url": "https://github.com/Systina12",
@@ -1360,5 +1369,5 @@
    ]
   }
  ],
- "updated": "2026-12-16T17:07:28.555Z"
+ "updated": "2026-12-16T23:59:23.432Z"
 }
