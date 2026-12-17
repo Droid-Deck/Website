@@ -1,8 +1,8 @@
 {
- "stars": 25012,
- "rank": 1782,
- "forks": 1288,
- "downloads": 2550064,
+ "stars": 25027,
+ "rank": 1778,
+ "forks": 1289,
+ "downloads": 2554957,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20173,
-  "online": 3290
+  "members": 20182,
+  "online": 2923
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1414,
+   "count": 1416,
    "areas": [
     "App",
     "Drivers",
@@ -46,7 +46,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 538,
+   "count": 539,
    "areas": [
     "App",
     "Drivers",
@@ -85,7 +85,7 @@
    "login": "K11MCH1",
    "avatar": "https://avatars.githubusercontent.com/u/81425424?v=4&s=160",
    "url": "https://github.com/K11MCH1",
-   "count": 41,
+   "count": 42,
    "areas": [
     "App",
     "Drivers",
@@ -240,6 +240,15 @@
    ]
   },
   {
+   "login": "daniel-h-0",
+   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
+   "url": "https://github.com/daniel-h-0",
+   "count": 8,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "Dantalian-dev",
    "avatar": "https://avatars.githubusercontent.com/u/235694237?v=4&s=160",
    "url": "https://github.com/Dantalian-dev",
@@ -253,15 +262,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/95131920?v=4&s=160",
    "url": "https://github.com/kmnkv1",
    "count": 8,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "daniel-h-0",
-   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
-   "url": "https://github.com/daniel-h-0",
-   "count": 7,
    "areas": [
     "App"
    ]
@@ -1369,5 +1369,5 @@
    ]
   }
  ],
- "updated": "2026-12-16T23:59:23.432Z"
+ "updated": "2026-12-17T05:44:38.765Z"
 }
