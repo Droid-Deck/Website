@@ -1,8 +1,8 @@
 {
- "stars": 25027,
- "rank": 1778,
+ "stars": 25054,
+ "rank": 1774,
  "forks": 1289,
- "downloads": 2554957,
+ "downloads": 2561614,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20182,
-  "online": 2923
+  "members": 20200,
+  "online": 3195
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1416,
+   "count": 1441,
    "areas": [
     "App",
     "Drivers",
@@ -33,7 +33,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 731,
+   "count": 732,
    "areas": [
     "App",
     "Drivers",
@@ -46,7 +46,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 539,
+   "count": 540,
    "areas": [
     "App",
     "Drivers",
@@ -1369,5 +1369,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T05:44:38.765Z"
+ "updated": "2026-12-17T12:54:56.581Z"
 }
