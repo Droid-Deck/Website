@@ -1,8 +1,8 @@
 {
- "stars": 25054,
- "rank": 1774,
- "forks": 1289,
- "downloads": 2561614,
+ "stars": 25078,
+ "rank": 1773,
+ "forks": 1290,
+ "downloads": 2571256,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20200,
-  "online": 3195
+  "members": 20217,
+  "online": 3530
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1441,
+   "count": 1444,
    "areas": [
     "App",
     "Drivers",
@@ -26,7 +26,8 @@
     "Proton",
     "Website",
     "DroidDeck-Companion-Template",
-    "DroidDeck-Companions"
+    "DroidDeck-Companions",
+    "DroidDeck-Machlator"
    ]
   },
   {
@@ -46,7 +47,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 540,
+   "count": 542,
    "areas": [
     "App",
     "Drivers",
@@ -138,6 +139,15 @@
    ]
   },
   {
+   "login": "ddd-ms",
+   "avatar": "https://avatars.githubusercontent.com/u/88711221?v=4&s=160",
+   "url": "https://github.com/ddd-ms",
+   "count": 14,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "KeegantheVeganat0r",
    "avatar": "https://avatars.githubusercontent.com/u/58369898?v=4&s=160",
    "url": "https://github.com/KeegantheVeganat0r",
@@ -155,15 +165,6 @@
    "areas": [
     "App",
     "Drivers"
-   ]
-  },
-  {
-   "login": "ddd-ms",
-   "avatar": "https://avatars.githubusercontent.com/u/88711221?v=4&s=160",
-   "url": "https://github.com/ddd-ms",
-   "count": 13,
-   "areas": [
-    "App"
    ]
   },
   {
@@ -231,19 +232,19 @@
    ]
   },
   {
-   "login": "sergeymetallic",
-   "avatar": "https://avatars.githubusercontent.com/u/6938136?v=4&s=160",
-   "url": "https://github.com/sergeymetallic",
+   "login": "daniel-h-0",
+   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
+   "url": "https://github.com/daniel-h-0",
    "count": 9,
    "areas": [
     "App"
    ]
   },
   {
-   "login": "daniel-h-0",
-   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
-   "url": "https://github.com/daniel-h-0",
-   "count": 8,
+   "login": "sergeymetallic",
+   "avatar": "https://avatars.githubusercontent.com/u/6938136?v=4&s=160",
+   "url": "https://github.com/sergeymetallic",
+   "count": 9,
    "areas": [
     "App"
    ]
@@ -294,6 +295,24 @@
    ]
   },
   {
+   "login": "Danbro007",
+   "avatar": "https://avatars.githubusercontent.com/u/39893887?v=4&s=160",
+   "url": "https://github.com/Danbro007",
+   "count": 6,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "kaosjammo",
+   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
+   "url": "https://github.com/kaosjammo",
+   "count": 6,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "OmarAlTaki1",
    "avatar": "https://avatars.githubusercontent.com/u/144649942?v=4&s=160",
    "url": "https://github.com/OmarAlTaki1",
@@ -315,15 +334,6 @@
    "login": "coffeemeist3r",
    "avatar": "https://avatars.githubusercontent.com/u/41272328?v=4&s=160",
    "url": "https://github.com/coffeemeist3r",
-   "count": 5,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "Danbro007",
-   "avatar": "https://avatars.githubusercontent.com/u/39893887?v=4&s=160",
-   "url": "https://github.com/Danbro007",
    "count": 5,
    "areas": [
     "App"
@@ -352,15 +362,6 @@
    "login": "JackyChenXY",
    "avatar": "https://avatars.githubusercontent.com/u/191228325?v=4&s=160",
    "url": "https://github.com/JackyChenXY",
-   "count": 5,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "kaosjammo",
-   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
-   "url": "https://github.com/kaosjammo",
    "count": 5,
    "areas": [
     "App"
@@ -1369,5 +1370,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T12:54:56.581Z"
+ "updated": "2026-12-17T21:59:42.377Z"
 }
