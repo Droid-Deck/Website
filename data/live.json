@@ -1,8 +1,8 @@
 {
- "stars": 25155,
- "rank": 1764,
- "forks": 1291,
- "downloads": 2587941,
+ "stars": 25188,
+ "rank": 1761,
+ "forks": 1294,
+ "downloads": 2600636,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20253,
-  "online": 3121
+  "members": 20274,
+  "online": 3618
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1457,
+   "count": 1466,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 733,
+   "count": 736,
    "areas": [
     "App",
     "Drivers",
@@ -277,6 +277,15 @@
    ]
   },
   {
+   "login": "kaosjammo",
+   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
+   "url": "https://github.com/kaosjammo",
+   "count": 7,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "KirkPatrickJunsay",
    "avatar": "https://avatars.githubusercontent.com/u/12691869?v=4&s=160",
    "url": "https://github.com/KirkPatrickJunsay",
@@ -298,15 +307,6 @@
    "login": "Danbro007",
    "avatar": "https://avatars.githubusercontent.com/u/39893887?v=4&s=160",
    "url": "https://github.com/Danbro007",
-   "count": 6,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "kaosjammo",
-   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
-   "url": "https://github.com/kaosjammo",
    "count": 6,
    "areas": [
     "App"
@@ -1235,6 +1235,15 @@
    ]
   },
   {
+   "login": "TheCDJohnson",
+   "avatar": "https://avatars.githubusercontent.com/u/25190709?v=4&s=160",
+   "url": "https://github.com/TheCDJohnson",
+   "count": 1,
+   "areas": [
+    "DroidDeck-Companions"
+   ]
+  },
+  {
    "login": "TideGear",
    "avatar": "https://avatars.githubusercontent.com/u/16357059?v=4&s=160",
    "url": "https://github.com/TideGear",
@@ -1370,5 +1379,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T12:35:27.537Z"
+ "updated": "2026-12-18T21:58:02.454Z"
 }
