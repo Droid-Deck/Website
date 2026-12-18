@@ -1,8 +1,8 @@
 {
- "stars": 25078,
- "rank": 1773,
+ "stars": 25107,
+ "rank": 1770,
  "forks": 1290,
- "downloads": 2571256,
+ "downloads": 2579161,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20217,
-  "online": 3530
+  "members": 20230,
+  "online": 2976
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1444,
+   "count": 1454,
    "areas": [
     "App",
     "Drivers",
@@ -59,7 +59,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 137,
+   "count": 139,
    "areas": [
     "App"
    ]
@@ -195,6 +195,15 @@
    ]
   },
   {
+   "login": "daniel-h-0",
+   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
+   "url": "https://github.com/daniel-h-0",
+   "count": 10,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "FryMcNugget",
    "avatar": "https://avatars.githubusercontent.com/u/358046012?v=4&s=160",
    "url": "https://github.com/FryMcNugget",
@@ -226,15 +235,6 @@
    "login": "0x1Nawaf",
    "avatar": "https://avatars.githubusercontent.com/u/73679429?v=4&s=160",
    "url": "https://github.com/0x1Nawaf",
-   "count": 9,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "daniel-h-0",
-   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
-   "url": "https://github.com/daniel-h-0",
    "count": 9,
    "areas": [
     "App"
@@ -1370,5 +1370,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T21:59:42.377Z"
+ "updated": "2026-12-18T05:12:58.946Z"
 }
