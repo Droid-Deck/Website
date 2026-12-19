@@ -1,8 +1,8 @@
 {
- "stars": 25188,
- "rank": 1761,
- "forks": 1294,
- "downloads": 2600636,
+ "stars": 25202,
+ "rank": 1758,
+ "forks": 1296,
+ "downloads": 2610695,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20274,
-  "online": 3618
+  "members": 20290,
+  "online": 3149
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1466,
+   "count": 1476,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 736,
+   "count": 739,
    "areas": [
     "App",
     "Drivers",
@@ -59,7 +59,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 139,
+   "count": 140,
    "areas": [
     "App"
    ]
@@ -168,6 +168,15 @@
    ]
   },
   {
+   "login": "kaosjammo",
+   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
+   "url": "https://github.com/kaosjammo",
+   "count": 13,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "magarto",
    "avatar": "https://avatars.githubusercontent.com/u/7046240?v=4&s=160",
    "url": "https://github.com/magarto",
@@ -271,15 +280,6 @@
    "login": "jmarti326",
    "avatar": "https://avatars.githubusercontent.com/u/4348632?v=4&s=160",
    "url": "https://github.com/jmarti326",
-   "count": 7,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "kaosjammo",
-   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
-   "url": "https://github.com/kaosjammo",
    "count": 7,
    "areas": [
     "App"
@@ -965,6 +965,15 @@
    ]
   },
   {
+   "login": "jacinpoz",
+   "avatar": "https://avatars.githubusercontent.com/u/1674873?v=4&s=160",
+   "url": "https://github.com/jacinpoz",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "JanPokorny",
    "avatar": "https://avatars.githubusercontent.com/u/4580066?v=4&s=160",
    "url": "https://github.com/JanPokorny",
@@ -1379,5 +1388,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T21:58:02.454Z"
+ "updated": "2026-12-19T05:03:14.227Z"
 }
