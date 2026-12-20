@@ -1,8 +1,8 @@
 {
- "stars": 25348,
+ "stars": 25360,
  "rank": 1744,
  "forks": 1302,
- "downloads": 2668637,
+ "downloads": 2673228,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20368,
-  "online": 3844
+  "members": 20384,
+  "online": 3662
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1492,
+   "count": 1497,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 762,
+   "count": 774,
    "areas": [
     "App",
     "Drivers",
@@ -124,7 +124,7 @@
    "login": "kaosjammo",
    "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
    "url": "https://github.com/kaosjammo",
-   "count": 18,
+   "count": 19,
    "areas": [
     "App"
    ]
@@ -1388,5 +1388,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T17:16:26.553Z"
+ "updated": "2026-12-20T21:30:39.333Z"
 }
