@@ -1,8 +1,8 @@
 {
- "stars": 25277,
- "rank": 1752,
- "forks": 1298,
- "downloads": 2642221,
+ "stars": 25311,
+ "rank": 1748,
+ "forks": 1299,
+ "downloads": 2651994,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20325,
-  "online": 3685
+  "members": 20343,
+  "online": 3197
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1477,
+   "count": 1483,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 747,
+   "count": 757,
    "areas": [
     "App",
     "Drivers",
@@ -47,7 +47,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 544,
+   "count": 545,
    "areas": [
     "App",
     "Drivers",
@@ -59,7 +59,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 140,
+   "count": 142,
    "areas": [
     "App"
    ]
@@ -121,18 +121,18 @@
    ]
   },
   {
-   "login": "2-Shar",
-   "avatar": "https://avatars.githubusercontent.com/u/19225304?v=4&s=160",
-   "url": "https://github.com/2-Shar",
-   "count": 17,
+   "login": "kaosjammo",
+   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
+   "url": "https://github.com/kaosjammo",
+   "count": 18,
    "areas": [
     "App"
    ]
   },
   {
-   "login": "kaosjammo",
-   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
-   "url": "https://github.com/kaosjammo",
+   "login": "2-Shar",
+   "avatar": "https://avatars.githubusercontent.com/u/19225304?v=4&s=160",
+   "url": "https://github.com/2-Shar",
    "count": 17,
    "areas": [
     "App"
@@ -1388,5 +1388,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T21:12:52.232Z"
+ "updated": "2026-12-20T04:52:49.891Z"
 }
