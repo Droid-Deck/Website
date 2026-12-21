@@ -1,8 +1,8 @@
 {
- "stars": 25387,
- "rank": 1744,
- "forks": 1302,
- "downloads": 2680457,
+ "stars": 25435,
+ "rank": 1743,
+ "forks": 1303,
+ "downloads": 2690367,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20399,
-  "online": 2904
+  "members": 20413,
+  "online": 3623
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1507,
+   "count": 1513,
    "areas": [
     "App",
     "Drivers",
@@ -34,20 +34,21 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 779,
+   "count": 782,
    "areas": [
     "App",
     "Drivers",
     "Components",
     "Proton",
-    "Website"
+    "Website",
+    "DroidDeck-Machlator"
    ]
   },
   {
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 553,
+   "count": 554,
    "areas": [
     "App",
     "Drivers",
@@ -1226,6 +1227,15 @@
    ]
   },
   {
+   "login": "Spallop",
+   "avatar": "https://avatars.githubusercontent.com/u/21183392?v=4&s=160",
+   "url": "https://github.com/Spallop",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "Systina12",
    "avatar": "https://avatars.githubusercontent.com/u/79199102?v=4&s=160",
    "url": "https://github.com/Systina12",
@@ -1388,5 +1398,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T05:28:40.499Z"
+ "updated": "2026-12-21T15:01:01.410Z"
 }
