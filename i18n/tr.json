@@ -176,6 +176,5 @@
   "faq.q11": "Oyun kolları çalışır mı?",
   "faq.a11": "Evet. Yerleşik kontroller, Bluetooth ve USB kollar çalışır, bölünmüş ekran için birkaçını eşleştirebilirsiniz. Dokunmatik kontroller de var.",
   "faq.q12": "Düzeltmeleri erken nasıl alırım ya da hatayı nasıl bildiririm?",
-  "faq.a12": "Preview sürümleri uygulamada Updates > Preview altındadır. Hatalar için #bug-reports kanalına Share logs'tan aldığınız zip ile yazın.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview sürümleri uygulamada Updates > Preview altındadır. Hatalar için #bug-reports kanalına Share logs'tan aldığınız zip ile yazın."
 }

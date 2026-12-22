@@ -176,6 +176,5 @@
   "faq.q11": "手把能用嗎？",
   "faq.a11": "能。內建控制、藍牙和 USB 手把都支援，還能配對多支手把進行分割畫面。也有觸控操作。",
   "faq.q12": "如何提早取得修正或回報 bug？",
-  "faq.a12": "Preview 版本在應用程式內的 Updates > Preview。回報 bug 請到 #bug-reports 發文，並附上 Share logs 產生的 zip。",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview 版本在應用程式內的 Updates > Preview。回報 bug 請到 #bug-reports 發文，並附上 Share logs 產生的 zip。"
 }

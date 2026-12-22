@@ -176,6 +176,5 @@
   "faq.q11": "Apakah controller bisa dipakai?",
   "faq.a11": "Bisa. Kontrol bawaan, gamepad Bluetooth, dan USB semuanya berfungsi, dan kamu bisa memasangkan beberapa untuk layar terbagi. Ada juga kontrol sentuh.",
   "faq.q12": "Bagaimana cara dapat perbaikan lebih awal atau melaporkan bug?",
-  "faq.a12": "Build Preview ada di aplikasi di Updates > Preview. Untuk bug, posting di #bug-reports bersama zip dari Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Build Preview ada di aplikasi di Updates > Preview. Untuk bug, posting di #bug-reports bersama zip dari Share logs."
 }

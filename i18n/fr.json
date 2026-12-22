@@ -176,6 +176,5 @@
   "faq.q11": "Les manettes fonctionnent-elles ?",
   "faq.a11": "Oui. Les commandes intégrées, les manettes Bluetooth et USB fonctionnent, et tu peux en associer plusieurs pour l'écran partagé. Il y a aussi des commandes tactiles.",
   "faq.q12": "Comment avoir les correctifs en avance ou signaler un bug ?",
-  "faq.a12": "Les versions Preview sont dans l'app sous Updates > Preview. Pour un bug, poste dans #bug-reports avec le zip de Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Les versions Preview sont dans l'app sous Updates > Preview. Pour un bug, poste dans #bug-reports avec le zip de Share logs."
 }

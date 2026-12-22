@@ -176,6 +176,5 @@
   "faq.q11": "Os comandos funcionam?",
   "faq.a11": "Sim. Controlos integrados, comandos Bluetooth e USB funcionam, e pode emparelhar vários para ecrã dividido. Também há controlos táteis.",
   "faq.q12": "Como obtenho correções mais cedo ou reporto um bug?",
-  "faq.a12": "As versões Preview estão na aplicação em Updates > Preview. Para bugs, publique no #bug-reports com o zip de Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "As versões Preview estão na aplicação em Updates > Preview. Para bugs, publique no #bug-reports com o zip de Share logs."
 }

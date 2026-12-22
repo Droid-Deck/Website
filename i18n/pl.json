@@ -176,6 +176,5 @@
   "faq.q11": "Czy kontrolery działają?",
   "faq.a11": "Tak. Wbudowane sterowanie oraz pady Bluetooth i USB działają, a kilka możesz sparować do trybu podzielonego ekranu. Są też sterowanie dotykowe.",
   "faq.q12": "Jak dostać poprawki wcześniej lub zgłosić błąd?",
-  "faq.a12": "Wersje Preview są w aplikacji w Updates > Preview. Błędy zgłaszaj w #bug-reports z plikiem zip z Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Wersje Preview są w aplikacji w Updates > Preview. Błędy zgłaszaj w #bug-reports z plikiem zip z Share logs."
 }

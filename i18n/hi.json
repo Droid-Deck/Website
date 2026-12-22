@@ -176,6 +176,5 @@
   "faq.q11": "क्या कंट्रोलर चलते हैं?",
   "faq.a11": "हाँ। बिल्ट-इन कंट्रोल, Bluetooth और USB पैड सब चलते हैं, और स्प्लिट स्क्रीन के लिए कई पेयर कर सकते हैं। टच कंट्रोल भी हैं।",
   "faq.q12": "सुधार जल्दी कैसे पाएँ या बग कैसे बताएँ?",
-  "faq.a12": "Preview बिल्ड ऐप में Updates > Preview के तहत हैं। बग के लिए #bug-reports में Share logs की zip के साथ पोस्ट करें।",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview बिल्ड ऐप में Updates > Preview के तहत हैं। बग के लिए #bug-reports में Share logs की zip के साथ पोस्ट करें।"
 }

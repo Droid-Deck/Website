@@ -176,6 +176,5 @@
   "faq.q11": "Fungují ovladače?",
   "faq.a11": "Ano. Vestavěné ovladače, Bluetooth i USB gamepady fungují a víc jich můžeš spárovat pro rozdělenou obrazovku. K dispozici jsou i dotykové ovladače.",
   "faq.q12": "Jak získám opravy dřív nebo nahlásím chybu?",
-  "faq.a12": "Preview buildy jsou v aplikaci v Updates > Preview. Chyby piš do #bug-reports se zipem ze Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview buildy jsou v aplikaci v Updates > Preview. Chyby piš do #bug-reports se zipem ze Share logs."
 }

@@ -176,6 +176,5 @@
   "faq.q11": "Fungerer kontrollere?",
   "faq.a11": "Ja. Innebygde kontroller, Bluetooth- og USB-kontrollere fungerer, og du kan koble til flere for delt skjerm. Det finnes også berøringskontroller.",
   "faq.q12": "Hvordan får jeg rettelser tidlig eller melder en feil?",
-  "faq.a12": "Preview-bygg finner du i appen under Updates > Preview. Feil melder du i #bug-reports med zip-filen fra Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview-bygg finner du i appen under Updates > Preview. Feil melder du i #bug-reports med zip-filen fra Share logs."
 }
