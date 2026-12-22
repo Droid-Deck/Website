@@ -176,6 +176,5 @@
   "faq.q11": "Funktionieren Controller?",
   "faq.a11": "Ja. Eingebaute Steuerung, Bluetooth- und USB-Controller funktionieren, und du kannst mehrere für Splitscreen koppeln. Touch-Steuerung gibt es auch.",
   "faq.q12": "Wie bekomme ich Fixes früher oder melde einen Bug?",
-  "faq.a12": "Preview-Builds findest du in der App unter Updates > Preview. Bugs postest du in #bug-reports, zusammen mit dem Zip von Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview-Builds findest du in der App unter Updates > Preview. Bugs postest du in #bug-reports, zusammen mit dem Zip von Share logs."
 }

@@ -176,6 +176,5 @@
   "faq.q11": "Fungerar handkontroller?",
   "faq.a11": "Ja. Inbyggda kontroller samt Bluetooth- och USB-handkontroller fungerar, och du kan para flera för delad skärm. Det finns även touchkontroller.",
   "faq.q12": "Hur får jag rättningar tidigt eller rapporterar en bugg?",
-  "faq.a12": "Preview-byggen finns i appen under Updates > Preview. För buggar, skriv i #bug-reports med zip-filen från Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview-byggen finns i appen under Updates > Preview. För buggar, skriv i #bug-reports med zip-filen från Share logs."
 }

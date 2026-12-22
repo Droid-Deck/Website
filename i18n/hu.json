@@ -176,6 +176,5 @@
   "faq.q11": "Működnek a kontrollerek?",
   "faq.a11": "Igen. A beépített vezérlők, a Bluetooth és USB kontrollerek mind működnek, és több is párosítható osztott képernyőhöz. Érintős vezérlők is vannak.",
   "faq.q12": "Hogyan kapok korábban javításokat, vagy jelentek hibát?",
-  "faq.a12": "A Preview buildek az appban vannak az Updates > Preview alatt. Hibához írj a #bug-reports csatornába a Share logs zipjével.",
-  "tag.preview": "Preview"
+  "faq.a12": "A Preview buildek az appban vannak az Updates > Preview alatt. Hibához írj a #bug-reports csatornába a Share logs zipjével."
 }

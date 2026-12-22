@@ -176,6 +176,5 @@
   "faq.q11": "I controller funzionano?",
   "faq.a11": "Sì. Comandi integrati, controller Bluetooth e USB funzionano, e puoi collegarne più di uno per lo schermo diviso. Ci sono anche i controlli touch.",
   "faq.q12": "Come ricevo le correzioni in anticipo o segnalo un bug?",
-  "faq.a12": "Le build Preview sono nell'app in Updates > Preview. Per i bug, scrivi in #bug-reports con lo zip di Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Le build Preview sono nell'app in Updates > Preview. Per i bug, scrivi in #bug-reports con lo zip di Share logs."
 }

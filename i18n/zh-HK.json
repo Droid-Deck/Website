@@ -176,6 +176,5 @@
   "faq.q11": "手制用到嗎？",
   "faq.a11": "用到。內建控制、藍牙同 USB 手制都支援，仲可以配對多個手制玩分割畫面。亦有觸控操作。",
   "faq.q12": "點樣提早攞到修正或者回報 bug？",
-  "faq.a12": "Preview 版本喺應用程式入面嘅 Updates > Preview。回報 bug 請去 #bug-reports 發帖，並附上 Share logs 產生嘅 zip。",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview 版本喺應用程式入面嘅 Updates > Preview。回報 bug 請去 #bug-reports 發帖，並附上 Share logs 產生嘅 zip。"
 }

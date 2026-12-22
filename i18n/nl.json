@@ -176,6 +176,5 @@
   "faq.q11": "Werken controllers?",
   "faq.a11": "Ja. Ingebouwde knoppen, Bluetooth- en USB-controllers werken, en je kunt er meerdere koppelen voor split screen. Er zijn ook touchbesturingen.",
   "faq.q12": "Hoe krijg ik fixes eerder of meld ik een bug?",
-  "faq.a12": "Preview-builds staan in de app onder Updates > Preview. Voor bugs post je in #bug-reports met de zip van Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview-builds staan in de app onder Updates > Preview. Voor bugs post je in #bug-reports met de zip van Share logs."
 }

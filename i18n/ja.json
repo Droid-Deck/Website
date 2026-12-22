@@ -176,6 +176,5 @@
   "faq.q11": "コントローラーは使えますか?",
   "faq.a11": "はい。内蔵コントロール、BluetoothやUSBのコントローラーに対応し、画面分割用に複数台をペアリングできます。タッチ操作もあります。",
   "faq.q12": "修正を早く入手するには?不具合の報告方法は?",
-  "faq.a12": "PreviewビルドはアプリのUpdates > Previewにあります。不具合は#bug-reportsに、Share logsのzipを添えて投稿してください。",
-  "tag.preview": "Preview"
+  "faq.a12": "PreviewビルドはアプリのUpdates > Previewにあります。不具合は#bug-reportsに、Share logsのzipを添えて投稿してください。"
 }

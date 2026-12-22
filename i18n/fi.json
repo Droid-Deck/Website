@@ -176,6 +176,5 @@
   "faq.q11": "Toimivatko ohjaimet?",
   "faq.a11": "Toimivat. Sisäänrakennetut ohjaimet sekä Bluetooth- ja USB-ohjaimet toimivat, ja voit yhdistää useita jaettua näyttöä varten. Myös kosketusohjaimet löytyvät.",
   "faq.q12": "Miten saan korjaukset ajoissa tai ilmoitan virheestä?",
-  "faq.a12": "Preview-versiot löytyvät sovelluksesta kohdasta Updates > Preview. Virheistä kirjoita kanavalle #bug-reports ja liitä mukaan zip kohdasta Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview-versiot löytyvät sovelluksesta kohdasta Updates > Preview. Virheistä kirjoita kanavalle #bug-reports ja liitä mukaan zip kohdasta Share logs."
 }

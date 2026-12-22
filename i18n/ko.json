@@ -176,6 +176,5 @@
   "faq.q11": "컨트롤러도 되나요?",
   "faq.a11": "네. 내장 컨트롤, Bluetooth와 USB 패드가 모두 동작하고, 화면 분할용으로 여러 개를 페어링할 수 있어요. 터치 컨트롤도 있습니다.",
   "faq.q12": "수정 사항을 먼저 받거나 버그를 신고하려면?",
-  "faq.a12": "Preview 빌드는 앱의 Updates > Preview에 있습니다. 버그는 #bug-reports에 Share logs로 만든 zip과 함께 올려 주세요.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview 빌드는 앱의 Updates > Preview에 있습니다. 버그는 #bug-reports에 Share logs로 만든 zip과 함께 올려 주세요."
 }

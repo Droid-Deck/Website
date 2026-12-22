@@ -176,6 +176,5 @@
   "faq.q11": "هل تعمل أذرع التحكم؟",
   "faq.a11": "نعم. تعمل عناصر التحكم المدمجة وأذرع Bluetooth وUSB، ويمكنك إقران عدة أذرع للشاشة المقسمة. وتوجد أيضاً أزرار اللمس.",
   "faq.q12": "كيف أحصل على الإصلاحات مبكراً أو أبلّغ عن خطأ؟",
-  "faq.a12": "إصدارات Preview داخل التطبيق ضمن Updates > Preview. للأخطاء، اكتب في #bug-reports مع ملف zip من Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "إصدارات Preview داخل التطبيق ضمن Updates > Preview. للأخطاء، اكتب في #bug-reports مع ملف zip من Share logs."
 }

@@ -176,6 +176,5 @@
   "faq.q11": "¿Funcionan los mandos?",
   "faq.a11": "Sí. Los controles integrados, los mandos Bluetooth y USB funcionan, y puedes emparejar varios para pantalla dividida. También hay controles táctiles.",
   "faq.q12": "¿Cómo obtengo correcciones antes o reporto un error?",
-  "faq.a12": "Las versiones Preview están en la app, en Updates > Preview. Para errores, publica en #bug-reports con el zip de Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Las versiones Preview están en la app, en Updates > Preview. Para errores, publica en #bug-reports con el zip de Share logs."
 }

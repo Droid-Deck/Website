@@ -176,6 +176,5 @@
   "faq.q11": "จอยใช้ได้ไหม",
   "faq.a11": "ได้ ปุ่มในตัว จอย Bluetooth และ USB ใช้ได้หมด และจับคู่หลายตัวเพื่อแบ่งหน้าจอได้ มีปุ่มควบคุมแบบสัมผัสด้วย",
   "faq.q12": "จะรับการแก้ไขก่อนใครหรือรายงานบั๊กได้อย่างไร",
-  "faq.a12": "บิลด์ Preview อยู่ในแอปที่ Updates > Preview ส่วนบั๊กให้โพสต์ใน #bug-reports พร้อมไฟล์ zip จาก Share logs",
-  "tag.preview": "Preview"
+  "faq.a12": "บิลด์ Preview อยู่ในแอปที่ Updates > Preview ส่วนบั๊กให้โพสต์ใน #bug-reports พร้อมไฟล์ zip จาก Share logs"
 }

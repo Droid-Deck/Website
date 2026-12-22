@@ -176,6 +176,5 @@
   "faq.q11": "Virker controllere?",
   "faq.a11": "Ja. Indbyggede kontroller, Bluetooth- og USB-controllere virker, og du kan parre flere til delt skærm. Der er også touch-kontroller.",
   "faq.q12": "Hvordan får jeg rettelser tidligt eller melder en fejl?",
-  "faq.a12": "Preview-builds findes i appen under Updates > Preview. Fejl skriver du i #bug-reports med zip-filen fra Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview-builds findes i appen under Updates > Preview. Fejl skriver du i #bug-reports med zip-filen fra Share logs."
 }

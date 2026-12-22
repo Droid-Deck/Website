@@ -176,6 +176,5 @@
   "faq.q11": "Do controllers work?",
   "faq.a11": "Yes. Built-in controls, Bluetooth and USB pads all work, and you can pair several for split screen. There are touch controls too.",
   "faq.q12": "How do I get fixes early or report a bug?",
-  "faq.a12": "Preview builds are in the app under Updates > Preview. For bugs, post in #bug-reports with the zip from Share logs.",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview builds are in the app under Updates > Preview. For bugs, post in #bug-reports with the zip from Share logs."
 }

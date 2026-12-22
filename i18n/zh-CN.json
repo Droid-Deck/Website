@@ -176,6 +176,5 @@
   "faq.q11": "手柄能用吗？",
   "faq.a11": "能。内置控制、蓝牙和 USB 手柄都支持，还能配对多个手柄进行分屏。也有触控操作。",
   "faq.q12": "如何提前获得修复或反馈 bug？",
-  "faq.a12": "Preview 版本在应用内的 Updates > Preview。反馈 bug 请到 #bug-reports 发帖，并附上 Share logs 生成的 zip。",
-  "tag.preview": "Preview"
+  "faq.a12": "Preview 版本在应用内的 Updates > Preview。反馈 bug 请到 #bug-reports 发帖，并附上 Share logs 生成的 zip。"
 }
