@@ -1,15 +1,50 @@
 [
  {
+  "id": "Doy9MVRP-Wk",
+  "title": "Dragon Ball Sparking! Ayn Odin 3 - #sparkingzero #dragonball #dragonballz #droiddeck",
+  "channel": "Chocolinguss",
+  "channelId": "UC3ohLRI0jCYdNBSvfBHkXtg",
+  "published": "2026-12-22T20:01:34Z",
+  "length": "1:00"
+ },
+ {
+  "id": "8_sbRSsIO1w",
+  "title": "DroidDeck MALI v 0.5.8🔥game test DX12 W2K22 ‼️how to add game✅ don't skip video‼️",
+  "channel": "dimensity_only",
+  "channelId": "UC1TFiJ6jrQ7mlmc_ZOeJfvQ",
+  "published": "2026-12-22T18:36:44Z",
+  "length": "17:21"
+ },
+ {
+  "id": "Yu3MJgOc2Ps",
+  "title": "I Tested Recompa and DroidDeck on My AYN Thor... Which One Wins",
+  "channel": "Charlez Ketchum",
+  "channelId": "UCjFWPRSxOdclkDd7srImhuA",
+  "published": "2026-12-22T17:09:27Z",
+  "length": "11:39"
+ },
+ {
+  "id": "cvm3R6_4usc",
+  "title": "Snapdragon 8 Elite Extreme Gen 6 | Far Cry 6 | DroidDeck",
+  "channel": "ironfist113",
+  "channelId": "UCTELvpNerauZylUeZUzdq_w",
+  "published": "2026-12-22T14:20:31Z",
+  "length": "10:28"
+ },
+ {
   "id": "INNcngSiPrw",
   "title": "ODIN 3 Dragon Age Inquisition DroidDeck 8 Elite 16GB RAM EA App Version.",
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-22T11:18:18Z",
-  "length": "7:57"
+  "length": "7:57",
+  "games": [
+   "Dragon Age Inquisition"
+  ]
  },
  {
   "id": "oukk3mWZftc",
-  "title": "ODIN 3 Shadow Of Mordor DroidDeck 8 Elite 16GB RAM GOG Version.",
+  "title": "ODIN 3 Shadow Of Mordor Ultra Settings DroidDeck 8 Elite 16GB RAM GOG Version.",
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-22T11:17:11Z",
@@ -110,7 +145,10 @@
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-21T12:19:55Z",
-  "length": "12:49"
+  "length": "12:49",
+  "games": [
+   "Like a Dragon Gaiden: The Man Who Erased His Name"
+  ]
  },
  {
   "id": "j1KDW3uVtUE",
@@ -129,7 +167,10 @@
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-21T10:40:27Z",
-  "length": "7:42"
+  "length": "7:42",
+  "games": [
+   "Slime Rancher 2"
+  ]
  },
  {
   "id": "mlcnIpGT9DA",
@@ -137,7 +178,10 @@
   "channel": "dimensity_only",
   "channelId": "UC1TFiJ6jrQ7mlmc_ZOeJfvQ",
   "published": "2026-12-21T09:09:24Z",
-  "length": "13:52"
+  "length": "13:52",
+  "games": [
+   "Resident Evil Village"
+  ]
  },
  {
   "id": "LMJd7m5uZOY",
@@ -213,7 +257,10 @@
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-20T18:27:43Z",
-  "length": "17:21"
+  "length": "17:21",
+  "games": [
+   "Silent Hill 2"
+  ]
  },
  {
   "id": "WYO-HdqNWNU",
@@ -221,7 +268,10 @@
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-20T18:25:45Z",
-  "length": "13:52"
+  "length": "13:52",
+  "games": [
+   "Yakuza: Like a Dragon"
+  ]
  },
  {
   "id": "TqkUjd_EU3I",
@@ -261,7 +311,10 @@
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-20T13:58:57Z",
-  "length": "9:11"
+  "length": "9:11",
+  "games": [
+   "Just Cause 4"
+  ]
  },
  {
   "id": "j2BmmnGU1as",
@@ -277,7 +330,10 @@
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-20T13:56:41Z",
-  "length": "9:14"
+  "length": "9:14",
+  "games": [
+   "Like a Dragon: Infinite Wealth"
+  ]
  },
  {
   "id": "Lq7I_jeJAjs",
@@ -336,7 +392,10 @@
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
   "published": "2026-12-19T19:44:30Z",
-  "length": "8:21"
+  "length": "8:21",
+  "games": [
+   "Tales of Berseria Remastered"
+  ]
  },
  {
   "id": "T3-h-AL5xOA",
@@ -344,7 +403,10 @@
   "channel": "Mobilasion",
   "channelId": "UC4CDQwKx3sfYanxZ3iRkJ1w",
   "published": "2026-12-19T19:44:27Z",
-  "length": "43:31"
+  "length": "43:31",
+  "games": [
+   "Rocket League"
+  ]
  },
  {
   "id": "zrw0DBMkGs0",
@@ -632,7 +694,10 @@
   "channel": "eunha",
   "channelId": "UCwPM40alMpZJ1FE99FTjQDA",
   "published": "2026-12-17T02:15:09Z",
-  "length": "19:45"
+  "length": "19:45",
+  "games": [
+   "Dota 2"
+  ]
  },
  {
   "id": "QqTmX1f4bdQ",
@@ -688,7 +753,10 @@
   "channel": "Manuel Yoo",
   "channelId": "UCIHBs0-6BSo3ui5p6a0vpXQ",
   "published": "2026-12-16T15:37:26Z",
-  "length": "5:02"
+  "length": "5:02",
+  "games": [
+   "Rocket League"
+  ]
  },
  {
   "id": "yyraPQRfRzA",
@@ -2566,7 +2634,10 @@
   "channel": "ASEbrahim",
   "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
   "published": "2026-12-02T17:05:03Z",
-  "length": "3:22"
+  "length": "3:22",
+  "games": [
+   "Resident Evil Village"
+  ]
  },
  {
   "id": "Wg5WI-vkmQw",
@@ -3534,6 +3605,14 @@
   "length": "2:26"
  },
  {
+  "id": "boiYjpX1YXc",
+  "title": "Novo DroidDeck 0.7.1 Atualizado 2026 — Steam de Verdade e Xbox Cloud Gaming no Celular!",
+  "channel": "Modzmzin",
+  "channelId": "UCcjJ4BwEu5RnFOs3U_Pffyg",
+  "published": "2026-11-24T15:01:55Z",
+  "length": "0:26"
+ },
+ {
   "id": "A3KvaxpihdA",
   "title": "Counter Strike 2 Android — Droid Deck 0.7.1",
   "channel": "nap.",
@@ -3633,6 +3712,22 @@
   ]
  },
  {
+  "id": "QpRF5BY5J5w",
+  "title": "Mortal Kombat 1 en Odin 3 Droiddeck ",
+  "channel": "EmulatorGamer",
+  "channelId": "UCBwiKm90uzh1-JHuB8RqZyg",
+  "published": "2026-11-24T02:24:21Z",
+  "length": "9:30"
+ },
+ {
+  "id": "8YJhMJV5dIY",
+  "title": "DOOM (2016) | DroidDeck 0.7.1 | SD 8 ELITE | Legion Y700 Gen 4 | Steam on Android |",
+  "channel": "TechZoneKID",
+  "channelId": "UCSsfqUxr0J5nl9-eXsK--CQ",
+  "published": "2026-11-23T23:00:37Z",
+  "length": "20:41"
+ },
+ {
   "id": "AUqvSK0kVYA",
   "title": "ODIN 3 Lies of P DroidDeck 8 Elite 16GB RAM Steam Version.",
   "channel": "Not Only Retro",
@@ -3653,6 +3748,14 @@
   "games": [
    "Dead as Disco"
   ]
+ },
+ {
+  "id": "nI5DXMBlLWU",
+  "title": "Snapdragon 8 Gen 2 vs 8 Elite vs 8 Elite Gen 5 | 5 PC Games Tested in DroidDeck 0.7.1 Pt 2",
+  "channel": "GWB Handhelds",
+  "channelId": "UCu1Cqw5A5T5tErKjFmqlozQ",
+  "published": "2026-11-23T06:45:41Z",
+  "length": "4:59"
  },
  {
   "id": "7i-vA4ijG30",
@@ -3686,6 +3789,14 @@
   "games": [
    "Assassin's Creed Mirage"
   ]
+ },
+ {
+  "id": "Pbscdvl3lPw",
+  "title": "6 AAA PC Games on Android?! DroidDeck 8-Game Showcase...",
+  "channel": "Jonny Gamez",
+  "channelId": "UCjBYYTvpnmewsbmanY4V8VQ",
+  "published": "2026-11-21T21:51:43Z",
+  "length": "34:16"
  },
  {
   "id": "TckkNf_NpqE",
@@ -3776,6 +3887,14 @@
   ]
  },
  {
+  "id": "8e3i6MuUHqk",
+  "title": "DroidDeck on the Anbernic RG477M! (And, some first impressions)",
+  "channel": "Joey's Retro Handhelds",
+  "channelId": "UCwUiHJUm1wpSaUXiQt_H12A",
+  "published": "2026-11-21T16:12:37Z",
+  "length": "11:13"
+ },
+ {
   "id": "IboGnv1_cRk",
   "title": "DJMAX RESPECT V in ArtBook Signing Event (DroidDeck)",
   "channel": "김수환 (스와)",
@@ -3809,6 +3928,14 @@
   ]
  },
  {
+  "id": "JUu_U_ayXMs",
+  "title": "AYN Odin 3 Portal - Testing Games YOU Asked For via DroidDeck",
+  "channel": "CD's Retro Corner",
+  "channelId": "UCfXSc3JsCiSdYr2kEobiiKw",
+  "published": "2026-11-20T19:14:06Z",
+  "length": "9:28"
+ },
+ {
   "id": "t644MQNn2Y8",
   "title": "ODIN 3 More Red Dead Redemption 2 DroidDeck 8 Elite 16GB RAM Steam Version.",
   "channel": "Not Only Retro",
@@ -3829,6 +3956,14 @@
   "games": [
    "Metal Gear Rising Revengeance"
   ]
+ },
+ {
+  "id": "Uh2OTaLfIoQ",
+  "title": "Droiddeck 0.7.1 deep space",
+  "channel": "Leng Vang",
+  "channelId": "UCmVh4RIlP_4y6NuyHX0IBzw",
+  "published": "2026-11-20T07:14:17Z",
+  "length": "5:23"
  },
  {
   "id": "qqTzKeI19yI",
@@ -3895,6 +4030,14 @@
   "games": [
    "Resident Evil 4"
   ]
+ },
+ {
+  "id": "QUhK1sEfADg",
+  "title": "Testing Random Free Steam Games on an S26 Ultra (Droid Deck)",
+  "channel": "NoSiGnAl",
+  "channelId": "UCI_PyJ8GdQlNUp1kSy50giw",
+  "published": "2026-11-18T20:32:24Z",
+  "length": "5:18"
  },
  {
   "id": "ve5cxjI5pjU",
@@ -4037,6 +4180,17 @@
   "length": "14:08",
   "games": [
    "Alien: Isolation"
+  ]
+ },
+ {
+  "id": "p-i77lqQ44M",
+  "title": "Like a Dragon Infinite Wealth on Legion Y700 Gen4 #droiddeck #sd8elite #y700gen4 #likeadragon #y700",
+  "channel": "TechZoneKID",
+  "channelId": "UCSsfqUxr0J5nl9-eXsK--CQ",
+  "published": "2026-11-16T15:37:24Z",
+  "length": "0:20",
+  "games": [
+   "Like a Dragon: Infinite Wealth"
   ]
  },
  {
@@ -5096,6 +5250,17 @@
   ]
  },
  {
+  "id": "vy6fYPN6qfw",
+  "title": "Like a Dragon - Infinite Wealth | DroidDeck 0.6.9 | SD 8 ELITE | Legion Y700 Gen 4 | Steam/Android |",
+  "channel": "TechZoneKID",
+  "channelId": "UCSsfqUxr0J5nl9-eXsK--CQ",
+  "published": "2026-11-05T09:30:30Z",
+  "length": "12:38",
+  "games": [
+   "Like a Dragon: Infinite Wealth"
+  ]
+ },
+ {
   "id": "P16eo6gnwUM",
   "title": "Castlevania belmont's curse guía para Android !  Gamehub, Droiddeck y Port✅",
   "channel": "cliconline",
@@ -5610,6 +5775,28 @@
   "length": "6:40",
   "games": [
    "Ninja Gaiden Sigma 2"
+  ]
+ },
+ {
+  "id": "gfMimdmUUzQ",
+  "title": "Resident Evil REQUIEM Legion Y700 Gen4 #sd8elite #y700gen4 #re9requiem #droiddeck #steam #legion",
+  "channel": "TechZoneKID",
+  "channelId": "UCSsfqUxr0J5nl9-eXsK--CQ",
+  "published": "2026-10-29T18:13:10Z",
+  "length": "0:21",
+  "games": [
+   "Resident Evil Requiem"
+  ]
+ },
+ {
+  "id": "0Usal_N8Q-g",
+  "title": "Dota 2 Fixed VAC on DroidDeck ver.0.6.0",
+  "channel": "eunha",
+  "channelId": "UCwPM40alMpZJ1FE99FTjQDA",
+  "published": "2026-10-29T10:44:30Z",
+  "length": "12:05",
+  "games": [
+   "Dota 2"
   ]
  },
  {
@@ -6396,6 +6583,28 @@
   ]
  },
  {
+  "id": "quZAOn6zpW4",
+  "title": "Dota 2 on android | DroidDeck 0.4.0 | RedMagic 11 pro | snapdragon 8 elite gen 5",
+  "channel": "REDMAGIC 11 PRO",
+  "channelId": "UCfIvbxK_opEnV2RIWB4NzYg",
+  "published": "2026-10-18T10:27:23Z",
+  "length": "9:18",
+  "games": [
+   "Dota 2"
+  ]
+ },
+ {
+  "id": "mSkIalGSPpQ",
+  "title": "HELLDIVERS 2 - DroidDeck 0.4 - Red Magic 11s Pro - Snapdragon gen 5",
+  "channel": "Tortellino game ",
+  "channelId": "UC-MSOSFcrZFLztqXfrzKmHA",
+  "published": "2026-10-18T09:50:59Z",
+  "length": "23:51",
+  "games": [
+   "Helldivers 2"
+  ]
+ },
+ {
   "id": "W3lQ6vnHDzs",
   "title": "The Saboteur - DroidDeck v0.4.0 - Y700 Gen 5",
   "channel": "Bobi",
@@ -6922,6 +7131,17 @@
   "length": "18:48",
   "games": [
    "Castlevania: Belmont's Curse"
+  ]
+ },
+ {
+  "id": "m6tM0ROkn-4",
+  "title": "DroidDeck: Helldivers 2/ 8Elite Gen5/ Redmagic 11 Pro ",
+  "channel": "Luis Gaming Test",
+  "channelId": "UCBHP3knIEOkfGXRgToht5bg",
+  "published": "2026-10-05T21:35:48Z",
+  "length": "20:30",
+  "games": [
+   "Helldivers 2"
   ]
  },
  {
