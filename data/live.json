@@ -1,8 +1,8 @@
 {
- "stars": 25466,
- "rank": 1740,
- "forks": 1302,
- "downloads": 2699281,
+ "stars": 25530,
+ "rank": 1734,
+ "forks": 1306,
+ "downloads": 2711522,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20430,
-  "online": 3328
+  "members": 20457,
+  "online": 3408
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1522,
+   "count": 1539,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 788,
+   "count": 830,
    "areas": [
     "App",
     "Drivers",
@@ -48,7 +48,7 @@
    "login": "The412Banner",
    "avatar": "https://avatars.githubusercontent.com/u/205237651?v=4&s=160",
    "url": "https://github.com/The412Banner",
-   "count": 555,
+   "count": 612,
    "areas": [
     "App",
     "Drivers",
@@ -60,7 +60,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 148,
+   "count": 150,
    "areas": [
     "App"
    ]
@@ -69,7 +69,7 @@
    "login": "ovurrsl",
    "avatar": "https://avatars.githubusercontent.com/u/92828257?v=4&s=160",
    "url": "https://github.com/ovurrsl",
-   "count": 78,
+   "count": 80,
    "areas": [
     "App"
    ]
@@ -84,10 +84,19 @@
    ]
   },
   {
+   "login": "kaosjammo",
+   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
+   "url": "https://github.com/kaosjammo",
+   "count": 55,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "K11MCH1",
    "avatar": "https://avatars.githubusercontent.com/u/81425424?v=4&s=160",
    "url": "https://github.com/K11MCH1",
-   "count": 42,
+   "count": 45,
    "areas": [
     "App",
     "Drivers",
@@ -104,10 +113,10 @@
    ]
   },
   {
-   "login": "kaosjammo",
-   "avatar": "https://avatars.githubusercontent.com/u/8018115?v=4&s=160",
-   "url": "https://github.com/kaosjammo",
-   "count": 24,
+   "login": "ddd-ms",
+   "avatar": "https://avatars.githubusercontent.com/u/88711221?v=4&s=160",
+   "url": "https://github.com/ddd-ms",
+   "count": 26,
    "areas": [
     "App"
    ]
@@ -116,7 +125,7 @@
    "login": "kingokksa",
    "avatar": "https://avatars.githubusercontent.com/u/47888451?v=4&s=160",
    "url": "https://github.com/kingokksa",
-   "count": 23,
+   "count": 25,
    "areas": [
     "App"
    ]
@@ -134,16 +143,7 @@
    "login": "2-Shar",
    "avatar": "https://avatars.githubusercontent.com/u/19225304?v=4&s=160",
    "url": "https://github.com/2-Shar",
-   "count": 17,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "ddd-ms",
-   "avatar": "https://avatars.githubusercontent.com/u/88711221?v=4&s=160",
-   "url": "https://github.com/ddd-ms",
-   "count": 17,
+   "count": 21,
    "areas": [
     "App"
    ]
@@ -158,6 +158,25 @@
    ]
   },
   {
+   "login": "sergeymetallic",
+   "avatar": "https://avatars.githubusercontent.com/u/6938136?v=4&s=160",
+   "url": "https://github.com/sergeymetallic",
+   "count": 16,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "xlulx",
+   "avatar": "https://avatars.githubusercontent.com/u/92148312?v=4&s=160",
+   "url": "https://github.com/xlulx",
+   "count": 15,
+   "areas": [
+    "App",
+    "Drivers"
+   ]
+  },
+  {
    "login": "KeegantheVeganat0r",
    "avatar": "https://avatars.githubusercontent.com/u/58369898?v=4&s=160",
    "url": "https://github.com/KeegantheVeganat0r",
@@ -165,16 +184,6 @@
    "areas": [
     "App",
     "Proton"
-   ]
-  },
-  {
-   "login": "xlulx",
-   "avatar": "https://avatars.githubusercontent.com/u/92148312?v=4&s=160",
-   "url": "https://github.com/xlulx",
-   "count": 14,
-   "areas": [
-    "App",
-    "Drivers"
    ]
   },
   {
@@ -205,19 +214,10 @@
    ]
   },
   {
-   "login": "sergeymetallic",
-   "avatar": "https://avatars.githubusercontent.com/u/6938136?v=4&s=160",
-   "url": "https://github.com/sergeymetallic",
-   "count": 11,
-   "areas": [
-    "App"
-   ]
-  },
-  {
    "login": "daniel-h-0",
    "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
    "url": "https://github.com/daniel-h-0",
-   "count": 10,
+   "count": 11,
    "areas": [
     "App"
    ]
@@ -226,10 +226,29 @@
    "login": "FryMcNugget",
    "avatar": "https://avatars.githubusercontent.com/u/358046012?v=4&s=160",
    "url": "https://github.com/FryMcNugget",
-   "count": 10,
+   "count": 11,
    "areas": [
     "App",
     "Proton"
+   ]
+  },
+  {
+   "login": "JackyChenXY",
+   "avatar": "https://avatars.githubusercontent.com/u/191228325?v=4&s=160",
+   "url": "https://github.com/JackyChenXY",
+   "count": 11,
+   "areas": [
+    "App",
+    "Components"
+   ]
+  },
+  {
+   "login": "Dantalian-dev",
+   "avatar": "https://avatars.githubusercontent.com/u/235694237?v=4&s=160",
+   "url": "https://github.com/Dantalian-dev",
+   "count": 10,
+   "areas": [
+    "App"
    ]
   },
   {
@@ -255,25 +274,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/73679429?v=4&s=160",
    "url": "https://github.com/0x1Nawaf",
    "count": 9,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "JackyChenXY",
-   "avatar": "https://avatars.githubusercontent.com/u/191228325?v=4&s=160",
-   "url": "https://github.com/JackyChenXY",
-   "count": 9,
-   "areas": [
-    "App",
-    "Components"
-   ]
-  },
-  {
-   "login": "Dantalian-dev",
-   "avatar": "https://avatars.githubusercontent.com/u/235694237?v=4&s=160",
-   "url": "https://github.com/Dantalian-dev",
-   "count": 8,
    "areas": [
     "App"
    ]
@@ -324,9 +324,27 @@
    ]
   },
   {
+   "login": "LarzVader",
+   "avatar": "https://avatars.githubusercontent.com/u/118484383?v=4&s=160",
+   "url": "https://github.com/LarzVader",
+   "count": 6,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "OmarAlTaki1",
    "avatar": "https://avatars.githubusercontent.com/u/144649942?v=4&s=160",
    "url": "https://github.com/OmarAlTaki1",
+   "count": 6,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "superboo07",
+   "avatar": "https://avatars.githubusercontent.com/u/39241538?v=4&s=160",
+   "url": "https://github.com/superboo07",
    "count": 6,
    "areas": [
     "App"
@@ -345,6 +363,15 @@
    "login": "coffeemeist3r",
    "avatar": "https://avatars.githubusercontent.com/u/41272328?v=4&s=160",
    "url": "https://github.com/coffeemeist3r",
+   "count": 5,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "danielnoam",
+   "avatar": "https://avatars.githubusercontent.com/u/110013928?v=4&s=160",
+   "url": "https://github.com/danielnoam",
    "count": 5,
    "areas": [
     "App"
@@ -381,18 +408,18 @@
    ]
   },
   {
-   "login": "LarzVader",
-   "avatar": "https://avatars.githubusercontent.com/u/118484383?v=4&s=160",
-   "url": "https://github.com/LarzVader",
+   "login": "Mi-Yomi",
+   "avatar": "https://avatars.githubusercontent.com/u/156117923?v=4&s=160",
+   "url": "https://github.com/Mi-Yomi",
    "count": 5,
    "areas": [
     "App"
    ]
   },
   {
-   "login": "Mi-Yomi",
-   "avatar": "https://avatars.githubusercontent.com/u/156117923?v=4&s=160",
-   "url": "https://github.com/Mi-Yomi",
+   "login": "phobbi",
+   "avatar": "https://avatars.githubusercontent.com/u/48108970?v=4&s=160",
+   "url": "https://github.com/phobbi",
    "count": 5,
    "areas": [
     "App"
@@ -408,18 +435,18 @@
    ]
   },
   {
-   "login": "asdf17128",
-   "avatar": "https://avatars.githubusercontent.com/u/7056394?v=4&s=160",
-   "url": "https://github.com/asdf17128",
+   "login": "alien2003",
+   "avatar": "https://avatars.githubusercontent.com/u/11610652?v=4&s=160",
+   "url": "https://github.com/alien2003",
    "count": 4,
    "areas": [
     "App"
    ]
   },
   {
-   "login": "danielnoam",
-   "avatar": "https://avatars.githubusercontent.com/u/110013928?v=4&s=160",
-   "url": "https://github.com/danielnoam",
+   "login": "asdf17128",
+   "avatar": "https://avatars.githubusercontent.com/u/7056394?v=4&s=160",
+   "url": "https://github.com/asdf17128",
    "count": 4,
    "areas": [
     "App"
@@ -453,9 +480,9 @@
    ]
   },
   {
-   "login": "superboo07",
-   "avatar": "https://avatars.githubusercontent.com/u/39241538?v=4&s=160",
-   "url": "https://github.com/superboo07",
+   "login": "stevefan1999-personal",
+   "avatar": "https://avatars.githubusercontent.com/u/29133953?v=4&s=160",
+   "url": "https://github.com/stevefan1999-personal",
    "count": 4,
    "areas": [
     "App"
@@ -480,9 +507,18 @@
    ]
   },
   {
-   "login": "alien2003",
-   "avatar": "https://avatars.githubusercontent.com/u/11610652?v=4&s=160",
-   "url": "https://github.com/alien2003",
+   "login": "DanyalMubashir",
+   "avatar": "https://avatars.githubusercontent.com/u/36859547?v=4&s=160",
+   "url": "https://github.com/DanyalMubashir",
+   "count": 3,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "Elidatguyindasky",
+   "avatar": "https://avatars.githubusercontent.com/u/294641651?v=4&s=160",
+   "url": "https://github.com/Elidatguyindasky",
    "count": 3,
    "areas": [
     "App"
@@ -498,9 +534,36 @@
    ]
   },
   {
+   "login": "KvFxKaido",
+   "avatar": "https://avatars.githubusercontent.com/u/107059169?v=4&s=160",
+   "url": "https://github.com/KvFxKaido",
+   "count": 3,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "measlesbagel",
    "avatar": "https://avatars.githubusercontent.com/u/49631653?v=4&s=160",
    "url": "https://github.com/measlesbagel",
+   "count": 3,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "nanaoniiiii",
+   "avatar": "https://avatars.githubusercontent.com/u/119099130?v=4&s=160",
+   "url": "https://github.com/nanaoniiiii",
+   "count": 3,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "phj1081",
+   "avatar": "https://avatars.githubusercontent.com/u/5908832?v=4&s=160",
+   "url": "https://github.com/phj1081",
    "count": 3,
    "areas": [
     "App"
@@ -525,15 +588,6 @@
    ]
   },
   {
-   "login": "stevefan1999-personal",
-   "avatar": "https://avatars.githubusercontent.com/u/29133953?v=4&s=160",
-   "url": "https://github.com/stevefan1999-personal",
-   "count": 3,
-   "areas": [
-    "App"
-   ]
-  },
-  {
    "login": "Unixcision",
    "avatar": "https://avatars.githubusercontent.com/u/14082251?v=4&s=160",
    "url": "https://github.com/Unixcision",
@@ -543,18 +597,9 @@
    ]
   },
   {
-   "login": "DanyalMubashir",
-   "avatar": "https://avatars.githubusercontent.com/u/36859547?v=4&s=160",
-   "url": "https://github.com/DanyalMubashir",
-   "count": 2,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "Elidatguyindasky",
-   "avatar": "https://avatars.githubusercontent.com/u/294641651?v=4&s=160",
-   "url": "https://github.com/Elidatguyindasky",
+   "login": "adeahejshshsh",
+   "avatar": "https://avatars.githubusercontent.com/u/188763695?v=4&s=160",
+   "url": "https://github.com/adeahejshshsh",
    "count": 2,
    "areas": [
     "App"
@@ -588,6 +633,15 @@
    ]
   },
   {
+   "login": "kalac2232",
+   "avatar": "https://avatars.githubusercontent.com/u/35256979?v=4&s=160",
+   "url": "https://github.com/kalac2232",
+   "count": 2,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "kayakyakr",
    "avatar": "https://avatars.githubusercontent.com/u/328628?v=4&s=160",
    "url": "https://github.com/kayakyakr",
@@ -607,45 +661,9 @@
    ]
   },
   {
-   "login": "KvFxKaido",
-   "avatar": "https://avatars.githubusercontent.com/u/107059169?v=4&s=160",
-   "url": "https://github.com/KvFxKaido",
-   "count": 2,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "nanaoniiiii",
-   "avatar": "https://avatars.githubusercontent.com/u/119099130?v=4&s=160",
-   "url": "https://github.com/nanaoniiiii",
-   "count": 2,
-   "areas": [
-    "App"
-   ]
-  },
-  {
    "login": "Necomer0920",
    "avatar": "https://avatars.githubusercontent.com/u/204907199?v=4&s=160",
    "url": "https://github.com/Necomer0920",
-   "count": 2,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "phj1081",
-   "avatar": "https://avatars.githubusercontent.com/u/5908832?v=4&s=160",
-   "url": "https://github.com/phj1081",
-   "count": 2,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "phobbi",
-   "avatar": "https://avatars.githubusercontent.com/u/48108970?v=4&s=160",
-   "url": "https://github.com/phobbi",
    "count": 2,
    "areas": [
     "App"
@@ -715,6 +733,15 @@
    ]
   },
   {
+   "login": "Zeratullo",
+   "avatar": "https://avatars.githubusercontent.com/u/8460122?v=4&s=160",
+   "url": "https://github.com/Zeratullo",
+   "count": 2,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "ZiYan416",
    "avatar": "https://avatars.githubusercontent.com/u/112842168?v=4&s=160",
    "url": "https://github.com/ZiYan416",
@@ -742,9 +769,9 @@
    ]
   },
   {
-   "login": "adeahejshshsh",
-   "avatar": "https://avatars.githubusercontent.com/u/188763695?v=4&s=160",
-   "url": "https://github.com/adeahejshshsh",
+   "login": "ACPER-X",
+   "avatar": "https://avatars.githubusercontent.com/u/294712165?v=4&s=160",
+   "url": "https://github.com/ACPER-X",
    "count": 1,
    "areas": [
     "App"
@@ -814,6 +841,15 @@
    ]
   },
   {
+   "login": "chucklesb",
+   "avatar": "https://avatars.githubusercontent.com/u/33965069?v=4&s=160",
+   "url": "https://github.com/chucklesb",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "cphillam",
    "avatar": "https://avatars.githubusercontent.com/u/181157044?v=4&s=160",
    "url": "https://github.com/cphillam",
@@ -862,6 +898,15 @@
    "login": "devu92",
    "avatar": "https://avatars.githubusercontent.com/u/40060555?v=4&s=160",
    "url": "https://github.com/devu92",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "dfdtc",
+   "avatar": "https://avatars.githubusercontent.com/u/6183346?v=4&s=160",
+   "url": "https://github.com/dfdtc",
    "count": 1,
    "areas": [
     "App"
@@ -922,6 +967,15 @@
    ]
   },
   {
+   "login": "EiJione",
+   "avatar": "https://avatars.githubusercontent.com/u/63778612?v=4&s=160",
+   "url": "https://github.com/EiJione",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "FanGoH",
    "avatar": "https://avatars.githubusercontent.com/u/55816095?v=4&s=160",
    "url": "https://github.com/FanGoH",
@@ -931,9 +985,36 @@
    ]
   },
   {
+   "login": "fenger94",
+   "avatar": "https://avatars.githubusercontent.com/u/46254162?v=4&s=160",
+   "url": "https://github.com/fenger94",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "flexeykinDev",
    "avatar": "https://avatars.githubusercontent.com/u/107137294?v=4&s=160",
    "url": "https://github.com/flexeykinDev",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "gh123man",
+   "avatar": "https://avatars.githubusercontent.com/u/959778?v=4&s=160",
+   "url": "https://github.com/gh123man",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "Gheovgos",
+   "avatar": "https://avatars.githubusercontent.com/u/72210745?v=4&s=160",
+   "url": "https://github.com/Gheovgos",
    "count": 1,
    "areas": [
     "App"
@@ -1012,9 +1093,9 @@
    ]
   },
   {
-   "login": "kalac2232",
-   "avatar": "https://avatars.githubusercontent.com/u/35256979?v=4&s=160",
-   "url": "https://github.com/kalac2232",
+   "login": "JoseIAV",
+   "avatar": "https://avatars.githubusercontent.com/u/129091198?v=4&s=160",
+   "url": "https://github.com/JoseIAV",
    "count": 1,
    "areas": [
     "App"
@@ -1066,6 +1147,15 @@
    ]
   },
   {
+   "login": "lizij",
+   "avatar": "https://avatars.githubusercontent.com/u/17642282?v=4&s=160",
+   "url": "https://github.com/lizij",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "Lobanokivan11",
    "avatar": "https://avatars.githubusercontent.com/u/59411324?v=4&s=160",
    "url": "https://github.com/Lobanokivan11",
@@ -1102,6 +1192,15 @@
    ]
   },
   {
+   "login": "mailnike",
+   "avatar": "https://avatars.githubusercontent.com/u/22786232?v=4&s=160",
+   "url": "https://github.com/mailnike",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "Maksynum",
    "avatar": "https://avatars.githubusercontent.com/u/82881842?v=4&s=160",
    "url": "https://github.com/Maksynum",
@@ -1132,6 +1231,15 @@
    "login": "mydanyi",
    "avatar": "https://avatars.githubusercontent.com/u/308664957?v=4&s=160",
    "url": "https://github.com/mydanyi",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "nemo-51",
+   "avatar": "https://avatars.githubusercontent.com/u/83464272?v=4&s=160",
+   "url": "https://github.com/nemo-51",
    "count": 1,
    "areas": [
     "App"
@@ -1177,6 +1285,15 @@
    "login": "pablogonz12",
    "avatar": "https://avatars.githubusercontent.com/u/104554896?v=4&s=160",
    "url": "https://github.com/pablogonz12",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "pacale",
+   "avatar": "https://avatars.githubusercontent.com/u/24358241?v=4&s=160",
+   "url": "https://github.com/pacale",
    "count": 1,
    "areas": [
     "App"
@@ -1231,6 +1348,24 @@
    "login": "RewCrew",
    "avatar": "https://avatars.githubusercontent.com/u/92952605?v=4&s=160",
    "url": "https://github.com/RewCrew",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "Sharique-Hassan-Malik",
+   "avatar": "https://avatars.githubusercontent.com/u/146327065?v=4&s=160",
+   "url": "https://github.com/Sharique-Hassan-Malik",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "sperzero",
+   "avatar": "https://avatars.githubusercontent.com/u/8403472?v=4&s=160",
+   "url": "https://github.com/sperzero",
    "count": 1,
    "areas": [
     "App"
@@ -1336,9 +1471,9 @@
    ]
   },
   {
-   "login": "Vynex",
+   "login": "vynex",
    "avatar": "https://avatars.githubusercontent.com/u/14802053?v=4&s=160",
-   "url": "https://github.com/Vynex",
+   "url": "https://github.com/vynex",
    "count": 1,
    "areas": [
     "App"
@@ -1388,16 +1523,7 @@
    "areas": [
     "App"
    ]
-  },
-  {
-   "login": "Zeratullo",
-   "avatar": "https://avatars.githubusercontent.com/u/8460122?v=4&s=160",
-   "url": "https://github.com/Zeratullo",
-   "count": 1,
-   "areas": [
-    "App"
-   ]
   }
  ],
- "updated": "2026-12-22T00:30:35.204Z"
+ "updated": "2026-12-22T13:55:54.460Z"
 }
