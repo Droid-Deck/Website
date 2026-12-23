@@ -1,8 +1,8 @@
 {
- "stars": 25564,
- "rank": 1729,
- "forks": 1310,
- "downloads": 2720875,
+ "stars": 25598,
+ "rank": 1723,
+ "forks": 1312,
+ "downloads": 2727049,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20476,
-  "online": 3415
+  "members": 20488,
+  "online": 2934
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1549,
+   "count": 1557,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 848,
+   "count": 853,
    "areas": [
     "App",
     "Drivers",
@@ -60,7 +60,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 150,
+   "count": 151,
    "areas": [
     "App"
    ]
@@ -772,6 +772,15 @@
    "login": "ACPER-X",
    "avatar": "https://avatars.githubusercontent.com/u/294712165?v=4&s=160",
    "url": "https://github.com/ACPER-X",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
+   "login": "affectful",
+   "avatar": "https://avatars.githubusercontent.com/u/177506834?v=4&s=160",
+   "url": "https://github.com/affectful",
    "count": 1,
    "areas": [
     "App"
@@ -1543,5 +1552,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T23:00:25.432Z"
+ "updated": "2026-12-23T05:53:58.890Z"
 }
