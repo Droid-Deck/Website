@@ -1,8 +1,8 @@
 {
- "stars": 25620,
- "rank": 1719,
- "forks": 1314,
- "downloads": 2734467,
+ "stars": 25653,
+ "rank": 1716,
+ "forks": 1315,
+ "downloads": 2744340,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20498,
-  "online": 3372
+  "members": 20520,
+  "online": 3582
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1566,
+   "count": 1573,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 859,
+   "count": 861,
    "areas": [
     "App",
     "Drivers",
@@ -670,6 +670,15 @@
    ]
   },
   {
+   "login": "Paci31",
+   "avatar": "https://avatars.githubusercontent.com/u/40567372?v=4&s=160",
+   "url": "https://github.com/Paci31",
+   "count": 2,
+   "areas": [
+    "DroidDeck-iOS"
+   ]
+  },
+  {
    "login": "realRurichan",
    "avatar": "https://avatars.githubusercontent.com/u/84240213?v=4&s=160",
    "url": "https://github.com/realRurichan",
@@ -721,6 +730,15 @@
    "count": 2,
    "areas": [
     "App"
+   ]
+  },
+  {
+   "login": "TheCDJohnson",
+   "avatar": "https://avatars.githubusercontent.com/u/25190709?v=4&s=160",
+   "url": "https://github.com/TheCDJohnson",
+   "count": 2,
+   "areas": [
+    "DroidDeck-Companions"
    ]
   },
   {
@@ -1417,15 +1435,6 @@
    ]
   },
   {
-   "login": "TheCDJohnson",
-   "avatar": "https://avatars.githubusercontent.com/u/25190709?v=4&s=160",
-   "url": "https://github.com/TheCDJohnson",
-   "count": 1,
-   "areas": [
-    "DroidDeck-Companions"
-   ]
-  },
-  {
    "login": "TideGear",
    "avatar": "https://avatars.githubusercontent.com/u/16357059?v=4&s=160",
    "url": "https://github.com/TideGear",
@@ -1552,5 +1561,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T13:39:02.705Z"
+ "updated": "2026-12-23T22:52:17.954Z"
 }
