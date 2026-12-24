@@ -1,8 +1,8 @@
 {
- "stars": 25691,
- "rank": 1710,
- "forks": 1316,
- "downloads": 2751961,
+ "stars": 25736,
+ "rank": 1703,
+ "forks": 1317,
+ "downloads": 2759973,
  "release": {
   "tag": "0.8.0085",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
@@ -10,15 +10,15 @@
   "size": 111581020
  },
  "discord": {
-  "members": 20542,
-  "online": 2955
+  "members": 20561,
+  "online": 3304
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1576,
+   "count": 1581,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 862,
+   "count": 869,
    "areas": [
     "App",
     "Drivers",
@@ -187,6 +187,15 @@
    ]
   },
   {
+   "login": "daniel-h-0",
+   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
+   "url": "https://github.com/daniel-h-0",
+   "count": 13,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "DeathKhan",
    "avatar": "https://avatars.githubusercontent.com/u/19419818?v=4&s=160",
    "url": "https://github.com/DeathKhan",
@@ -209,15 +218,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/17342133?v=4&s=160",
    "url": "https://github.com/angelrenefm",
    "count": 12,
-   "areas": [
-    "App"
-   ]
-  },
-  {
-   "login": "daniel-h-0",
-   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
-   "url": "https://github.com/daniel-h-0",
-   "count": 11,
    "areas": [
     "App"
    ]
@@ -1309,6 +1309,15 @@
    ]
   },
   {
+   "login": "Nik-9649",
+   "avatar": "https://avatars.githubusercontent.com/u/61933761?v=4&s=160",
+   "url": "https://github.com/Nik-9649",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "ouyanmowang",
    "avatar": "https://avatars.githubusercontent.com/u/100226770?v=4&s=160",
    "url": "https://github.com/ouyanmowang",
@@ -1561,5 +1570,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T05:57:52.929Z"
+ "updated": "2026-12-24T13:44:17.323Z"
 }

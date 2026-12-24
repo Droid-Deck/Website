@@ -1,5 +1,80 @@
 [
  {
+  "id": "IIm124xR0ZU",
+  "title": "DroidDeck – Battlefield 4 Online Multiplayer Tutorial and Gameplay Test on Android",
+  "channel": "Mobilasion",
+  "channelId": "UC4CDQwKx3sfYanxZ3iRkJ1w",
+  "published": "2026-12-24T13:10:19Z",
+  "length": "21:34"
+ },
+ {
+  "id": "QNVnOJUwWyg",
+  "title": "ODIN 3 Blasphemous 2 DroidDeck 8 Elite 16GB RAM Steam Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T11:08:21Z",
+  "length": "10:03"
+ },
+ {
+  "id": "3ldvGu1ectI",
+  "title": "ODIN 3 Blasphemous DroidDeck 8 Elite 16GB RAM GOG Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T11:07:21Z",
+  "length": "7:38",
+  "games": [
+   "Blasphemous"
+  ]
+ },
+ {
+  "id": "oDwD2CNd5WY",
+  "title": "ODIN 3 Chernobylite DroidDeck 8 Elite 16GB RAM GOG Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T11:06:05Z",
+  "length": "8:46"
+ },
+ {
+  "id": "xB2J-PNusxI",
+  "title": "ODIN 3 Pipistrello And The Cursed Yoyo DroidDeck 8 Elite 16GB RAM Steam Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T11:05:01Z",
+  "length": "8:57"
+ },
+ {
+  "id": "HmHTEko2wxI",
+  "title": "ODIN 3 Mina The Hollower DroidDeck 8 Elite 16GB RAM Steam Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T11:03:08Z",
+  "length": "5:23"
+ },
+ {
+  "id": "uqT1CoRDA-k",
+  "title": "ODIN 3 Uncharted 4 DroidDeck 8 Elite 16GB RAM GOG Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T10:58:08Z",
+  "length": "21:25"
+ },
+ {
+  "id": "hnDqUaCA8J4",
+  "title": "GW2 on DroidDeck (Natively installed on Android) - How to get even better performance || Samsung S26",
+  "channel": "Enedark",
+  "channelId": "UCWhE4qti9HTjSA4fPJYAesg",
+  "published": "2026-12-24T07:54:27Z",
+  "length": "13:55"
+ },
+ {
+  "id": "8rmG34HST_Y",
+  "title": "God of War 3 on Android via RPCS3 & DroidDeck 🔥 PS3 Emulation OnePlus Pad 4 Snapdragon 8 Elite Gen 5",
+  "channel": "trueAKspeaks",
+  "channelId": "UCy_4hCrgvWYs-9D54pp3eBA",
+  "published": "2026-12-24T06:19:09Z",
+  "length": "1:06:40"
+ },
+ {
   "id": "R9BFIo7zE3k",
   "title": "DroidDeck has DUAL SCREEN Companions Now on the AYN Thor",
   "channel": "CD's Retro Corner",
@@ -40,14 +115,6 @@
   "length": "10:12"
  },
  {
-  "id": "8rmG34HST_Y",
-  "title": "God of War 3 on Android via RPCS3 & DroidDeck 🔥 PS3 Emulation OnePlus Pad 4 Snapdragon 8 Elite Gen 5",
-  "channel": "trueAKspeaks",
-  "channelId": "UCy_4hCrgvWYs-9D54pp3eBA",
-  "published": "2026-12-23T16:54:55Z",
-  "length": "1:06:43"
- },
- {
   "id": "pbE4uXb3g20",
   "title": "GW2 Runs REALLY WELL on DROIDDECK",
   "channel": "Enedark",
@@ -57,7 +124,7 @@
  },
  {
   "id": "wqYBBDj-eLY",
-  "title": "I Can't Believe We're Playing This NATIVELY on Android",
+  "title": "Native Android Recomp Games WORTH Playing!",
   "channel": "Graves",
   "channelId": "UCAxqvHFhMczd6PeMrnCr_8A",
   "published": "2026-12-23T16:04:05Z",
@@ -170,7 +237,7 @@
  },
  {
   "id": "pG-xX1nqF1E",
-  "title": "Why Emulate PC Games When You Can Run Them Natively?",
+  "title": "DroidDeck Can Now Recompile PC Games Natively on Android!",
   "channel": "TrueEasyTech",
   "channelId": "UCqHXCNKSuqF8lBnpA1GYggg",
   "published": "2026-12-23T01:42:21Z",
@@ -335,6 +402,17 @@
   "length": "7:39",
   "games": [
    "Mortal Kombat XL"
+  ]
+ },
+ {
+  "id": "NYiLHcwibKs",
+  "title": "007 First Light (2026) on Android / Red Magic 10 Pro+ / SD8 Elite (DroidDeck 0.8.0085 34a058f)",
+  "channel": "John GodGames Emus",
+  "channelId": "UC993yJ3ET5aFc6cRyukofjQ",
+  "published": "2026-12-21T18:35:26Z",
+  "length": "38:29",
+  "games": [
+   "007 First Light"
   ]
  },
  {
@@ -3467,38 +3545,6 @@
   "length": "0:36"
  },
  {
-  "id": "41G7hdMlx3I",
-  "title": "Samsung Galaxy S25 Ultra | Black Ops 2 Zombies – Nuketown & Buried | 60–120 FPS | DroidDeck",
-  "channel": "PocketPerformance",
-  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
-  "published": "2026-11-27T09:07:42Z",
-  "length": "11:44"
- },
- {
-  "id": "LLlv0aDCNb0",
-  "title": "Samsung Galaxy S25 Ultra | Black Ops 2 Campaign | 60–120 FPS | DroidDeck Gameplay",
-  "channel": "PocketPerformance",
-  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
-  "published": "2026-11-27T08:44:28Z",
-  "length": "8:48"
- },
- {
-  "id": "J9QIz7a4Y4Y",
-  "title": "[안드로이드] 스팀에 EA·유비소프트·락스타까지! 드로이드덱 0.7.11 업데이트｜설치부터 게임 실행까지 🌐 EN·JP·ES 자막",
-  "channel": "아무티비 Amutv",
-  "channelId": "UC_AGtX_spP_3ClpRCIG4aXA",
-  "published": "2026-11-27T04:00:20Z",
-  "length": "11:59"
- },
- {
-  "id": "76dUpjPX-jk",
-  "title": "Assassin's Creed III | DroidDeck 0.7.11 | Ubisoft Connect | SD 8 ELITE | Legion Y700 Gen 4 | Steam |",
-  "channel": "TechZoneKID",
-  "channelId": "UCSsfqUxr0J5nl9-eXsK--CQ",
-  "published": "2026-11-27T00:00:52Z",
-  "length": "23:48"
- },
- {
   "id": "FreoYtz8lwQ",
   "title": "Cyberpunk 2077 on AYN Odin 3 | Android vs Linux – GameNative, DroidDeck & ArmadaOS",
   "channel": "Handheld Showdown",
@@ -3519,30 +3565,6 @@
   "games": [
    "Elite Dangerous"
   ]
- },
- {
-  "id": "mR2ZJ2JJHsM",
-  "title": "DroidDeck 0.7.11 Atualizado 2026 — Steam Direto no Celular SEM Proot! EA, Ubisoft e Rockstar!",
-  "channel": "Modzmzin",
-  "channelId": "UCcjJ4BwEu5RnFOs3U_Pffyg",
-  "published": "2026-11-26T21:08:30Z",
-  "length": "0:26"
- },
- {
-  "id": "ZgoP2KqIbOk",
-  "title": "Samsung Galaxy S25 Ultra | Black Ops 2 Zombies – Mob of the Dead | DroidDeck Gameplay",
-  "channel": "PocketPerformance",
-  "channelId": "UC2g2dWTCqCgJy4oocKcs-VQ",
-  "published": "2026-11-26T20:52:50Z",
-  "length": "12:55"
- },
- {
-  "id": "nMAjyOcPGac",
-  "title": "DroidDeck v0.7.11 - Settings & Game FPS Test - Steam Deck Experience on Android - Snapdragon 8 ELITE",
-  "channel": "VirtualP:G:E",
-  "channelId": "UC7DwsxMbN5yNzAlje5UP3TQ",
-  "published": "2026-11-26T14:31:07Z",
-  "length": "47:48"
  },
  {
   "id": "zG28Qusu0F8",
