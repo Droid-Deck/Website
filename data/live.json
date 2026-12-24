@@ -1,24 +1,24 @@
 {
- "stars": 25736,
- "rank": 1703,
- "forks": 1317,
- "downloads": 2759973,
+ "stars": 25776,
+ "rank": 1701,
+ "forks": 1322,
+ "downloads": 2774238,
  "release": {
-  "tag": "0.8.0085",
-  "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085",
-  "published": "2026-12-11T21:10:13Z",
-  "size": 111581020
+  "tag": "0.9.0",
+  "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.9.0",
+  "published": "2026-12-24T20:51:06Z",
+  "size": 125077509
  },
  "discord": {
-  "members": 20561,
-  "online": 3304
+  "members": 20577,
+  "online": 3453
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1581,
+   "count": 1606,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 869,
+   "count": 878,
    "areas": [
     "App",
     "Drivers",
@@ -104,19 +104,19 @@
    ]
   },
   {
-   "login": "Delete228",
-   "avatar": "https://avatars.githubusercontent.com/u/31237303?v=4&s=160",
-   "url": "https://github.com/Delete228",
-   "count": 27,
+   "login": "ddd-ms",
+   "avatar": "https://avatars.githubusercontent.com/u/88711221?v=4&s=160",
+   "url": "https://github.com/ddd-ms",
+   "count": 28,
    "areas": [
     "App"
    ]
   },
   {
-   "login": "ddd-ms",
-   "avatar": "https://avatars.githubusercontent.com/u/88711221?v=4&s=160",
-   "url": "https://github.com/ddd-ms",
-   "count": 26,
+   "login": "Delete228",
+   "avatar": "https://avatars.githubusercontent.com/u/31237303?v=4&s=160",
+   "url": "https://github.com/Delete228",
+   "count": 27,
    "areas": [
     "App"
    ]
@@ -1570,5 +1570,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T13:44:17.323Z"
+ "updated": "2026-12-24T22:49:07.665Z"
 }

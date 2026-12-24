@@ -1,5 +1,113 @@
 [
  {
+  "id": "8YCo6CI8C9s",
+  "title": "DroidDeck 0.9.0 - Subnautica performance improved",
+  "channel": "Rosamelia Gaming",
+  "channelId": "UC5ggGGg5i7Jl7hHxu9z0-1Q",
+  "published": "2026-12-24T22:42:51Z",
+  "length": "7:40"
+ },
+ {
+  "id": "WDqJTcsSK2U",
+  "title": "[Droid Deck] PRODEUS",
+  "channel": "AWESOME JOE PRODUCTIONS",
+  "channelId": "UC7fuySxYaK5DBPnidIQyxYw",
+  "published": "2026-12-24T22:38:41Z",
+  "length": "13:00"
+ },
+ {
+  "id": "cgXyyxB1pO4",
+  "title": "DroidDeck 0.9.0 - Phasmophobia performance test",
+  "channel": "Rosamelia Gaming",
+  "channelId": "UC5ggGGg5i7Jl7hHxu9z0-1Q",
+  "published": "2026-12-24T22:32:02Z",
+  "length": "3:09",
+  "games": [
+   "Phasmophobia"
+  ]
+ },
+ {
+  "id": "QFFRaBbRsxg",
+  "title": "My Anbernic DDS can't play nice w/ DroidDeck 🤬! #anbernic #dds #retroidpocketduoliteplus #droiddeck",
+  "channel": "Mista Claw",
+  "channelId": "UCLOtZ5jAM5YaBDqxap2o7MA",
+  "published": "2026-12-24T21:38:23Z",
+  "length": "2:56"
+ },
+ {
+  "id": "u7q_hfL_1Ao",
+  "title": "ODIN 3 Duck Detective The Secret Salami DroidDeck 8 Elite 16GB RAM GOG Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T17:35:18Z",
+  "length": "7:21"
+ },
+ {
+  "id": "UArIu4r4uic",
+  "title": "ODIN 3 The Pizza Connection 2 DroidDeck 8 Elite 16GB RAM GOG Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T17:34:15Z",
+  "length": "11:30"
+ },
+ {
+  "id": "PCYRANquLd0",
+  "title": "ODIN 3 Call Of Cthulhu DroidDeck 8 Elite 16GB RAM GOG Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T17:33:21Z",
+  "length": "11:29"
+ },
+ {
+  "id": "Cp3pkjYP1wo",
+  "title": "[Droid Deck] FORGIVE ME FATHER",
+  "channel": "AWESOME JOE PRODUCTIONS",
+  "channelId": "UC7fuySxYaK5DBPnidIQyxYw",
+  "published": "2026-12-24T15:02:23Z",
+  "length": "11:33"
+ },
+ {
+  "id": "BcpFENduNec",
+  "title": "[Droid Deck] FALLOUT 4",
+  "channel": "AWESOME JOE PRODUCTIONS",
+  "channelId": "UC7fuySxYaK5DBPnidIQyxYw",
+  "published": "2026-12-24T14:57:44Z",
+  "length": "10:37",
+  "games": [
+   "Fallout 4"
+  ]
+ },
+ {
+  "id": "1geuC0Ff1rQ",
+  "title": "[Droid Deck] DEAD RISING",
+  "channel": "AWESOME JOE PRODUCTIONS",
+  "channelId": "UC7fuySxYaK5DBPnidIQyxYw",
+  "published": "2026-12-24T14:52:27Z",
+  "length": "10:06"
+ },
+ {
+  "id": "P-NQR8Qso5I",
+  "title": "[Droid Deck] DEAD ISLAND DEFINITIVE EDITION",
+  "channel": "AWESOME JOE PRODUCTIONS",
+  "channelId": "UC7fuySxYaK5DBPnidIQyxYw",
+  "published": "2026-12-24T14:43:25Z",
+  "length": "9:27",
+  "games": [
+   "Dead Island Definitive Edition"
+  ]
+ },
+ {
+  "id": "n4JE1k9bzqM",
+  "title": "Snapdragon 8 Elite Extreme Gen 6 | Final Fantasy VII Rebirth | DroidDeck",
+  "channel": "ironfist113",
+  "channelId": "UCTELvpNerauZylUeZUzdq_w",
+  "published": "2026-12-24T13:45:27Z",
+  "length": "9:19",
+  "games": [
+   "Final Fantasy VII Rebirth"
+  ]
+ },
+ {
   "id": "IIm124xR0ZU",
   "title": "DroidDeck – Battlefield 4 Online Multiplayer Tutorial and Gameplay Test on Android",
   "channel": "Mobilasion",
@@ -9,22 +117,22 @@
  },
  {
   "id": "QNVnOJUwWyg",
-  "title": "ODIN 3 Blasphemous 2 DroidDeck 8 Elite 16GB RAM Steam Version.",
-  "channel": "Not Only Retro",
-  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
-  "published": "2026-12-24T11:08:21Z",
-  "length": "10:03"
- },
- {
-  "id": "3ldvGu1ectI",
   "title": "ODIN 3 Blasphemous DroidDeck 8 Elite 16GB RAM GOG Version.",
   "channel": "Not Only Retro",
   "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
-  "published": "2026-12-24T11:07:21Z",
-  "length": "7:38",
+  "published": "2026-12-24T11:08:21Z",
+  "length": "10:03",
   "games": [
    "Blasphemous"
   ]
+ },
+ {
+  "id": "3ldvGu1ectI",
+  "title": "ODIN 3 Blasphemous 2 DroidDeck 8 Elite 16GB RAM Steam Version.",
+  "channel": "Not Only Retro",
+  "channelId": "UCtwMq3-CZDYHS0_McLIOkwg",
+  "published": "2026-12-24T11:07:21Z",
+  "length": "7:38"
  },
  {
   "id": "oDwD2CNd5WY",
@@ -113,6 +221,14 @@
   "channelId": "UCfXSc3JsCiSdYr2kEobiiKw",
   "published": "2026-12-23T19:07:02Z",
   "length": "10:12"
+ },
+ {
+  "id": "UprX1Dq4wh4",
+  "title": "God of War 3 on Android via RPCS3 & DroidDeck 🔥 PS3 Emulation OnePlus Pad 4 Snapdragon 8 Elite Gen 5",
+  "channel": "trueAKspeaks",
+  "channelId": "UCy_4hCrgvWYs-9D54pp3eBA",
+  "published": "2026-12-23T18:33:56Z",
+  "length": "1:20:21"
  },
  {
   "id": "pbE4uXb3g20",
@@ -3374,38 +3490,6 @@
   "length": "0:35"
  },
  {
-  "id": "xA7L_lyGQLs",
-  "title": "PC game on a phone: the loading experience ⏳",
-  "channel": "NoSiGnAl",
-  "channelId": "UCI_PyJ8GdQlNUp1kSy50giw",
-  "published": "2026-11-29T08:58:24Z",
-  "length": "0:38"
- },
- {
-  "id": "txPlABP6Dv8",
-  "title": "The biggest game of Nov 19… on my PHONE 📱",
-  "channel": "NoSiGnAl",
-  "channelId": "UCI_PyJ8GdQlNUp1kSy50giw",
-  "published": "2026-11-29T08:56:57Z",
-  "length": "0:23"
- },
- {
-  "id": "5U5MSM6KcbE",
-  "title": "I Played the November 19 Release on Android (Not That One)",
-  "channel": "NoSiGnAl",
-  "channelId": "UCI_PyJ8GdQlNUp1kSy50giw",
-  "published": "2026-11-29T08:51:45Z",
-  "length": "3:15"
- },
- {
-  "id": "lGRJ8uGfEXI",
-  "title": "Toy Story 3: Complete Edition | DroidDeck 0.7.11 | Snapdragon 8 Elite",
-  "channel": "grechka",
-  "channelId": "UCV3ZpddwbXyew_oMFDqEmcA",
-  "published": "2026-11-29T05:00:12Z",
-  "length": "33:44"
- },
- {
   "id": "XMKzdqOD0uQ",
   "title": "ODIN 3 Medieval Dynasty DroidDeck 8 Elite 16GB RAM GOG Version.",
   "channel": "Not Only Retro",
@@ -3450,22 +3534,6 @@
   ]
  },
  {
-  "id": "gcxrLRRiea4",
-  "title": "DroidDeck Just Made Black Ops 3 Playable on Android! 1080p 100% Resolution",
-  "channel": "OnyxSky",
-  "channelId": "UC0V40JntTHoXvxbDmoDqSnA",
-  "published": "2026-11-28T12:45:10Z",
-  "length": "15:36"
- },
- {
-  "id": "rqHrK-RE95A",
-  "title": "Lenovo Legion Tab Gen 3 Overview แท็บเล็ตมือสองงบราคา 9000! | ดียังไง เล่นเกม pc Droiddeck ได้ไหม",
-  "channel": "TuTechTalk มือถือ-เกม",
-  "channelId": "UCMLr5k6xQ2hloSU1m2PhNFA",
-  "published": "2026-11-28T08:55:10Z",
-  "length": "16:07"
- },
- {
   "id": "fDdUo5Zpb7Q",
   "title": "XREAL Aura with Droid Deck playing Final Fantasy Resonance. ",
   "channel": "justinseans",
@@ -3475,22 +3543,6 @@
   "games": [
    "FINAL FANTASY RESONANCE"
   ]
- },
- {
-  "id": "kFhQ_23dOtw",
-  "title": "G-Force | DroidDeck 0.7.11 | Snapdragon 8 Elite",
-  "channel": "grechka",
-  "channelId": "UCV3ZpddwbXyew_oMFDqEmcA",
-  "published": "2026-11-28T05:00:36Z",
-  "length": "38:03"
- },
- {
-  "id": "WH6uujVRQvQ",
-  "title": "How to play Steam games on your Android phone",
-  "channel": "Hydroid Tech",
-  "channelId": "UCXCV73afd7-VDgyWWlcuaSA",
-  "published": "2026-11-28T02:10:13Z",
-  "length": "0:25"
  },
  {
   "id": "wKES_s8x084",
@@ -3535,14 +3587,6 @@
   "games": [
    "Dark Souls Remastered"
   ]
- },
- {
-  "id": "DqG7UJv_zMs",
-  "title": "Steam Deck no celular Android? DroidDeck #shorts",
-  "channel": "Radar Open Source",
-  "channelId": "UCADQY1118zn4qh2Jo4lvLtQ",
-  "published": "2026-11-27T09:13:44Z",
-  "length": "0:36"
  },
  {
   "id": "FreoYtz8lwQ",
