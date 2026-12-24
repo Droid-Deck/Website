@@ -1,5 +1,13 @@
 [
  {
+  "id": "R9BFIo7zE3k",
+  "title": "DroidDeck has DUAL SCREEN Companions Now on the AYN Thor",
+  "channel": "CD's Retro Corner",
+  "channelId": "UCfXSc3JsCiSdYr2kEobiiKw",
+  "published": "2026-12-23T23:05:09Z",
+  "length": "1:10"
+ },
+ {
   "id": "StlfSdJqQcE",
   "title": "[Droid Deck] BRUTAL LEGEND",
   "channel": "AWESOME JOE PRODUCTIONS",
@@ -38,6 +46,30 @@
   "channelId": "UCy_4hCrgvWYs-9D54pp3eBA",
   "published": "2026-12-23T16:54:55Z",
   "length": "1:06:43"
+ },
+ {
+  "id": "pbE4uXb3g20",
+  "title": "GW2 Runs REALLY WELL on DROIDDECK",
+  "channel": "Enedark",
+  "channelId": "UCWhE4qti9HTjSA4fPJYAesg",
+  "published": "2026-12-23T16:11:44Z",
+  "length": "7:42"
+ },
+ {
+  "id": "wqYBBDj-eLY",
+  "title": "I Can't Believe We're Playing This NATIVELY on Android",
+  "channel": "Graves",
+  "channelId": "UCAxqvHFhMczd6PeMrnCr_8A",
+  "published": "2026-12-23T16:04:05Z",
+  "length": "25:18"
+ },
+ {
+  "id": "KRGNVgrj_ig",
+  "title": "RedMagic 12 Pro Emulation Test - 100+ Games! (GameHub, DroidDeck, ARMSX2, Peanuts Native & More)",
+  "channel": "Emulation paradise",
+  "channelId": "UC4RfPDqtFw2w0efHvTw0Lwg",
+  "published": "2026-12-23T15:21:37Z",
+  "length": "1:43:00"
  },
  {
   "id": "Q6nRom5gLuQ",
@@ -199,6 +231,14 @@
   "channelId": "UCjFWPRSxOdclkDd7srImhuA",
   "published": "2026-12-22T17:09:27Z",
   "length": "11:39"
+ },
+ {
+  "id": "GAeMCdM6Mpw",
+  "title": "Phantom Blade Zero (2026) on Android / Red Magic 10 Pro+ / SD8 Elite / No FG (DroidDeck 0.8.0085)",
+  "channel": "John GodGames Emus",
+  "channelId": "UC993yJ3ET5aFc6cRyukofjQ",
+  "published": "2026-12-22T17:00:25Z",
+  "length": "29:06"
  },
  {
   "id": "k8UhMmijkUE",
@@ -3505,46 +3545,6 @@
   "length": "47:48"
  },
  {
-  "id": "swKcCuMjQBk",
-  "title": "These Apps Earned a Spot on My AYN Odin 3 Portal",
-  "channel": "RePlayGaming",
-  "channelId": "UCcOYp45aX7VUBHAhtcKKdGg",
-  "published": "2026-11-26T14:00:14Z",
-  "length": "14:32"
- },
- {
-  "id": "MMdlS6pikZY",
-  "title": "NEW DroidDeck 0.7.11 Update + Testing Soulslike Games YOU Requested on the AYN Odin 3 Portal",
-  "channel": "CD's Retro Corner",
-  "channelId": "UCfXSc3JsCiSdYr2kEobiiKw",
-  "published": "2026-11-26T13:00:02Z",
-  "length": "9:02"
- },
- {
-  "id": "jKX6YSXnopQ",
-  "title": "Ayn Odin 3 Max - Mark of the Deep #droiddeck #markofthedeep  #aynodin #steam #android",
-  "channel": "Chocolinguss",
-  "channelId": "UC3ohLRI0jCYdNBSvfBHkXtg",
-  "published": "2026-11-26T11:00:18Z",
-  "length": "0:49"
- },
- {
-  "id": "_Ej47WVoc70",
-  "title": "🚀 DROIDDECK : ON Y EST ENFIN ! Le MEILLEUR ÉMULATEUR pour jouer à ses jeux PC STEAM sur Android ?! 🔥",
-  "channel": "Joystick JO-TI",
-  "channelId": "UCIBKyB5g_yUFNIyfHhLT3eg",
-  "published": "2026-11-26T10:13:32Z",
-  "length": "29:00"
- },
- {
-  "id": "VQ2Q1yW-lVU",
-  "title": "Infinix GT 30 PRO game test part 2 | เทส 6 เกม ปี 2026-2027 เล่นเกม pc droiddeck ได้ไหม? wuwa เป็นไง",
-  "channel": "TuTechTalk มือถือ-เกม",
-  "channelId": "UCMLr5k6xQ2hloSU1m2PhNFA",
-  "published": "2026-11-26T09:40:00Z",
-  "length": "24:57"
- },
- {
   "id": "zG28Qusu0F8",
   "title": "LEFT 4 DEAD 2 de steam en ANDROID✅ Gráficos Altos con MODS🔥en Droid Deck Poco F7 #shorts #left4dead2",
   "channel": "Poco F7 Pruebas",
@@ -4452,7 +4452,7 @@
   "channel": "ASEbrahim",
   "channelId": "UCDSZWtaOV-sWHUfA335ilSg",
   "published": "2026-11-14T17:05:40Z",
-  "length": "2:49",
+  "length": "2:50",
   "games": [
    "Devil May Cry 5"
   ]
@@ -6403,6 +6403,17 @@
   "length": "8:35",
   "games": [
    "Hades II"
+  ]
+ },
+ {
+  "id": "Xo6T2AF35qw",
+  "title": "MapleStory Classic on Droid Deck!",
+  "channel": "SonicNinja",
+  "channelId": "UCMaR2NXJl3mHCFOET2BnyZw",
+  "published": "2026-10-24T09:44:45Z",
+  "length": "6:30",
+  "games": [
+   "MapleStory"
   ]
  },
  {
