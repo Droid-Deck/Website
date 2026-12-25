@@ -29,6 +29,7 @@
   <div class="actions">
     <a class="btn btn-primary" id="open" hidden>Open in DroidDeck</a>
     <a class="btn btn-ghost" id="apk" hidden>Download the APK</a>
+    <a class="btn btn-ghost" id="pull" hidden>Pull request</a>
     <a class="btn btn-ghost" id="notes" hidden>Release notes</a>
   </div>
   <p class="meta" id="hint" hidden>Opening this link on an Android device with DroidDeck installed goes straight to its Updates tab and installs this build.</p>
@@ -88,6 +89,8 @@
       $("meta").textContent = [r.commit.slice(0, 7), r.version, when && new Date(when).toLocaleDateString()].filter(Boolean).join(" · ");
       show("open", appLink);
       if (apk) show("apk", apk.url);
+      const pull = r.pr || r.mergedPr;
+      if (pull) show("pull", `https://github.com/Droid-Deck/DroidDeck/pull/${pull}`);
       show("notes", r.url);
       if (missingApp) {
         $("detail").textContent = "DroidDeck isn't installed on this device. Download the APK to install this build.";
