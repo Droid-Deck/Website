@@ -1,8 +1,8 @@
 {
- "stars": 25916,
- "rank": 1687,
- "forks": 1333,
- "downloads": 2837923,
+ "stars": 25959,
+ "rank": 1686,
+ "forks": 1336,
+ "downloads": 2849754,
  "release": {
   "tag": "0.9.0",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.9.0",
@@ -10,15 +10,15 @@
   "size": 125077509
  },
  "discord": {
-  "members": 20659,
-  "online": 3062
+  "members": 20669,
+  "online": 3236
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1668,
+   "count": 1672,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 902,
+   "count": 914,
    "areas": [
     "App",
     "Drivers",
@@ -60,7 +60,7 @@
    "login": "EnzoDLofi",
    "avatar": "https://avatars.githubusercontent.com/u/91587464?v=4&s=160",
    "url": "https://github.com/EnzoDLofi",
-   "count": 151,
+   "count": 152,
    "areas": [
     "App"
    ]
@@ -177,6 +177,15 @@
    ]
   },
   {
+   "login": "daniel-h-0",
+   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
+   "url": "https://github.com/daniel-h-0",
+   "count": 14,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "KeegantheVeganat0r",
    "avatar": "https://avatars.githubusercontent.com/u/58369898?v=4&s=160",
    "url": "https://github.com/KeegantheVeganat0r",
@@ -184,15 +193,6 @@
    "areas": [
     "App",
     "Proton"
-   ]
-  },
-  {
-   "login": "daniel-h-0",
-   "avatar": "https://avatars.githubusercontent.com/u/22757158?v=4&s=160",
-   "url": "https://github.com/daniel-h-0",
-   "count": 13,
-   "areas": [
-    "App"
    ]
   },
   {
@@ -489,6 +489,15 @@
    ]
   },
   {
+   "login": "Paci31",
+   "avatar": "https://avatars.githubusercontent.com/u/40567372?v=4&s=160",
+   "url": "https://github.com/Paci31",
+   "count": 4,
+   "areas": [
+    "DroidDeck-iOS"
+   ]
+  },
+  {
    "login": "stevefan1999-personal",
    "avatar": "https://avatars.githubusercontent.com/u/29133953?v=4&s=160",
    "url": "https://github.com/stevefan1999-personal",
@@ -667,15 +676,6 @@
    "count": 2,
    "areas": [
     "App"
-   ]
-  },
-  {
-   "login": "Paci31",
-   "avatar": "https://avatars.githubusercontent.com/u/40567372?v=4&s=160",
-   "url": "https://github.com/Paci31",
-   "count": 2,
-   "areas": [
-    "DroidDeck-iOS"
    ]
   },
   {
@@ -1579,5 +1579,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T05:47:34.891Z"
+ "updated": "2026-12-26T12:54:37.925Z"
 }
