@@ -1,8 +1,8 @@
 {
- "stars": 25885,
- "rank": 1690,
- "forks": 1329,
- "downloads": 2825971,
+ "stars": 25916,
+ "rank": 1687,
+ "forks": 1333,
+ "downloads": 2837923,
  "release": {
   "tag": "0.9.0",
   "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.9.0",
@@ -10,15 +10,15 @@
   "size": 125077509
  },
  "discord": {
-  "members": 20636,
-  "online": 3578
+  "members": 20659,
+  "online": 3062
  },
  "contributors": [
   {
    "login": "xXJSONDeruloXx",
    "avatar": "https://avatars.githubusercontent.com/u/136133082?v=4&s=160",
    "url": "https://github.com/xXJSONDeruloXx",
-   "count": 1659,
+   "count": 1668,
    "areas": [
     "App",
     "Drivers",
@@ -34,7 +34,7 @@
    "login": "maxjivi05",
    "avatar": "https://avatars.githubusercontent.com/u/6025299?v=4&s=160",
    "url": "https://github.com/maxjivi05",
-   "count": 889,
+   "count": 902,
    "areas": [
     "App",
     "Drivers",
@@ -1543,6 +1543,15 @@
    ]
   },
   {
+   "login": "xdelmo",
+   "avatar": "https://avatars.githubusercontent.com/u/84925809?v=4&s=160",
+   "url": "https://github.com/xdelmo",
+   "count": 1,
+   "areas": [
+    "App"
+   ]
+  },
+  {
    "login": "xXPOLYGONXx",
    "avatar": "https://avatars.githubusercontent.com/u/4340703?v=4&s=160",
    "url": "https://github.com/xXPOLYGONXx",
@@ -1570,5 +1579,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T22:49:09.673Z"
+ "updated": "2026-12-26T05:47:34.891Z"
 }
